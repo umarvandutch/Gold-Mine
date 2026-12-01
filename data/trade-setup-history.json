@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T12:25:24Z",
+  "updatedAt": "2026-12-01T02:54:46Z",
   "calibration": {
     "completed": 29,
     "wins": 13,
@@ -10,6 +10,44 @@
     "minimumSamplesForAdjustment": 30
   },
   "setups": [
+    {
+      "key": "bearish|2026-11-30T14:00:00.000000000Z|3626.975|3661.165",
+      "side": "bearish",
+      "createdAt": "2026-11-30T22:00:00.000000000Z",
+      "blockCandleAt": "2026-11-30T14:00:00.000000000Z",
+      "zoneLow": 3626.975,
+      "zoneHigh": 3661.165,
+      "quality": 82,
+      "confluence": {
+        "fairValueGap": false,
+        "liquiditySweep": true,
+        "premiumDiscountAligned": true
+      },
+      "planning": {
+        "limitReference": 3644.07,
+        "invalidationReference": 3667.169,
+        "targets": [
+          {
+            "price": 3557.685,
+            "rMultiple": 3.74
+          },
+          {
+            "price": 3552.135,
+            "rMultiple": 3.98
+          }
+        ],
+        "bestRMultiple": 3.98,
+        "passesRewardRiskGate": true
+      },
+      "source": "OANDA v20 practice",
+      "firstObservedAt": "2026-12-01T02:54:46Z",
+      "status": "triggered",
+      "triggerIndex": 0,
+      "triggeredAt": "2026-11-30T22:00:00.000000000Z",
+      "completedAt": null,
+      "bestR": 0.0,
+      "outcomeR": null
+    },
     {
       "key": "bullish|2026-11-26T18:00:00.000000000Z|3565.57|3567.5",
       "side": "bullish",
