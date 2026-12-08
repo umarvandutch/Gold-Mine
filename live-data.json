@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:41:06Z",
+  "generatedAt": "2026-12-08T03:49:34Z",
   "calendarStatus": "live",
   "counts": {
     "events": 190,
@@ -2465,24 +2465,6 @@
       "impactPolicy": "high-or-medium-only"
     },
     {
-      "id": "b429c023-2b67-40c7-873d-a2a836b88996",
-      "dateUtc": "2026-11-30T14:45:00Z",
-      "periodDateUtc": "2026-11-01T00:00:00Z",
-      "name": "Chicago PMI",
-      "actual": 57.4,
-      "revised": null,
-      "consensus": 55.0,
-      "previous": 55.3,
-      "unit": null,
-      "volatility": "MEDIUM",
-      "isSpeech": false,
-      "isTentative": false,
-      "category": "business",
-      "source": "FXStreet public calendar",
-      "memoryWindowDays": 7,
-      "impactPolicy": "high-or-medium-only"
-    },
-    {
       "id": "3f50408b-73a1-464a-bf3b-6557716e0833",
       "dateUtc": "2026-12-01T15:00:00Z",
       "periodDateUtc": null,
@@ -3435,6 +3417,24 @@
       "source": "FXStreet public calendar",
       "memoryWindowDays": 7,
       "impactPolicy": "high-or-medium-only"
+    },
+    {
+      "id": "22619662-f304-46e6-b089-8482b804a832",
+      "dateUtc": "2026-12-15T18:15:00Z",
+      "periodDateUtc": null,
+      "name": "Fed's Williams speech",
+      "actual": null,
+      "revised": null,
+      "consensus": null,
+      "previous": null,
+      "unit": null,
+      "volatility": "MEDIUM",
+      "isSpeech": true,
+      "isTentative": false,
+      "category": "rates",
+      "source": "FXStreet public calendar",
+      "memoryWindowDays": 90,
+      "impactPolicy": "high-or-medium-only"
     }
   ],
   "market": {
@@ -3442,41 +3442,41 @@
       "label": "Gold / XAUUSD",
       "symbol": "XAU_USD",
       "name": "Gold / XAUUSD",
-      "price": 3766.275,
+      "price": 3788.655,
       "previous": null,
       "changePct": null,
       "deltaBps": null,
-      "date": "2026-12-07",
-      "time": "14:41:14",
+      "date": "2026-12-08",
+      "time": "03:49:42",
       "kind": "gold",
       "source": "OANDA v20 practice",
       "live": true,
-      "observedAt": "2026-12-07T14:41:14.277879659Z"
+      "observedAt": "2026-12-08T03:49:42.534283074Z"
     },
     "dxy": {
       "label": "Synthetic US Dollar Index",
       "symbol": "DXY-synthetic",
       "name": "Synthetic DXY from six FX pairs",
-      "price": 104.6847,
+      "price": 104.7288,
       "previous": null,
       "changePct": null,
       "deltaBps": null,
-      "date": "2026-12-07",
-      "time": "14:41:14",
+      "date": "2026-12-08",
+      "time": "03:49:42",
       "kind": "index",
       "source": "OANDA v20 practice \u00b7 DXY formula",
       "live": true,
-      "observedAt": "2026-12-07T14:41:14.277879659Z"
+      "observedAt": "2026-12-08T03:49:42.534283074Z"
     },
     "us2y": {
       "label": "US 2Y Treasury yield",
       "symbol": "BC_2YEAR",
       "name": "US 2Y Treasury yield",
-      "price": 4.86,
-      "previous": 4.86,
+      "price": 4.79,
+      "previous": 4.79,
       "changePct": null,
       "deltaBps": 0.0,
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "time": null,
       "kind": "yield",
       "source": "U.S. Treasury official daily rate"
@@ -3485,11 +3485,11 @@
       "label": "US 10Y Treasury yield",
       "symbol": "BC_10YEAR",
       "name": "US 10Y Treasury yield",
-      "price": 5.08,
-      "previous": 5.07,
+      "price": 5.01,
+      "previous": 5.01,
       "changePct": null,
-      "deltaBps": 1.0,
-      "date": "2026-12-03",
+      "deltaBps": 0.0,
+      "date": "2026-12-07",
       "time": null,
       "kind": "yield",
       "source": "U.S. Treasury official daily rate"
@@ -3498,11 +3498,11 @@
       "label": "US 10Y real yield",
       "symbol": "TC_10YEAR",
       "name": "US 10Y real yield",
-      "price": 2.95,
-      "previous": 2.91,
+      "price": 2.89,
+      "previous": 2.9,
       "changePct": null,
-      "deltaBps": 4.0,
-      "date": "2026-12-03",
+      "deltaBps": -1.0,
+      "date": "2026-12-07",
       "time": null,
       "kind": "real-yield",
       "source": "U.S. Treasury official daily rate"
@@ -3510,9 +3510,252 @@
   },
   "headlines": [
     {
-      "title": "Gold retreats from two-week high; Fed rate decision in focus - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-      "publishedUtc": "2026-12-07T14:22:57Z",
+      "title": "Markets turn cautious ahead of the Federal Reserve's decision, with gold edging lower. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnRXekJvd0Q2dUk5T2ZWZjVNaXRPbXRwcU1sVnpLaXFZWXEyOW10ak9BdkZlbWM2ZXlDTi14bFRVUG9Wdk5iOHhqZEZzaWFVMEtaSE53Y0s0SG1ERnFCLURpMm1RRVVUeDNXOTBPUVJ1RDdLV1NZbUVOekhkdkczM2Q1dnd3WjFnbzZvd3F1V2U0WlRYcG5vZTJrNjFKeGNCbWxoLUdnczY?oc=5",
+      "publishedUtc": "2026-12-08T03:31:26Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Former Apple executive named CEO of Laurene Powell Jobs\u2019s climate foundation - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3VDOW11NEotcXpxT2VCNHcxTjZ0ZmhWaHFONzJ4V0VZdk5Xb0lhWWVFOHY3UkROLVJOcXVOTEtxLUl2QnRRTWw2MXZxZzlEM1Z1bDVrOUxxWW5Fc2p2MEFlcm9qYVAxTFhYMVQyRTJNUFVoTy1tODYwM3B4Z1dZblh4Zm9iX0xkUXBQREFCOVVTazQwYmdpaVRCc1lxRmVNRU5MTExORERab0E?oc=5",
+      "publishedUtc": "2026-12-08T01:41:00Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
+      "publishedUtc": "2026-12-08T01:28:56Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5",
+      "publishedUtc": "2026-12-07T22:53:43Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Gold Price Forecast: US Jobs Data and Fed Rate Outlook - www.equiti.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVlN2LVAtMm50U2RIZWNaSVBaNE1odURjUEpoc096UHJ1ZWtEOGxyRFFCNFdTcXRqelpHMHFBRzFOZ21sUVhHZG9aUFVMR3hNUm0yTzR2T3hqUkFNeHRRMTU1bG0zOUxhRVljU013aE1sWUp4NFNaRy00aXlWd2o4ZjhBTHVGblVkX004RWE3aC1vaU81MVFqdWN1RWZUb1U?oc=5",
+      "publishedUtc": "2026-12-07T22:47:52Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Nyla Powell Earns CIAA Women's Basketball Player of the Week Honors - Fayetteville State University Athletics",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeS02SEpMN0MtVHhVc3liUlNkSUpLdnVpQTNFclhEb2VYQ3VaTzR3eFhmTm56WHY1R0dCZEJLZ3Z4S1ZKSUd3LWIxS3RCUVpQbm5hYUh0QUhlNEs3blR5cXpycTNUeHVUYklmRnVBYUs1YzlWLUxYQUoweEFtaHhsNnVLTFFwT1FJU2JMTmUzMDdpSWdLNkp4WXFheHhqVWZyX1A5elZSLTVfV21DSEE?oc=5",
+      "publishedUtc": "2026-12-07T22:40:51Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley\u2019s Caron - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
+      "publishedUtc": "2026-12-07T22:30:02Z",
+      "source": "Google News aggregation",
+      "category": "growth",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US jobs report may reshape Fed debate but not stop rate hike - ColoradoBiz",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RZFlodjEtcUJ6NjNQQWl4VVJsbHpHUzhnLVBoOV9mc1FNQjF3OVpWME9vVEVyNlJ3RUhVdmktemcySy1UYVhPcFVqTERlSFVBN1NuMk13OXQ3Q21adEFaWDE5d3VISk5xSFFwNQ?oc=5",
+      "publishedUtc": "2026-12-07T22:02:36Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Will the Fed Raise Interest Rates This Week? - Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5",
+      "publishedUtc": "2026-12-07T22:00:23Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Stock markets are tuning out Trump on tariffs - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
+      "publishedUtc": "2026-12-07T21:49:59Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Trump renews pressure on Fed to cut interest rates - KOKI FOX 23",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOE9ENC05SUJRQTVSbmFaVkJPV2pPdy1GdkpRdWdtZ044elJEenUtSTlrVTQ0QVRIRktuMHpxXzhhMG5UVU1RYnBSOEZ5My1VRGNFMmtXTktfa1BZMEd0Mjg2S1lmeDVZQVNUS3BTMzY1c1VjYlBENUctNHlQR0dXUzlVMU9XeGJxcmZGVDVLc19PMHVYbVQ4VnFvdTJZOFY5N2hscl9jdklwbVk5X0RYZTd0bFUzOFBkMjdtdk5QNWVUdVRRUGRiMnFhSW8yV24yWTZXaA?oc=5",
+      "publishedUtc": "2026-12-07T21:10:31Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Trump renews pressure on Fed to cut interest rates - National News Desk",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV200Y0wzOVByTmExaHd4WHBvZEdKLXNIVGRnSnVLMzZUb3NTN2xnVjlyRDRfX3Q5UjRhOUJER3NuZEo3TFJfanZIRDMtWlR0cnJqX0prV2hQcWdKc1o3SFhuWW9FakxMb0VIM050M3M2aHg3aDlrTUlzZEl6Y21kTnd4cFNsbzUtUklxODVkWmlqVm5oc1RERmtTQmFYdWpPNjF3dXEwaVJVa2xianViV1lUSW1MT1BPU1FraGFEazlTVDREM3dCaTM4RUNVV2ZwaW84Y1ZYN3pTamQyTkNVQUYyRW4tMXlO?oc=5",
+      "publishedUtc": "2026-12-07T21:07:11Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
+      "publishedUtc": "2026-12-07T20:42:19Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Laurene Powell Jobs Pledges to Spend $3.4B to Combat Climate Change Over the Next Decade - SFist",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3J6c0dxbURCZVU1NFZPdldNb3c3YTcyalQzMFVHUzNDeUw0OEdYcXFYSlc4WU9md3kzVTVueTFoTDEwbnhKUDZNcUhlYzNtRS05Q09jZTl2ck5VenAxSTR6X3NteFRMQmFWMFZ5UE0wMEJwY0dUNXprcU9UU0tybno4SWVmV21pbVd6MFBHNmFILUIxTGR2dDJsSjZjd1lSeWstcHdPWHBLa3A2SS1DVVd1TWdpUDRn?oc=5",
+      "publishedUtc": "2026-12-07T20:04:52Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "ICC open to talks with US over Trump sanctions but vows to protect independence - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWY2aEQxWlliOHRhMDZlVTNObkpueGVwMWZJaDNMM21EWlpsYTVobGlmUk9UOTktQXNHVW9tdldNblJmaHhfaE05Z21udE1ZWVZXSXdRaEIxNkt3eGhLN0x1alp3aE1qVTVpcjJOamoyUWlFazVham1KeFZvRWs4SUs2SS1tSTJ6NlNIMdIBkgFBVV95cUxNTFkxTzdsTU9ZRVE2azFsbU8wckNUZnU0TlJWd1hQU3ZwZWN5UEFtWHd6dU9WYmJTeExPalZVbkNGVkNyRUZQRWVVaWc4VmtaQVYzVjZRMVRpcFVwWDRUOHVOQU9vRVRERy1HNFFFN1BsVnVLZkMtYVRQUUJXN3dNMjhvdWx2OGJoQmxjczk4UktXZw?oc=5",
+      "publishedUtc": "2026-12-07T19:52:00Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
+      "publishedUtc": "2026-12-07T19:51:43Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "35 Retired Federal Judges Urge Eleventh Circuit to Reject Trump Appeal, Uphold Sanctions in \u2018Collusive\u2019 $10 Billion Lawsuit and $1.776 Billion So-Called \u2018Settlement\u2019 - Democracy Defenders Action",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQV3Bid2dDV1JOZ2VtZlE1UmhrVy1NUmhDODlDRFByTUFYeWd0TG5iUjk5NEJoVWRLUjctTFRhRUhqMWZWTFF3ZlZoQVU5M0NkYmFKVFRwQkdrNzFXVXhQNVowU3BzZlNCejVrZEVNcUl4VzBEemlrbVgzN1dzX0t6by1BRVdRRWIweV9DTWxtZWFWeU9yNldlS1FpUDRtTHpGRUFWa21rR20tVXpFSklKMHRQbWxZd3lTU1E0X1NFRUVlSEdvOGl4RUd6SFNqLUdLb0FLeVROWjdiWlU4NjRiLWR1ME5PVlM1RFJxcnhVN0hkclBUb283anItM1ZnSzAyTmJ0bGdaVzB5Y3VZV3R2VXE3OUhZQ01QNUY0Vnl3eEVSN1gtN1VuTFdseXBtdw?oc=5",
+      "publishedUtc": "2026-12-07T19:15:11Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "News | US jobs outlook brightens despite recent payroll losses - CoStar",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGU0UmF3TTRJaDR2dUFaeDAweFh0WVpLVWUtMlhOdXJmMUxnaURrYWdvZm05V0tKMTBsNWViZTdXVW0yRURRc2kxRmY3NW9XMC1lelRFVWxMMjhycmFwV2E3Z2V3TnBaUExCalZHbXI5TUwwQWhjbkl4ZDFrSlAzM1lvamdPSzJFc19GeVlvc2stdjY3Ni1pMUFCbmo?oc=5",
+      "publishedUtc": "2026-12-07T18:58:16Z",
+      "source": "Google News aggregation",
+      "category": "labour",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Ahead of Fed decision and US CPI, gold retreats below $3,800 - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDlsTkJUdFNtSHhfU3J5aEtzdUVVNG1CWS1JX2RFUXgtTS1SNnJkZFRUTjdCb3NCM1BvNG15dTN5NmY4MjBhd0xPanVTVUswSFowV1o2dnhsUFM2Mlh0Y1hDWnd6V3VBS3lkUk1DcGpNbkhpX2d4YkU1ZGc4SnN3STdjZ3pJc2NOTzB5RHFjSzdRVUpQdE9EbHJfS1daZ0ViTnp6SEx0cmVZeTdROFlYZV9sZWlpTVNjWkVCMTBtcEVKQQ?oc=5",
+      "publishedUtc": "2026-12-07T18:28:42Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Gold price drops below $3,800 ahead of Fed decision and US CPI - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFUNkxkWFVSZWV4YmhocENvZWl6WGxDdW0xMDF5Y29mRG55eW5OaGloeTdfV3pLUGw0YWNfTWhDdHV3Q2czTVg2SWlKNjg4RENobHAwMTA0dC1mdThSamxvUWxhTE9aZDRMNmQ5S0RwMlJJV3dzMkxBUUR1LTFNZ0hSbXVJbE4xZjlIUHFxNUdpX0pBc1daNGx5VUYzZi1zWkpEaTEzcHVsdXN0b0lCdEZmbmtfdHBCUEprbU1BUVBaUQ?oc=5",
+      "publishedUtc": "2026-12-07T18:26:41Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDVxVnFKNzBoZVFlNldKSkJsNWhONnB4QXFfMmdEU1JCWW9oZF9fTnFjSkxDWEFwUFdYbkdaMDZqQnAtZHZmRGR4ZkNUM0syb0ZaT3RXN3A2YlNRV1ctbTVOZFRrdmJkejlCMjQyMWptVjRDMXU5R29rTUhLNGM5RHdwQmR0TEIxWDVOTG91bWJPbTZsZ1BKejgtZm83QlE?oc=5",
+      "publishedUtc": "2026-12-07T18:16:22Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "'It was live': Cold War-era grenade found inside foreclosed home - KCCI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDRTNU9yejkzMTBoOGRXNmloQU1HMUI3cmk1MDBKdXJMOVZYVEVXV0p1SEJQQzNsajdpM29BOXdWendpdl9fQ0JtRzVZNVlmLW5CY0lNT2VtLTYxTGdnZUtxSkVXS2wxOF8tLXNSdzZrVXdWcFJJZGpob3V3emNSQ1F6cDltbnJrVWoyX1BhaUU?oc=5",
+      "publishedUtc": "2026-12-07T18:02:00Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmFGd1ZYNVd4WG9pWHpobEYzT01jNUpkb081Z0RJTmhkb2EwSnB1cVNGaFJZVG9taXdMRXY0Uzl2cWdhb2pTZ2Q5aHBHZDV5R3RreW9OTjJVcGtabUhsWjlZdXl2ZE05azVnVjd3RVNGU2hyeDlOQlJURDdoMTh0SGxfMkxsY2Fmb1p1THN2MXVPVS1qMm9VcnBqa0hlQ0FCejhqNHBmcHNwT3M5dGJ2Q3lvcTF6YTFDaTJIWdIByAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6dw?oc=5",
+      "publishedUtc": "2026-12-07T16:45:03Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Weak US Jobs Data Fails to Derail Fed Rate-Hike Expectations - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXlMUWZVM0lJVTJPZnNpRldMWmNxSDhqRG05RjREQU5FTl8tdjlBUGpSZks1bGlGOWFScVZjbTZMMDQ2VkQ5ZXJISnVGajNMWnZhakcydGw4dkhtYnpXN2ZvdllEU2dvLTU5ZlJub290QXF4UlRFNWJTTXl3N3hGV2VFVjNYcTNpcUh2c1BYYjBTVHB4RDh4bWtad05WMm9fam0yd01Kdw?oc=5",
+      "publishedUtc": "2026-12-07T16:35:52Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "U.S. Retail Sales Are Rising, but Inflation Is Taking Its Toll - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEY4RFZ3OHFtSEQtSFl6TUhvNEhYbjVCTWpxZHl5XzhSdm53YnQyNUxaT2NJWlE5enlMOWhlRzFrby1mWDBVMXpGRGNpSkN3MGtoSmZJWF9XaV9Bd25ZSlNBRVZVX2c1b3l2ZU1DbFJ2dkxsT2R5dFlDZ1dLOFZIbU13Ui1yUVB2ZHZPZXpoUXVpeHMtMTI5SnQ0M1M3S1FmWmo1LXlKQQ?oc=5",
+      "publishedUtc": "2026-12-07T15:47:00Z",
+      "source": "Google News aggregation",
+      "category": "inflation",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "FSU finance expert available for interviews on Federal Reserve\u2019s 2027 economic outlook - Florida State University News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOamVwTlEzTDBMRE9zNVY0RVlmOF9FeWpuMnlleFRESUMwdHdVZFBnRndrYzJkczFvUjU1YW8wTFlQSUFHbFp2S0ZYLXE0RnV5VlFYcGJWTVFXSll1SEJmbVAtY0gySGRaRFhqQldEUTExc0g1TVQ1cGVQZ0dvR0VyRjc0VzdVY0VXbWJwZlA5VWdUUnMzSWh6Z1ZnYXhMUVdpVXVwN1phUnB6dGJJWEdWTTBtMGY0MUZJUjdYZ0hxMG95Uko4MEpWN2RpMDNwX0o4bzJJbA?oc=5",
+      "publishedUtc": "2026-12-07T15:02:07Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Trump\u2019s Tariffs Don\u2019t Work - American Enterprise Institute - AEI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11c25Ycm80Z1NYU0RaN2JZUEcyTFk0SDBrSXZwMkhrTzJQNFl2N2pjWTRhb1VhWDJGX3hHSHd2NXRYeGw2a3ZzQkMwS3pYX1llSXA4RUg1MXlVXzZtbEl2N2dMQzlRWWs?oc=5",
+      "publishedUtc": "2026-12-07T14:50:48Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5",
+      "publishedUtc": "2026-12-07T14:42:48Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -3521,25 +3764,16 @@
     {
       "title": "Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI? - FXEmpire",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3E2TWRFUG5fNVpJck4yTW5KZTBTQW1WX0VMdFFsdkdGRFZyUTZpakotZHpmQ0o1VEk5amVWMVJOc2lNMnpFNTB3VU9oNFFLY1VQVGFfS2hLNmF0STM3ZVRMZHB0RmxKQ1ZwRFdHa0l6T0M3YjgzQmJxZkphSzNMUTU2YnRwbDJQN3VGWHFYMy1OWHVoNDJta0JEYThKUkZKaXEwUVB0WFZNU3VDYU84TG9UREl1MmJP?oc=5",
-      "publishedUtc": "2026-12-07T13:30:08Z",
+      "publishedUtc": "2026-12-07T13:33:46Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
-      "publishedUtc": "2026-12-07T13:17:39Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "US Dollar: Fed path and CPI guide cyclical trend \u2013 BBH - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUQyTTRZRi1PT3JYbm9FUDZNV0hldl9ZYmpSUjlySzlIM0g5Mmd4QTkxcllfSmxLSnB4UGtnaEdscWRqOWJkX1JXa3JadWN0aXNWM3dUdk1DdmY0QjlZcy0yV0RodmhJQ2hLMkhoMEpna3ZfcG5wMUcxNHNxRk91M05VY2ZlNWpyOEptdExHcDg5bjI3cG9HdVJR?oc=5",
-      "publishedUtc": "2026-12-07T12:44:29Z",
+      "title": "Gold Retreats as Investors Await Federal Reserve Meeting - Fana News -",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnloM0VqNkRlSy1TWjRFelhrMTM1Ml8wV3NuNGREVUFYU0FTWVVaQ1pVOGZnd0tEN3Z5UnVqSjhxOTV5UHBJbHNVVllRdDZEclhNczZXUXdjWjUwSE40aDZ6UjlRMTNmU2xjNFppSXpBTnpDdE12cWR4aHpxQzZmNkktVVZUanRHLXlReHRoUkRaNEhaLVd0eFl3?oc=5",
+      "publishedUtc": "2026-12-07T13:22:36Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "high",
@@ -3555,110 +3789,38 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "The end of the \u201cChina+1\u201d loophole? Assessing Trump\u2019s latest tariff offensive in Asia - ODI: Think change",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb05pSkdCbTdQQWo4VzlQZG8xMzdackdLVW1xci00ckFSeG52aGl5NElFY3J3dFlJblNIa2EyTXZyanEzQ282QVM0OFNvWHRwbWFiZzBxMkFXUy1nZlJydWRNUnI1UERQVE5pUkJNTklIalFvcGpVR2I3NVVCTHhtYXVKU3JuazQ0Um04ejR1eGJoclZ4d3hwcV95Sno0MmQ1M3p0RXFTaGtzNXVB?oc=5",
-      "publishedUtc": "2026-12-07T12:25:14Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Americans have rebuked Donald Trump\u2019s tariffs, Australian trade minister says - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
-      "publishedUtc": "2026-12-07T12:11:00Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjM1a0VXbC14YWlFc2xuVHFSb1BXNTRETm4yZ1Z6bkMxRmtRVGJGZk1mUnIwRXVZV2NuenVHcWFiUnBjVUJKOFI4dkhsR2NBWTcwWHlWUHZkVTZWUEN1OXREYXpIRVFZTWJBQWZna29NRE4zVmRhUF9kcmJBYXkxRS10TEZ2bUxTM3VTdnJYT3Z0QQ?oc=5",
-      "publishedUtc": "2026-12-07T11:59:00Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "White House warns Machado against interfering with U.S.-negotiated oil deals - Mezha.net",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2xGRUtKaF90VDE2N3JpNnhlQjdZdjh6MVl5SGFoNHJNMTNseGNoSHdIRHh2NFpUM2dUd2lhbERfbjAzV2NPSmdpMU92VzRxc3liVTYxUkJZdEZ1MHJUNTFwRVp0eHdKaFJYM3BqQVFnbHhBUVZNOVVWYmhydV9kRHZ3?oc=5",
-      "publishedUtc": "2026-12-07T11:01:42Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5",
-      "publishedUtc": "2026-12-07T10:02:54Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
-      "publishedUtc": "2026-12-07T09:53:15Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
-      "publishedUtc": "2026-12-07T09:46:37Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Trump Presses Fed for Sharp Rate Cuts as U.S. Inflation Remains High - \ub9e4\uc77c\uacbd\uc81c",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HUkNvZFRXdm02VzNfSFJudWNHV2Z1NFlpOXlPb0xtY19KOWhwSlBqNnlNR25fRE9Tb2pycmtucEpsMDgxUzlOWDdyb29kS3M?oc=5",
-      "publishedUtc": "2026-12-07T08:35:40Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L?oc=5",
-      "publishedUtc": "2026-12-07T08:29:27Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Who are the Baloch militants behind Pakistan's gold mine attack? - Reuters",
+      "title": "Who are the militants behind the attack on Barrick's copper mine in Pakistan? - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDJKVmswQWZHMEM5bFVMdlpPc0Z6T19PbTRaY3QxZE5lRDNSaUliSDY0M20yM3cwYm9OXy1oVEFKNE5PbnM3X1ExZUJBcWFPdTZ3WWM0MnlxTVNxdlpITGFoYTZwT3VDa1pNUHhQbzVwT2RuVGd4Y1ZCZDZOelA0T1d0QXMzQ3EyQmVkS2dKLXIxZlRyanRpZ0VuSnh3Zzl2VjNJcEVIT0ZmdFJXZ3NROWRaaDc?oc=5",
-      "publishedUtc": "2026-12-07T08:27:44Z",
+      "publishedUtc": "2026-12-07T11:57:02Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
     },
     {
-      "title": "Is the US Federal Reserve behind the curve? - The National",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZC1oUFNXTWNnMThuZm1oNXZFTEppdV93TlRfVVVSSkVqX0pHbEJsWjNiVnV4R2RNNW5DenpoQ3JTT1c0RDFuUkNERGZTZVJWRjlQQ2VRMmhSRjlzM3pNYnZhaHh6cEZFelJ1Zy1uREVXSmZOcW0wZFVwdDUxX3NXUldteUgxRHcyNW9XOEMzdVJ0blNRa1ZhM2p6clNjek9JcGpmSWdn?oc=5",
-      "publishedUtc": "2026-12-07T04:38:00Z",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKLXp4Z1NkR2hWZ0t5TzdQNjJoZ1VmUmNCQlRrTXdWT0N0WEZKa3BHNm9pR0wyZ0YzaXQxTnlMd0p3T3hlZjhZV015NGhsbnBBaDdRZUx1YlZSOTg?oc=5",
+      "publishedUtc": "2026-12-07T11:11:22Z",
       "source": "Google News aggregation",
-      "category": "rates",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Spot Gold Retreats Below $3,800 Ahead of Federal Reserve Decision and US Inflation Data - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbm5vVmowUHZKc2xybkI1WXBVVldGTzhEaW55VDVMQnAwbU01YkRtcFgwR0RHTUQ0eFlrcTNiSU5oM1VhR0VVeFdSdmF6RGZnaU5yQXNCX2ZIMG9raHMwbnBfMjFZbDhTNEd4T3JfdllwUGRaLXRfNnNVYTYyaWtJUw?oc=5",
+      "publishedUtc": "2026-12-07T10:43:15Z",
+      "source": "Google News aggregation",
+      "category": "other",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "US Dollar Index (DXY) reclaims 105.00 as FOMC meeting and US CPI come into focus - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2FTT1FuNnc5bEtsOUVPQUQ3TTRGbTV6b0U1NlBjcFBwSnFzZG5rZGRValVOWWt0RVVybVl2M1J4dm1BbnBza21QVk16aVNqZWVjTWZwWWNtTDR1RnBzT3NOcGtzc2toWWpQV0QtMkYzd2tVVmprZVdvaEcxbTBCd0ZNVG01UWNRRGt4NjVqU1U1Z0ZBd2VVVjBycXFEUGNvSHYyVnJwQklXUjBpaVVsLXhvblhuRXJNbTRQUU1iLXlrT3JkZmlIeTRZRmxsM3VNczh6YU15Q04?oc=5",
-      "publishedUtc": "2026-12-07T04:15:37Z",
+      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VyYW56VVZCVmQzNFlsaVF1eW5DX1FWeDRLcWRXRGFuaFp1aXlzc3gzZVdZc1huOGhkMWFrSkgxX2E2ZHNmbWVSM0YweDVzUk40b1NSSXJ2aE14NmM5V1MwcFpraWdQRTVnYXN3UWlVSHl6WnFHZ0VMQWpCUEhtMjhjaGRrdnlHd1Etd29LS0lQOXdKUmdqenV5enZDN0tfcEYxUld3MGV1WWJQVm1rbnZjMGlVMTQ?oc=5",
+      "publishedUtc": "2026-12-07T09:06:02Z",
       "source": "Google News aggregation",
-      "category": "other",
+      "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
@@ -3699,6 +3861,15 @@
       "memoryWindowDays": 90
     },
     {
+      "title": "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5",
+      "publishedUtc": "2026-12-07T00:33:00Z",
+      "source": "Google News aggregation",
+      "category": "housing",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
       "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
       "publishedUtc": "2026-12-06T23:31:47Z",
@@ -3706,6 +3877,15 @@
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
+    },
+    {
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTBrS3VjUkl5dXl5bkl1SkszSlBOTW9VU1dtTWIwMHplVEJVUm9xa1EwcHJwSm95UXlpRS1RQ2sxWHN1WjVtY0NDanFOR2lRckwzV3RZQ2NDM1ZFWHhHNWU2VUFLdUdzTWhBTHdid0ZIa3VUNUpBYVc0OVgycDI3YUhHdVhNdk5uUW9KMkNWUjdGZ0dOVDNlTFpHejY?oc=5",
+      "publishedUtc": "2026-12-06T22:57:33Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
     },
     {
       "title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - FOREX.com",
@@ -3717,45 +3897,36 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Injury Notes: Furphy, Powell, D. Murray, Harris, Monk, Thybulle - Hoops Rumors",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkYwN1daUkktek53eUJpb2c3NWMzbll6QkdhcE5TWlN1bnpKRzhFM18yTThLZ25tVV8zWHRVMEFnZkdkemJMQXpCVjlxSGlESzVjWlZnbkVtNVhPVVdGbks5bnh6VXJLbE9oM0NRSDMzX1VyTWZUUEJ6Rl9KU2xxTmEyaHMtSnE3QklZUmxTelRDamVjcXhMM2tqaFEwQQ?oc=5",
-      "publishedUtc": "2026-12-06T22:03:55Z",
+      "title": "Fed chair Jerome Powell says he will stay on central bank's board after term expires next month - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTRuNnNUUkdLNnBuVk9RQTBiS25xcTVBVVpjeFpTaDFUWjJuWFl4QjBkUnp0YkozM3ZXUXRfQ1RSTW1kU2h0OXZiU0M2MHJUQWZBdDNnWVU1am1yb1UxRWlpYWlpN1Y5VUFwd1oxUjF0UlFMeEt3SUx4UURpb1ZpYXY1c0lkYThrLUZtVlpUSWnSAZYBQVVfeXFMUEQwcFlXdjlTV3lqejM2WFFIQ25UWlhUM1FQNjIzTGtGV2ZQaElPZ2Izd0gwR2lLZ1pSdTZhWDVXMTg4d0V6RGxZdnZSak9walllOHRDOFlUT2pYSUJrdjc0NFYyekpfdjVIQUpVaDZjRGpJMlVwLXFHdFhnYzN5b2g3cWpZNkl5Ty11U29pbHllLUNLVjdR?oc=5",
+      "publishedUtc": "2026-12-06T20:36:55Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5",
-      "publishedUtc": "2026-12-06T20:30:06Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Bulls' Norman Powell: Officially doubtful for Monday - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOThaSkFiMnN6YkU5TEYwN3cxY3didks3NktzVFJjUUhsTDhrZWRUNTFiUHB3RzJHVkg3TVVhbnBrZzJscUFXM3pvOWhQU3JWQWltTDhibDgtMFdPcTJ6eExTTEoxUnVlR3pMSkt2N2lyNnpGdzZ5eGRrOExkYnVJVHQyUkNib0N2S0EtWnMyQmZfV0Vmc2dvaGZyZU8xdXJQV3lF?oc=5",
-      "publishedUtc": "2026-12-06T19:08:13Z",
+      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+      "publishedUtc": "2026-12-06T18:02:11Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "Leonie Fiebig helps Kaysha Love-Powell win a medal in her World Cup bobsled debut with US - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN180WC1BV19nYTYzYUYtMHNJRExSOEU2bm1nZU5qMjR5UWlkODg0VHRMM0FKVFZlVzZXc1N1RHhXeG95eWpScEdnaDllcFpac2w2YzZldEt0eFEtb090SDBDdXdzbW1IVzdQZG5rRVhFdzNxcUVUcnJOUUZPV05rRUJnU01uMG44VVAybjh1R3hLdEVuVl9qY1pqY9IBoAFBVV95cUxNS05OYlo5MDFpUXlBUkRhZWFZRXB4QXVDejI4WXhiMDJfOVpWRW5DMHBvY1hGOUFCT05VeTVxNUtWanJ3ZXpBRUROVnRYcFYxUi1QWE9vM0ZoeFhVMzNLTElGSmc2b0JUeXdmMXBlSVFyMkJKQWEwUmw5eDBpTWwya1BqUmRLOXplNDFQdlFhcmgwTkNxX0h5UGR5bTJiUWFW?oc=5",
-      "publishedUtc": "2026-12-06T17:56:55Z",
+      "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+      "publishedUtc": "2026-12-06T16:27:48Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "44 Byzantine gold coins hidden during war reveal fortune abandoned 1,400 years ago - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc3EzaUdPRFhHemtKbDFHdXRSaFRoemhnMjBkNWd2U09qQ015dDlEZHNGZE0tOUxJMkFiVHIwZXlJU0RoVG41UlJCSHBYYUgyaGMxV1F4c1NQdWsydnRWUnZFWVBWOVRIWlBTc1UxUEhjRGt5VFRnSDFIenBlMGFUYzdqeXJjN2dPcTV1cHVCWkRFdzQ?oc=5",
-      "publishedUtc": "2026-12-06T17:30:00Z",
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGxYTmR3d0FIb0N0YURHM3hfUTVkWmVMc2gzdVRWYmo0bkhtcTRkN3dEUklBbFJxVzJuSGJLQjRCYWNLaEhFX3ZHWEhCSm5lMTZ6VHZlUVhFQzlWVmIzSHBWa1BtcTVKNUVIMHphbFNEOWwwRjBFdkM2SGZsLVdqTHVfREU4ZVl0cGRJLVYwTFBYTDR0NXhXeEstdzFpdnN2ZjZlNEtSa1p2OWh6ZFUtYmlQSlZ4cFZjMnNjSw?oc=5",
+      "publishedUtc": "2026-12-06T15:50:00Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
@@ -3765,6 +3936,15 @@
       "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Rock Hill Herald",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NMXI3VDhJeUs3c3BhRG5tWXQ1Ungxb0JvTDNia3UxVV8yT3RqY05LQm16NnN1Nms0ZFZYRkJZdTdjSFNKZjREV0VlUW5fYWJhZy1OMGpWTDVqRGtCT0oxWlFQRjQ3OUt1ZlowSF80RlhKN0h2TnpOcTI5R3lma1E?oc=5",
       "publishedUtc": "2026-12-06T11:51:06Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "publishedUtc": "2026-12-06T11:11:00Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
@@ -3816,189 +3996,18 @@
       "memoryWindowDays": 7
     },
     {
-      "title": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials - CBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZxMFRnMV9Ub2EwVm5GbjdLQ1lITFRSYWM4ay01QXhIbUpWczFCRkJjeENZdzB5YmdXQXFlUE9vdThEcGlERGpIZ2hkaGZWdHphVHotTEx2T3JMRk1oZmdXMGdlUDFpb2ZQNWJOWFFPeEtOeGZLQ3pJTDlCUmdIOUJhNm9CdG8?oc=5",
-      "publishedUtc": "2026-12-05T18:35:46Z",
+      "title": "South Africans and Australian among dead in Pakistan gold mine attack - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN0ppZURkeHNfbHZZRHNsa0JETjMtV0NnWFQyT1pfOUxvMkhSd2pvaFhEdU9RSUk4MkVHLS1YamVvOTdiOU9xYTVKTnl5TTVLU3JqZnBESFkxYjRZcl9EalZZQWJONTY4Z3NwZnFwWmxpR3R1VjNXeGJSNHpCSy10bDlTSGNaelFfQ3VyMA?oc=5",
+      "publishedUtc": "2026-12-05T22:58:00Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
     },
     {
-      "title": "Three foreigners, five Pakistani civilians killed after militants attack Barrick's gold mine - Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRlBvcG5XTWFKMWJzbDA3ZW5fd0dZSUhEbVlFX3d5OF82MThGNlhIM3h1MkxmeUh6NEtEZVF0V0htaGdRSTlFQ29QQXloUU1pYVJ6OVh0enVTRnV4cWxLdmhyUmNFX05JYlY0VUJRYm9GWTRianZQY0dZSk5pY1lNZ0IzZjBjeHlnajlqV216N28td1p0a2NwdXNYUThpMmU2YjhWUGFFeG5rbTBPQ2NFUTJjck1oOEZUeW92Q19mQ0s5SXM?oc=5",
-      "publishedUtc": "2026-12-05T17:50:02Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-      "publishedUtc": "2026-12-05T17:45:51Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Love-Powell 4th in season debut for US in World Cup bobsled, leading new American pilot lineup - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEpLbkFNbnFXTHFSTW54b29nWkRYcENtQ1JNTFAzdmZxNGlJNzNBM0pobEN3X3Naa09mS2lObW5fbnBqczd5Nm04aGNlM0hBemlyUmZFSEFiZEpmaGNqZDJsSFBfenN6ZWJWS3ZHbHZIODM4dUZ4UDhyZ0hWN1lUZWk5Q3NxTkxESlJlcnNPTy1kd9IBlwFBVV95cUxORWN1LWdtYWRDamdHR2hUZE5JT1M1ajNfSXNQOEs4ZmhGZmhwS083TmJNUS0xWTNBR3BGY3ZnZFlaWEIzekFoMUJYdjVvYW45WC1xTHZHcDFCMHJvS1FJNVdmYmZwUmhHTzYxd2Mxakdjai0zQ2ozdTUyUzZzTnhoVHdrUk42SnZMN0V4T19hcmdfRS1yNl9J?oc=5",
-      "publishedUtc": "2026-12-05T16:22:17Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzBuUEotbHZKNFdzMkYwaWx4R0IzampoeUVERVN3Q25LR2p2THdDSU5yVFBCejBUSU9qWWRIeEVJWFQ2bU1iVTVRTU03VGFDUW5vbGtNZXVSc2toR2ZhNFlJZXZRR1Y0QTBzd2lBNkpmTHRMTVdXNTJpTW1pWWdPWmFzTGZXZXgwNURjbUh0RU14ampGR0c2RA?oc=5",
-      "publishedUtc": "2026-12-05T16:18:46Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine - France 24",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVk0eTFuVlBfZFd1V0Z5ekk0LW9KSUxDT1hGLTFNa1AyMEdTZmZ5WHBESTFMQnJJTmxtNGpVNV9RN1c4LVVUcVJfcGg2VE1sbjd3SHBDS19GZVZPYXZCbVZDcmJrd0RWQ0N3cFdGeG41dFFSbHFaSUJSelRMam1pMXRRNkRCb21kSjgtMldZM0ZuQWt6XzBEOUpSN1lFN09y?oc=5",
-      "publishedUtc": "2026-12-05T11:25:29Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUdSVlVHUVNuTE5Uak5Cc0Zick9XazZZMXEya0hkNzE2QU1ydlNqRzNYUFlpdzhGQXNEa29LemtMdERjdDlqN0pfYllPMkdFYVVfeFFYa0ttM09mNTNaWWl2MEJXQUtUazZQQjhVTWdhcWpiYS1EdXJEVDlUOXE5Tmpjekk1ZVdxLXozMUxDUU0yTHRGcFNEZDdka1JCc1lxTFNDS3otN1d2LUVtb3Qw0gG0AUFVX3lxTE5YcDNSSlU5V2xORFg5emQ3a3BBMWdIVm1XNEdiZXhLNnYzUkItajlDX21paURiR3I5TU5HUTZ1c1IyYV9yTWF0TVhnYjVUZDUzQWtIcGU1MEFsckVQc0ViWDQwOVlKWGw5X2FMMDFoU0o1YUcxTmpHLTZPd1I1bHV0OGlOUEE0RDhVU0lleW5Uc21US1NaR01RME5CRjhIWTk0ZEpCM25JWlBleXkyUVFlU3dNaQ?oc=5",
-      "publishedUtc": "2026-12-05T11:09:05Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Lisa Powell Faircloth Obituary Dec 5, 2026 - Bryant Funeral Home | Bainbridge, GA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13NHhwTGtsRi1ZOWRvX0M5QW5yaDBKNjNUMG05QlQ4TlJHNGxza1lZUTFjYUdQUGloQy1FTGlnYmdVUFFnb2tnamx3X2lQVWx3NnVjX3hvZm93RmFjY3RUckZSdXVoeWhW?oc=5",
-      "publishedUtc": "2026-12-05T08:00:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "At least eight killed in separatist attack on Pakistan's Reko Diq mine - France 24",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
-      "publishedUtc": "2026-12-05T06:12:11Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Gunmen attack copper and gold mine in Pakistan and take foreign hostages - KVUE",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPT0ZSam1DbmlnM2NFVl96UTBLbWZJekxVemlKeVozODBIbEZWTnhBSUxCcjZFVHh0X2g0NEdwT09YTWUzSUdzTVpuMWU3cy1KUENXUGRuNUIwamdRNk90R3pjVmR5M3lENFpVdGZ1RFVpb1BPalpUZk8zQTJZak5PeS02M015QnRCMW1vbU1RZUg5RlByQ2FHV29uWlhQMFRSZ0pQblRPXzA0endtcDVsWWE2QTdNQndDdTV6SzRfdEtMdjBTektHSnE0dmNONUs0UVJUQ29zM1N2LVJjZUtscVJBZWVvU21WTHQtaGt1YVFrU04tQkhXRG1uSWlEUjg?oc=5",
-      "publishedUtc": "2026-12-05T05:38:58Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Should Lake Powell be drained? Researchers say it\u2019s time to study the options - AZ Family",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdFczcTI4bks1aE9FbXA2dC1nVTJFd2UtWHlCbDcxazU5VnNjNVFMVG5MZ0NzTV93aTR1bGg4TW9sal9ha19wYldQLTN6M09zaUdGd2xjQnoxV3lCYVFfMmsxUDc5alJSS1RCX3d4ejQ4TjFLZWtyUS1Hc1RYNU5EUlRiSzJWU2RwcW1kZ3Zsbnp2Z1BPdmlKWV9IaG1wSnR3UjdfRVMyQ2k?oc=5",
-      "publishedUtc": "2026-12-05T03:15:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjNUTFpSODVLTFlmak4xVk84T1hQR3cxQTJBS0tpc2dkdXZENko1aV9tcDh1WlBVdW1HNkpyTWxqZTNyeUlsLW9WZldmbi1VNlB4WnRQcXlPRk9Ianc1R2xDNWdfdGFKR3k5eHZNLUVpWG45VGZnTU1qSnBSeXpWQg?oc=5",
-      "publishedUtc": "2026-12-04T23:22:16Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "publishedUtc": "2026-12-04T22:55:51Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "publishedUtc": "2026-12-04T21:26:00Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Georgia School Superintendent-elect Lydia Powell announces priorities - Georgia Public Broadcasting",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUDdobTEzSWhtcFpXQVl3WnNKRzFOYTNzLUNnckdVSUY3bDhqdjFkMDA1UG00UV9rc1NGeU43UHpMZnUxU3FON2ljOGdsbjRHa29OU0V2dS1SUmY2R0pBdzhSYUIxVFhVb2FyNXdPVHZOS1RKNmVnbnFUVXQ1TFhVMmJkc3hzcjk3dXc2LXlXemhkTXF1Ul9XYWtHSWdxWkIyX1FLbWZyWHI?oc=5",
-      "publishedUtc": "2026-12-04T20:54:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Lake Powell Jumps in Record Surge\u2014But Drought Crisis Isn\u2019t Over - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ0gyTGJRLWlCemlWMFNPUzJfS3FTZ3ZJRHd5YkNMaEpTajVxRlpmMWhaYjREcUpEdjFOczlMN09zVXZWUVE4TzNkZ29lVEZmMlp6enVSTEdOLU5uRjlycHVLYzVDT0p1OU1tbjRWb1QxODJnejRQQk1fbjVFalZJbGx4NW5CbElNaTZYb1RvNjV2b280bEducnl2VQ?oc=5",
-      "publishedUtc": "2026-12-04T18:28:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5",
-      "publishedUtc": "2026-12-04T14:59:42Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2YwREs5RTljNTRRUWpWQWhPMzVBYlYtQVlKLVFFVEZpMXNmbVNxUkFkcXZtdGlxYUVRTzZIY1hsdXdqMGoycWxGZ1lDQ1BpTmNEMF9uakhOUnc4RmpOVUpfZWtnWW1UUmhQNlAyMTlZV09vZGl4Y182ZkJnZHo4Zml1RlBXcHM3RF9BeU9nWHdlazQ0aXI5azhxY3lEZW90cVlZR3JMQmMtZ1N0dlltS0NTN3lvaWJmY2Fla3ZYXzhLQUZRUmdUcQ?oc=5",
-      "publishedUtc": "2026-12-04T14:33:31Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "When is the Fed's next meeting? See the full schedule for 2026 and 2027. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTV8yM2tUeklocXVhZXp4bzB5M2tTZUQ0OWZ2d3BNNVF2Z2pIbzhyODJha0R1WUhOaDNicE9zcjhMdVFvQ2RaU21UVjl3ZzY1SlMxZlB4SjhJTWRERTFwU19CMmVuQVQtQm5PQnREMW5LS3Nwc3E1LWh3QTdCQklfRVQ3emYyaWlGMjBqaktvb2ZLbFBZSnlTT01KYWpMaldSdkh4dWVKR192S3AwLWNNQmk2R3E4RUk?oc=5",
-      "publishedUtc": "2026-12-04T14:00:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2ZYdWNBcFVtYjRBWENxcHljOVcxSk5GSGl1Q1VxVzdreDhmQVkzLU9GdmRfMTkwdG4ycHdOVFl5WEY4bkJHMlktTk00bXhmdzFzSXU4SnFFTUpPdVV4NmNCWVhaVUU4OXJ6U3NHS1Jfd1hkSTA1bFhSRlhaa3d4bnh2UEp6Q1R5dm5lTnlVSjlJdlZUdjhqTkh4dVkzMXNvWktyRg?oc=5",
-      "publishedUtc": "2026-12-04T13:36:07Z",
-      "source": "Google News aggregation",
-      "category": "labour",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-      "publishedUtc": "2026-12-04T11:35:59Z",
+      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEpFREZWNnVpcVBFY3pxbHBnbkFJTWRxZjlBOHNLdFkxb1JEVWdUX2VfWlJhU0dwZEFJc0RUY2w2THFBaWVjbkxpSGRubWxQdHdSYWJFdmc2VVhUX0F1S1gwYXYxcUlsQUY0T0pIQnhhNkNFRXFCWHA3M2xVZWRITtIBhgFBVV95cUxNN0wxOFpVd01FWG9EWlppMC02d1RtcG5wZ1V1a3N1bklHZGFHWDYzUk80cnMwa00yblpXZUdfQV9SMk1fVVRrM0c0OWZuSDlGWjQtN0hUWW1mMTNHVTZObmhSeTllcDZIUE85S2duamlXdE5hNExsamtsaDU2LUJveEF0Q1ZIQQ?oc=5",
+      "publishedUtc": "2026-11-23T08:00:00Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -4077,17 +4086,8 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Here Are the Key Takeaways From the US CPI Report for October - Bloomberg",
+      "title": "Here Are the Key Takeaways From the US CPI Report for October - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3ZabGtIOE5kUlRibm42YmhTUEEydkFDNTVYNW9NTzZCT0QwbTNSTzNfbW5wYVhaUGhrM19lM0hlTUtpZ3V2QWxPRkpMNkdVVFZRazQyQzZTamFOQlZhWVB4SVkwNjc5SU9fMlVtdm1NZFZYMVF5QlJiTi12Z1FpaWpPOTJXV0o1V2x3SlFsV0VzSnZKaGVWS09Bd09ocjdIVzN6SUtSR2V3ZGJFT0tlZmE5aUxqMjJnQll6MlNDVFJaVzA?oc=5",
-      "publishedUtc": "2026-11-10T08:00:00Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "October U.S. CPI Beats Forecasts as Core Inflation Stays Firm - Bitcoin Foundation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdHZLQURGVE1OUXlVUDFUdFNGdzk3UlZTb0hCdlNfV2hLZVhFNFlxbUVpXzJTNFQ1SjJCZHJkcjRRZzNlNlZHU01JOVF4ZHVrLXg2MlhwNFpydVM5SWRQampnLVZ0YTJwUEowRU9vWE9RUmk5a3VuR295Y2pQOEpmRFhob0tHYkRLWThFcVd6em5YVmdLdG5zZA?oc=5",
       "publishedUtc": "2026-11-10T08:00:00Z",
       "source": "Google News aggregation",
       "category": "inflation",
@@ -4097,6 +4097,15 @@
     {
       "title": "Gold prices down 2% on the day as US CPI rises more than expected - Kitco",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOV9mS1BKa1d2YmFyNkpBcmVzdzQwbF82bFh5RjRZSVcyeDZ0V1QyQ0xiSUY4SW9pQUZfbkpaWW1wbkVfb3pWcEY5bzFiX29VenI1X2hiQk02V00zSElkS015bDVxWkNJX3dFbjlMNWJVdVNMeGNzSWFlRFdlYzVqQ2Z0MHcybG1CUExJR3dOLVQ1Vm44ZExPWFBlYw?oc=5",
+      "publishedUtc": "2026-11-10T08:00:00Z",
+      "source": "Google News aggregation",
+      "category": "inflation",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "October U.S. CPI Beats Forecasts as Core Inflation Stays Firm - Bitcoin Foundation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdHZLQURGVE1OUXlVUDFUdFNGdzk3UlZTb0hCdlNfV2hLZVhFNFlxbUVpXzJTNFQ1SjJCZHJkcjRRZzNlNlZHU01JOVF4ZHVrLXg2MlhwNFpydVM5SWRQampnLVZ0YTJwUEowRU9vWE9RUmk5a3VuR295Y2pQOEpmRFhob0tHYkRLWThFcVd6em5YVmdLdG5zZA?oc=5",
       "publishedUtc": "2026-11-10T08:00:00Z",
       "source": "Google News aggregation",
       "category": "inflation",
@@ -4219,15 +4228,6 @@
       "category": "inflation",
       "impact": "high",
       "memoryWindowDays": 90
-    },
-    {
-      "title": "What the Fed's interest rate decision means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaDlWS0VRSklaemMzd3V4dllmTlZRbTQtOVV6WlA2SjlkcTI2LTl4RU1PTk93OHpIelZWUWczX1RfS0xCRHVnN0FlWUZBOFUtc2dWdjE1OXFaekxLWjR0b243b1VWRENCeko4OVFnSXBEVFhCeUhGVFQxMFZVby1CY3dNMG1ZR3JEd0dRWGgyblV2UjIxQkwxZXNjakpHV0dBWUtoeXJlUUpJR2pkaVFlRGEtMEZqd1M2UXlwT1RfRWlxbzhYQU1WdUxXWkh0MHZNa1J6QVl2SFliSVIzVmgwSjBoZ1V1RlZjUGloa2xIWmVBeURVSHNLcFNtM21LMXY2RHNTOQ?oc=5",
-      "publishedUtc": "2026-10-29T07:00:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
     }
   ],
   "errors": [],
@@ -4240,7 +4240,7 @@
   ],
   "headlineContinuity": {
     "freshCount": 36,
-    "retainedRecentCount": 53,
+    "retainedRecentCount": 41,
     "finalCount": 36,
     "maxRetainedAgeHours": 72
   },
@@ -4277,100 +4277,100 @@
     "ordinaryLookbackDays": 7,
     "cpiAndRatesLookbackDays": 90,
     "longMemoryDecayRequired": true,
-    "updatedAt": "2026-12-07T14:41:10Z"
+    "updatedAt": "2026-12-08T03:49:39Z"
   },
   "technical": {
     "status": "live",
     "source": "OANDA v20 practice",
-    "observedAt": "2026-12-07T14:41:14.277879659Z",
+    "observedAt": "2026-12-08T03:49:42.534283074Z",
     "symbol": "XAUUSD",
     "executionTimeframe": "4H",
-    "currentPrice": 3766.275,
-    "atr14": 51.376,
+    "currentPrice": 3788.655,
+    "atr14": 46.772,
     "structure4h": {
       "state": "bullish",
       "swingHighs": [
         {
-          "index": 268,
+          "index": 265,
           "time": "2026-11-25T02:00:00.000000000Z",
           "price": 3575.29
         },
         {
-          "index": 274,
+          "index": 271,
           "time": "2026-11-26T02:00:00.000000000Z",
           "price": 3607.245
         },
         {
-          "index": 281,
+          "index": 278,
           "time": "2026-11-27T06:00:00.000000000Z",
           "price": 3685.39
         },
         {
-          "index": 285,
+          "index": 282,
           "time": "2026-11-29T22:00:00.000000000Z",
           "price": 3704.49
         },
         {
-          "index": 294,
+          "index": 291,
           "time": "2026-12-01T10:00:00.000000000Z",
           "price": 3677.56
         },
         {
-          "index": 300,
+          "index": 297,
           "time": "2026-12-02T10:00:00.000000000Z",
           "price": 3679.935
         },
         {
-          "index": 306,
+          "index": 303,
           "time": "2026-12-03T10:00:00.000000000Z",
           "price": 3778.105
         },
         {
-          "index": 315,
+          "index": 312,
           "time": "2026-12-06T22:00:00.000000000Z",
           "price": 3823.34
         }
       ],
       "swingLows": [
         {
-          "index": 254,
-          "time": "2026-11-20T18:00:00.000000000Z",
-          "price": 3502.99
-        },
-        {
-          "index": 271,
+          "index": 268,
           "time": "2026-11-25T14:00:00.000000000Z",
           "price": 3426.805
         },
         {
-          "index": 276,
+          "index": 273,
           "time": "2026-11-26T10:00:00.000000000Z",
           "price": 3552.135
         },
         {
-          "index": 279,
+          "index": 276,
           "time": "2026-11-26T22:00:00.000000000Z",
           "price": 3557.685
         },
         {
-          "index": 283,
+          "index": 280,
           "time": "2026-11-27T14:00:00.000000000Z",
           "price": 3616.145
         },
         {
-          "index": 292,
+          "index": 289,
           "time": "2026-12-01T02:00:00.000000000Z",
           "price": 3587.385
         },
         {
-          "index": 298,
+          "index": 295,
           "time": "2026-12-02T02:00:00.000000000Z",
           "price": 3570.99
         },
         {
-          "index": 311,
+          "index": 308,
           "time": "2026-12-04T06:00:00.000000000Z",
           "price": 3630.72
+        },
+        {
+          "index": 316,
+          "time": "2026-12-07T14:00:00.000000000Z",
+          "price": 3747.495
         }
       ]
     },
@@ -4378,122 +4378,90 @@
       "state": "range",
       "swingHighs": [
         {
-          "index": 72,
+          "index": 71,
           "time": "2026-09-02T21:00:00.000000000Z",
           "price": 4510.93
         },
         {
-          "index": 83,
+          "index": 82,
           "time": "2026-09-17T21:00:00.000000000Z",
           "price": 4399.67
         },
         {
-          "index": 93,
+          "index": 92,
           "time": "2026-10-01T21:00:00.000000000Z",
           "price": 4227.53
         },
         {
-          "index": 99,
+          "index": 98,
           "time": "2026-10-11T21:00:00.000000000Z",
           "price": 4217.395
         },
         {
-          "index": 103,
+          "index": 102,
           "time": "2026-10-15T21:00:00.000000000Z",
           "price": 4199.08
         },
         {
-          "index": 111,
+          "index": 110,
           "time": "2026-10-27T21:00:00.000000000Z",
           "price": 4082.825
         },
         {
-          "index": 119,
+          "index": 118,
           "time": "2026-11-08T22:00:00.000000000Z",
           "price": 4148.71
         },
         {
-          "index": 134,
+          "index": 133,
           "time": "2026-11-29T22:00:00.000000000Z",
           "price": 3704.49
         }
       ],
       "swingLows": [
         {
-          "index": 89,
+          "index": 88,
           "time": "2026-09-27T21:00:00.000000000Z",
           "price": 4110.87
         },
         {
-          "index": 96,
+          "index": 95,
           "time": "2026-10-06T21:00:00.000000000Z",
           "price": 4066.535
         },
         {
-          "index": 101,
+          "index": 100,
           "time": "2026-10-13T21:00:00.000000000Z",
           "price": 4073.545
         },
         {
-          "index": 108,
+          "index": 107,
           "time": "2026-10-22T21:00:00.000000000Z",
           "price": 3975.65
         },
         {
-          "index": 113,
+          "index": 112,
           "time": "2026-10-29T21:00:00.000000000Z",
           "price": 3870.32
         },
         {
-          "index": 128,
+          "index": 127,
           "time": "2026-11-19T22:00:00.000000000Z",
           "price": 3502.99
         },
         {
-          "index": 131,
+          "index": 130,
           "time": "2026-11-24T22:00:00.000000000Z",
           "price": 3426.805
         },
         {
-          "index": 136,
+          "index": 135,
           "time": "2026-12-01T22:00:00.000000000Z",
           "price": 3570.99
         }
       ]
     },
     "orderBlocks": [
-      {
-        "side": "bullish",
-        "createdAt": "2026-11-25T18:00:00.000000000Z",
-        "blockCandleAt": "2026-11-25T10:00:00.000000000Z",
-        "zoneLow": 3467.435,
-        "zoneHigh": 3530.27,
-        "zoneMid": 3498.852,
-        "status": "untouched",
-        "quality": 82,
-        "bosLevel": 3575.29,
-        "displacementATR": 1.52,
-        "fairValueGap": false,
-        "liquiditySweep": true,
-        "premiumDiscountAligned": true,
-        "distanceATR": 4.43,
-        "planning": {
-          "limitReference": 3498.852,
-          "invalidationReference": 3459.215,
-          "targets": [
-            {
-              "price": 3778.105,
-              "rMultiple": 7.05
-            },
-            {
-              "price": 3823.34,
-              "rMultiple": 8.19
-            }
-          ],
-          "bestRMultiple": 8.19,
-          "passesRewardRiskGate": true
-        }
-      },
       {
         "side": "bearish",
         "createdAt": "2026-11-10T14:00:00.000000000Z",
@@ -4508,21 +4476,53 @@
         "fairValueGap": true,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 6.7,
+        "distanceATR": 6.78,
         "planning": {
           "limitReference": 4125.427,
-          "invalidationReference": 4156.93,
+          "invalidationReference": 4156.193,
           "targets": [
             {
-              "price": 3693.535,
-              "rMultiple": 13.71
+              "price": 3747.495,
+              "rMultiple": 12.28
             },
             {
-              "price": 3630.72,
-              "rMultiple": 15.7
+              "price": 3693.535,
+              "rMultiple": 14.04
             }
           ],
-          "bestRMultiple": 15.7,
+          "bestRMultiple": 14.04,
+          "passesRewardRiskGate": true
+        }
+      },
+      {
+        "side": "bullish",
+        "createdAt": "2026-11-25T18:00:00.000000000Z",
+        "blockCandleAt": "2026-11-25T10:00:00.000000000Z",
+        "zoneLow": 3467.435,
+        "zoneHigh": 3530.27,
+        "zoneMid": 3498.852,
+        "status": "untouched",
+        "quality": 81,
+        "bosLevel": 3575.29,
+        "displacementATR": 1.52,
+        "fairValueGap": false,
+        "liquiditySweep": true,
+        "premiumDiscountAligned": true,
+        "distanceATR": 5.45,
+        "planning": {
+          "limitReference": 3498.852,
+          "invalidationReference": 3459.952,
+          "targets": [
+            {
+              "price": 3823.34,
+              "rMultiple": 8.34
+            },
+            {
+              "price": 3886.895,
+              "rMultiple": 9.98
+            }
+          ],
+          "bestRMultiple": 9.98,
           "passesRewardRiskGate": true
         }
       },
@@ -4540,21 +4540,21 @@
         "fairValueGap": true,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 8.1,
+        "distanceATR": 8.31,
         "planning": {
           "limitReference": 4179.265,
-          "invalidationReference": 4193.1,
+          "invalidationReference": 4192.363,
           "targets": [
             {
-              "price": 3693.535,
-              "rMultiple": 35.11
+              "price": 3747.495,
+              "rMultiple": 32.96
             },
             {
-              "price": 3630.72,
-              "rMultiple": 39.65
+              "price": 3693.535,
+              "rMultiple": 37.08
             }
           ],
-          "bestRMultiple": 39.65,
+          "bestRMultiple": 37.08,
           "passesRewardRiskGate": true
         }
       },
@@ -4572,21 +4572,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 2.19,
+        "distanceATR": 2.99,
         "planning": {
           "limitReference": 3637.975,
-          "invalidationReference": 3622.5,
+          "invalidationReference": 3623.237,
           "targets": [
             {
-              "price": 3778.105,
-              "rMultiple": 9.06
+              "price": 3823.34,
+              "rMultiple": 12.58
             },
             {
-              "price": 3823.34,
-              "rMultiple": 11.98
+              "price": 3886.895,
+              "rMultiple": 16.89
             }
           ],
-          "bestRMultiple": 11.98,
+          "bestRMultiple": 16.89,
           "passesRewardRiskGate": true
         }
       },
@@ -4598,27 +4598,27 @@
         "zoneHigh": 3567.5,
         "zoneMid": 3566.535,
         "status": "untouched",
-        "quality": 79,
+        "quality": 78,
         "bosLevel": 3607.245,
         "displacementATR": 1.07,
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 3.7,
+        "distanceATR": 4.65,
         "planning": {
           "limitReference": 3566.535,
-          "invalidationReference": 3557.35,
+          "invalidationReference": 3558.087,
           "targets": [
             {
-              "price": 3778.105,
-              "rMultiple": 23.03
+              "price": 3823.34,
+              "rMultiple": 30.4
             },
             {
-              "price": 3823.34,
-              "rMultiple": 27.96
+              "price": 3886.895,
+              "rMultiple": 37.92
             }
           ],
-          "bestRMultiple": 27.96,
+          "bestRMultiple": 37.92,
           "passesRewardRiskGate": true
         }
       },
@@ -4636,21 +4636,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 5.59,
+        "distanceATR": 5.56,
         "planning": {
           "limitReference": 4055.465,
-          "invalidationReference": 4074.3,
+          "invalidationReference": 4073.563,
           "targets": [
             {
-              "price": 3693.535,
-              "rMultiple": 19.22
+              "price": 3747.495,
+              "rMultiple": 17.02
             },
             {
-              "price": 3630.72,
-              "rMultiple": 22.55
+              "price": 3693.535,
+              "rMultiple": 20.0
             }
           ],
-          "bestRMultiple": 22.55,
+          "bestRMultiple": 20.0,
           "passesRewardRiskGate": true
         }
       },
@@ -4668,21 +4668,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": false,
-        "distanceATR": 1.82,
+        "distanceATR": 1.42,
         "planning": {
           "limitReference": 3871.257,
-          "invalidationReference": 3899.295,
+          "invalidationReference": 3898.558,
           "targets": [
             {
-              "price": 3693.535,
-              "rMultiple": 6.34
+              "price": 3747.495,
+              "rMultiple": 4.53
             },
             {
-              "price": 3630.72,
-              "rMultiple": 8.58
+              "price": 3693.535,
+              "rMultiple": 6.51
             }
           ],
-          "bestRMultiple": 8.58,
+          "bestRMultiple": 6.51,
           "passesRewardRiskGate": true
         }
       },
@@ -4700,21 +4700,21 @@
         "fairValueGap": false,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 7.28,
+        "distanceATR": 7.41,
         "planning": {
           "limitReference": 4136.953,
-          "invalidationReference": 4150.445,
+          "invalidationReference": 4149.708,
           "targets": [
             {
-              "price": 3693.535,
-              "rMultiple": 32.86
+              "price": 3747.495,
+              "rMultiple": 30.53
             },
             {
-              "price": 3630.72,
-              "rMultiple": 37.52
+              "price": 3693.535,
+              "rMultiple": 34.76
             }
           ],
-          "bestRMultiple": 37.52,
+          "bestRMultiple": 34.76,
           "passesRewardRiskGate": false
         }
       }
@@ -4727,27 +4727,27 @@
       "zoneHigh": 3530.27,
       "zoneMid": 3498.852,
       "status": "untouched",
-      "quality": 82,
+      "quality": 81,
       "bosLevel": 3575.29,
       "displacementATR": 1.52,
       "fairValueGap": false,
       "liquiditySweep": true,
       "premiumDiscountAligned": true,
-      "distanceATR": 4.43,
+      "distanceATR": 5.45,
       "planning": {
         "limitReference": 3498.852,
-        "invalidationReference": 3459.215,
+        "invalidationReference": 3459.952,
         "targets": [
           {
-            "price": 3778.105,
-            "rMultiple": 7.05
+            "price": 3823.34,
+            "rMultiple": 8.34
           },
           {
-            "price": 3823.34,
-            "rMultiple": 8.19
+            "price": 3886.895,
+            "rMultiple": 9.98
           }
         ],
-        "bestRMultiple": 8.19,
+        "bestRMultiple": 9.98,
         "passesRewardRiskGate": true
       }
     },
@@ -4765,49 +4765,25 @@
       "fairValueGap": true,
       "liquiditySweep": true,
       "premiumDiscountAligned": true,
-      "distanceATR": 6.7,
+      "distanceATR": 6.78,
       "planning": {
         "limitReference": 4125.427,
-        "invalidationReference": 4156.93,
+        "invalidationReference": 4156.193,
         "targets": [
           {
-            "price": 3693.535,
-            "rMultiple": 13.71
+            "price": 3747.495,
+            "rMultiple": 12.28
           },
           {
-            "price": 3630.72,
-            "rMultiple": 15.7
+            "price": 3693.535,
+            "rMultiple": 14.04
           }
         ],
-        "bestRMultiple": 15.7,
+        "bestRMultiple": 14.04,
         "passesRewardRiskGate": true
       }
     },
     "candles4h": [
-      {
-        "time": "2026-11-04T06:00:00.000000000Z",
-        "open": 3997.715,
-        "high": 4048.725,
-        "low": 3996.235,
-        "close": 4041.42,
-        "volume": 149432
-      },
-      {
-        "time": "2026-11-04T10:00:00.000000000Z",
-        "open": 4041.47,
-        "high": 4051.615,
-        "low": 4030.53,
-        "close": 4046.575,
-        "volume": 117889
-      },
-      {
-        "time": "2026-11-04T14:00:00.000000000Z",
-        "open": 4046.475,
-        "high": 4070.355,
-        "low": 4029.12,
-        "close": 4066.04,
-        "volume": 179324
-      },
       {
         "time": "2026-11-04T18:00:00.000000000Z",
         "open": 4066.06,
@@ -5903,17 +5879,33 @@
         "low": 3750.72,
         "close": 3757.71,
         "volume": 110223
+      },
+      {
+        "time": "2026-12-07T14:00:00.000000000Z",
+        "open": 3757.65,
+        "high": 3789.085,
+        "low": 3747.495,
+        "close": 3750.75,
+        "volume": 156757
+      },
+      {
+        "time": "2026-12-07T18:00:00.000000000Z",
+        "open": 3750.705,
+        "high": 3783.205,
+        "low": 3750.285,
+        "close": 3781.075,
+        "volume": 82331
+      },
+      {
+        "time": "2026-12-07T22:00:00.000000000Z",
+        "open": 3785.44,
+        "high": 3795.415,
+        "low": 3761.55,
+        "close": 3785.01,
+        "volume": 97099
       }
     ],
     "candles1d": [
-      {
-        "time": "2026-08-16T21:00:00.000000000Z",
-        "open": 4372.68,
-        "high": 4428.89,
-        "low": 4367.29,
-        "close": 4416.68,
-        "volume": 620944
-      },
       {
         "time": "2026-08-17T21:00:00.000000000Z",
         "open": 4416.205,
@@ -6545,6 +6537,14 @@
         "low": 3630.72,
         "close": 3794.59,
         "volume": 1025421
+      },
+      {
+        "time": "2026-12-06T22:00:00.000000000Z",
+        "open": 3785.665,
+        "high": 3823.34,
+        "low": 3747.495,
+        "close": 3781.075,
+        "volume": 860782
       }
     ],
     "method": "BOS + displacement + last opposing candle; FVG/liquidity/premium-discount confluence; invalidation by 4H close beyond distal edge",
@@ -6569,52 +6569,53 @@
   },
   "signals": {
     "status": "live",
-    "generatedAt": "2026-12-07T14:41:15.240036Z",
+    "generatedAt": "2026-12-08T03:49:42.658575Z",
     "buyLimit": {
       "side": "buy",
       "status": "no-signal",
       "action": "NO BUY LIMIT SIGNAL",
-      "generatedAt": "2026-12-07T14:41:15.240036Z",
-      "marketObservedAt": "2026-12-07T14:41:14.277879659Z",
-      "validUntil": "2026-12-07T14:56:15.240036Z",
-      "currentPrice": 3766.275,
+      "generatedAt": "2026-12-08T03:49:42.658575Z",
+      "marketObservedAt": "2026-12-08T03:49:42.534283074Z",
+      "validUntil": "2026-12-08T04:04:42.658575Z",
+      "currentPrice": 3788.655,
       "entryZoneLow": 3467.435,
       "entryZoneHigh": 3530.27,
       "limitPrice": 3498.852,
-      "stopLossReference": 3459.215,
+      "stopLossReference": 3459.952,
       "tp1Reference": 3575.29,
       "tp2Reference": 3607.245,
-      "rrTp1": 1.93,
-      "rrTp2": 2.73,
-      "orderBlockQuality": 82,
+      "rrTp1": 1.96,
+      "rrTp2": 2.79,
+      "orderBlockQuality": 81,
       "confluenceCount": 2,
       "confidenceScore": 0,
-      "macroScore": 2.79,
-      "macroAgreementPct": 8,
+      "macroScore": -0.5,
+      "macroAgreementPct": 2,
       "layers": {
-        "fresh": 14.57,
-        "weekly": 4.68,
-        "regime": -13.53,
-        "market": -2.94,
-        "bullishCount": 2,
+        "fresh": 9.25,
+        "weekly": 2.93,
+        "regime": -13.34,
+        "market": 0.67,
+        "bullishCount": 1,
         "bearishCount": 1,
         "marketInputs": 3
       },
       "nextEvent": {
         "name": "ADP Employment Change 4-week average",
         "dateUtc": "2026-12-08T13:15:00Z",
-        "minutesAway": 1354
+        "minutesAway": 565
       },
       "reasons": [
-        "Macro score +2.8 with 2 bullish layers",
+        "Macro score -0.5 with 1 bullish layers",
         "4H structure bullish; daily structure range",
-        "Bullish order block quality 82/100"
+        "Bullish order block quality 81/100"
       ],
       "blockers": [
-        "Macro gold score is not bullish enough (+2.8).",
+        "Macro gold score is not bullish enough (-0.5).",
+        "Fewer than two independent macro layers are bullish.",
         "A meaningful macro layer still conflicts with the bullish case.",
-        "Macro agreement is too low (8%).",
-        "Buy zone is 5.2 ATR below current price; too far away for an up-to-date pending signal."
+        "Macro agreement is too low (2%).",
+        "Buy zone is 6.2 ATR below current price; too far away for an up-to-date pending signal."
       ],
       "rulesVersion": "buy-limit-v2",
       "notice": "Planning signal only. It does not guarantee a safe or profitable trade; refresh immediately before using a pending order."
@@ -6623,14 +6624,14 @@
       "side": "sell",
       "status": "no-signal",
       "action": "NO SELL LIMIT SIGNAL",
-      "generatedAt": "2026-12-07T14:41:15.240036Z",
-      "marketObservedAt": "2026-12-07T14:41:14.277879659Z",
-      "validUntil": "2026-12-07T14:56:15.240036Z",
-      "currentPrice": 3766.275,
+      "generatedAt": "2026-12-08T03:49:42.658575Z",
+      "marketObservedAt": "2026-12-08T03:49:42.534283074Z",
+      "validUntil": "2026-12-08T04:04:42.658575Z",
+      "currentPrice": 3788.655,
       "entryZoneLow": 4102.145,
       "entryZoneHigh": 4148.71,
       "limitPrice": 4125.427,
-      "stopLossReference": 4156.93,
+      "stopLossReference": 4156.193,
       "tp1Reference": null,
       "tp2Reference": null,
       "rrTp1": null,
@@ -6638,34 +6639,34 @@
       "orderBlockQuality": 82,
       "confluenceCount": 3,
       "confidenceScore": 0,
-      "macroScore": 2.79,
-      "macroAgreementPct": 8,
+      "macroScore": -0.5,
+      "macroAgreementPct": 2,
       "layers": {
-        "fresh": 14.57,
-        "weekly": 4.68,
-        "regime": -13.53,
-        "market": -2.94,
-        "bullishCount": 2,
+        "fresh": 9.25,
+        "weekly": 2.93,
+        "regime": -13.34,
+        "market": 0.67,
+        "bullishCount": 1,
         "bearishCount": 1,
         "marketInputs": 3
       },
       "nextEvent": {
         "name": "ADP Employment Change 4-week average",
         "dateUtc": "2026-12-08T13:15:00Z",
-        "minutesAway": 1354
+        "minutesAway": 565
       },
       "reasons": [
-        "Macro score +2.8 with 1 bearish layers",
+        "Macro score -0.5 with 1 bearish layers",
         "4H structure bullish; daily structure range",
         "Bearish order block quality 82/100"
       ],
       "blockers": [
         "4H structure is bullish, not bearish.",
-        "Macro gold score is not bearish enough (+2.8).",
+        "Macro gold score is not bearish enough (-0.5).",
         "Fewer than two independent macro layers are bearish.",
         "A meaningful macro layer still conflicts with the bearish case.",
-        "Macro agreement is too low (8%).",
-        "Sell zone is 7.0 ATR above current price; too far away for an up-to-date pending signal.",
+        "Macro agreement is too low (2%).",
+        "Sell zone is 7.2 ATR above current price; too far away for an up-to-date pending signal.",
         "No nearby 4H structural target offers a realistic 1.8R\u20136R reward/risk window."
       ],
       "rulesVersion": "sell-limit-v1",
