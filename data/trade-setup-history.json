@@ -1,15 +1,53 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T14:34:13Z",
+  "updatedAt": "2026-12-16T22:19:26Z",
   "calibration": {
-    "completed": 33,
+    "completed": 34,
     "wins": 14,
-    "winRate": 0.4242,
-    "averageR": 4.775,
-    "factor": 0.891,
+    "winRate": 0.4118,
+    "averageR": 4.605,
+    "factor": 0.883,
     "minimumSamplesForAdjustment": 30
   },
   "setups": [
+    {
+      "key": "bearish|2026-12-15T14:00:00.000000000Z|3675.075|3719.985",
+      "side": "bearish",
+      "createdAt": "2026-12-16T10:00:00.000000000Z",
+      "blockCandleAt": "2026-12-15T14:00:00.000000000Z",
+      "zoneLow": 3675.075,
+      "zoneHigh": 3719.985,
+      "quality": 72,
+      "confluence": {
+        "fairValueGap": true,
+        "liquiditySweep": false,
+        "premiumDiscountAligned": false
+      },
+      "planning": {
+        "limitReference": 3697.53,
+        "invalidationReference": 3725.564,
+        "targets": [
+          {
+            "price": 3652.435,
+            "rMultiple": 1.61
+          },
+          {
+            "price": 3641.615,
+            "rMultiple": 1.99
+          }
+        ],
+        "bestRMultiple": 1.99,
+        "passesRewardRiskGate": true
+      },
+      "source": "OANDA v20 practice",
+      "firstObservedAt": "2026-12-16T22:19:26Z",
+      "status": "waiting",
+      "triggerIndex": null,
+      "triggeredAt": null,
+      "completedAt": null,
+      "bestR": 0.0,
+      "outcomeR": null
+    },
     {
       "key": "bearish|2026-12-10T10:00:00.000000000Z|3761.325|3831.87",
       "side": "bearish",
@@ -79,12 +117,12 @@
       },
       "source": "OANDA v20 practice",
       "firstObservedAt": "2026-12-05T01:14:53Z",
-      "status": "triggered",
+      "status": "stopped",
       "triggerIndex": 26,
       "triggeredAt": "2026-12-11T02:00:00.000000000Z",
-      "completedAt": null,
+      "completedAt": "2026-12-16T14:00:00.000000000Z",
       "bestR": 0.0,
-      "outcomeR": null
+      "outcomeR": -1.0
     },
     {
       "key": "bullish|2026-12-03T02:00:00.000000000Z|3645.88|3662.54",
