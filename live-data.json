@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:14:24Z",
+  "generatedAt": "2026-12-16T14:34:13Z",
   "calendarStatus": "live",
   "counts": {
     "events": 189,
@@ -12,8 +12,8 @@
     "market": "live-or-delayed",
     "headlineContinuity": "recent-snapshot-fallback",
     "signalPolicy": "medium-high-only; 7d ordinary; 90d CPI-rates",
-    "xauProgrammatic": "oanda-live",
-    "technical4h": "live"
+    "xauProgrammatic": "not-configured",
+    "technical4h": "not-configured"
   },
   "events": [
     {
@@ -2811,8 +2811,8 @@
       "dateUtc": "2026-12-16T13:30:00Z",
       "periodDateUtc": "2026-11-01T00:00:00Z",
       "name": "Retail Sales (MoM)",
-      "actual": null,
-      "revised": null,
+      "actual": 0.0,
+      "revised": 0.3,
       "consensus": 0.0,
       "previous": 0.2,
       "unit": "%",
@@ -2829,9 +2829,9 @@
       "dateUtc": "2026-12-16T13:30:00Z",
       "periodDateUtc": "2026-11-01T00:00:00Z",
       "name": "Retail Sales Control Group",
-      "actual": null,
-      "revised": null,
-      "consensus": null,
+      "actual": 0.7,
+      "revised": 0.4,
+      "consensus": 0.4,
       "previous": 0.6,
       "unit": "%",
       "volatility": "HIGH",
@@ -2847,7 +2847,7 @@
       "dateUtc": "2026-12-16T13:30:00Z",
       "periodDateUtc": "2026-11-01T00:00:00Z",
       "name": "Retail Sales ex Autos (MoM)",
-      "actual": null,
+      "actual": 0.0,
       "revised": null,
       "consensus": -0.1,
       "previous": 0.6,
@@ -2883,7 +2883,7 @@
       "dateUtc": "2026-12-16T14:15:00Z",
       "periodDateUtc": "2026-11-01T00:00:00Z",
       "name": "Industrial Production (MoM)",
-      "actual": null,
+      "actual": -0.1,
       "revised": null,
       "consensus": 0.1,
       "previous": -0.4,
@@ -2921,7 +2921,7 @@
       "name": "S&P Global Manufacturing PMI",
       "actual": null,
       "revised": null,
-      "consensus": null,
+      "consensus": 54.0,
       "previous": 53.8,
       "unit": null,
       "volatility": "HIGH",
@@ -2939,7 +2939,7 @@
       "name": "S&P Global Services PMI",
       "actual": null,
       "revised": null,
-      "consensus": null,
+      "consensus": 54.5,
       "previous": 53.8,
       "unit": null,
       "volatility": "HIGH",
@@ -3173,7 +3173,7 @@
       "name": "Core Personal Consumption Expenditures (QoQ)",
       "actual": null,
       "revised": null,
-      "consensus": null,
+      "consensus": 2.5,
       "previous": 2.5,
       "unit": "%",
       "volatility": "MEDIUM",
@@ -3245,7 +3245,7 @@
       "name": "Gross Domestic Product Annualized",
       "actual": null,
       "revised": null,
-      "consensus": null,
+      "consensus": 4.3,
       "previous": 4.3,
       "unit": "%",
       "volatility": "MEDIUM",
@@ -3353,7 +3353,7 @@
       "name": "Personal Consumption Expenditures Prices (QoQ)",
       "actual": null,
       "revised": null,
-      "consensus": null,
+      "consensus": 2.1,
       "previous": 2.1,
       "unit": "%",
       "volatility": "MEDIUM",
@@ -3420,36 +3420,8 @@
     }
   ],
   "market": {
-    "xau": {
-      "label": "Gold / XAUUSD",
-      "symbol": "XAU_USD",
-      "name": "Gold / XAUUSD",
-      "price": 3691.13,
-      "previous": null,
-      "changePct": null,
-      "deltaBps": null,
-      "date": "2026-12-16",
-      "time": "03:14:26",
-      "kind": "gold",
-      "source": "OANDA v20 practice",
-      "live": true,
-      "observedAt": "2026-12-16T03:14:26.531981047Z"
-    },
-    "dxy": {
-      "label": "Synthetic US Dollar Index",
-      "symbol": "DXY-synthetic",
-      "name": "Synthetic DXY from six FX pairs",
-      "price": 105.9726,
-      "previous": null,
-      "changePct": null,
-      "deltaBps": null,
-      "date": "2026-12-16",
-      "time": "03:14:26",
-      "kind": "index",
-      "source": "OANDA v20 practice \u00b7 DXY formula",
-      "live": true,
-      "observedAt": "2026-12-16T03:14:26.531981047Z"
-    },
+    "xau": null,
+    "dxy": null,
     "us2y": {
       "label": "US 2Y Treasury yield",
       "symbol": "BC_2YEAR",
@@ -3492,54 +3464,183 @@
   },
   "headlines": [
     {
-      "title": "Vietnam\u2019s \u2018Gold Standard\u2019 U.S. Deal: Turning A Tariff Threat Into A Trade Partnership \u2013 OpEd - Eurasia Review",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGo3VVl3RC01eXpFN2xOSVhYbkpuNXFGTkNWU28xZ2cyWVZrUG5KaGNpRGxhZjR2c0Y1cTNLVWlMTlZfWU1Yc1VjTGxaZmRBS1pHajhoVm9SVlo1XzFPVW1EZzNXbW1TdkJFaDNPRmNWVm5EUDlwekU2SHhPTEZNRWxSMURsOU9YZ25qZ09fV25kWUxWVldrWGd5dl91YWpmVlQ3Z2ZrVXJxT3YzbDVFWGhGRHcwZ09LS1VWWm5YNmRjYVk?oc=5",
-      "publishedUtc": "2026-12-16T02:35:01Z",
+      "title": "U.S. Retail Sales Remained Stable in November - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTVtZ2NmeGxQalpiQ3FzNU1mQm5CbEt2M3ZfNXNSRFFxdzlOTEpYcU4xWHo5RVFGT0s5REp0LWc1a1JOVlhPendYU0NhV1JBRFdYblA3Qjl0SzRrdVRZMXRUSDBwZkFWNHVYblN3d1A4YjdDNkNFb2o3a3NraDNXbnlDREZlMWVKZ1J6cU52R0M?oc=5",
+      "publishedUtc": "2026-12-16T14:27:14Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM Report - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYm9FZEpFMjl0NnJmdFFfME5RTkZjeWJnWUVjaUtVcUtwbi1zTm9RaXhwb0N2V1o0QVl3dHlMYkRtZFl1RFNldm1UTjBZUjl2cEFoNVE4clk5alJ6Xzc0cFpJcG11N0hWa3ZqY29JS0hjRURfaFNCS2RhYmZWTGUyUGNTakdmdVlfN1djY0s2ZS1Gc3pwNjVUX1ZGMHlNTi1jSTJhb0NpVm8tODZlNUUwNDBRaEN0ZWJJeWp4SA?oc=5",
+      "publishedUtc": "2026-12-16T14:14:20Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US retail sales hold flat at $748.7 billion in November, up 6.2% year over year - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rWDJoMl9LQW9vemdObHZRdEM4X2N3OXVGUkpnZlRabjU1cjZaZEE1NkxFelhpMk1ZcEcyelBiOGt4T19SVU9FdVFzcTFrSFJGWXpHaDE2a1dMMkNa?oc=5",
+      "publishedUtc": "2026-12-16T14:12:33Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "U.S. Retail Sales Remained Stable in November - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTFoVXl0MXU1TmdkY1JUQk5BU29MTVFCRXAxTl9uQ01PSUZFVHFIRlc2LW5TTzJkUTNMTWRQX1k1UkZBQmNuUFVZZ3VWak1EaFFBU29tWTZOUzM0OEJZUUJOZURxcFJlTUVWQWZCWUlpNTFmZ3VKamR6UzJQNUx2TjVyRUVQT1hacnRpUV92OTVCWmM?oc=5",
+      "publishedUtc": "2026-12-16T14:08:00Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "publishedUtc": "2026-12-16T14:00:00Z",
+      "source": "Federal Reserve",
+      "category": "rates",
+      "primarySource": true,
+      "officialText": "economy and monetary policy and provide a brief update on banking conditions.1 Economic growth has gained momentum this year, and the labor market has improved. Amid rapid technological change and ongoing geopolitical tensions, inflation pressures have persisted and have shown recent signs of broadening. Bringing inflation down remains my priority. But I am also watching developments on energy prices and super intelligence\u2014which I will refer to as SI\u2014and how each will influence the risks to achieving the Federal Reserve's maximum employment and price stability mandates. Update on the Most Recent FOMC Meeting Beginning with the decision at last week's FOMC meeting, the Committee voted to raise the target range for the federal funds rate by 1/4 percentage point, bringing it to 4 to 4-1/4 percent, which I supported. As I mentioned at the outset of my remarks, the labor market has improved since last year, but inflation remains elevated and more persistent than I expected. As I look ahead, I will be paying close attention to how inflation pressures evolve. But economic growth has remained uneven, with interest rate sensitive sectors, like residential and commercial real estate investment, outside of power and data centers, continuing to decline. Labor Market Conditions Labor market conditions have improved since last year, but the data have been volatile and challenging to interpret. The unemployment rate edged down further to 4.0 percent in November. Payroll employment ticked down in November after having surprised to the upside in October, but job gains have averaged above last year's anemic pace and have broadened across industries to an extent comparable to 2023. Low household survey response rates make the unemployment data harder to interpret and reduce my confidence in their reliability. In my view, the unemployment rate overstates the health of the labor market. Much of this year's decline in unemployment reflects lower layoffs in sectors that rely on foreign workers rather than a broad pickup in hiring. Although relatively stable, the labor market does not appear to be tight, as wage growth has slowed to a modest pace at or even below what would be expected given strong productivity gains. In other words, labor costs are not what is driving inflation today. Inflation Progress on lowering inflation has stalled over the past two years. The latest consumer and producer price index data indicate that 12-month core personal consumption expenditures (PCE) inflation moved up further to 3.4 percent in November, with headline inflation at 3.7 percent. In addition to a two-tenths upward bias implied by last year's government shutdown, this year's rise in PCE inflation through November can largely be explained by two factors: higher energy prices and higher prices for inputs used in the SI buildout. As disruptions to energy markets have persisted, higher energy costs appear to be passing through to prices of the most exposed goods and services.2 Over the past two years, a few sector-specific shocks related to tariffs, SI investment, and energy markets have raised inflation as relative prices changed to enable resources to reallocate and to rebalance demand and supply.",
+      "officialTextSource": "Federal Reserve page text",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "U.S. retail sales unchanged in November - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGRBNkhaU2JnVmZxMHZvVWdXZlZ6RVdNdVprX3FwendiaC1DWXQyYUExUFZyNFMtb3YxeHBRNkFVV2YwYVQ2MjMyMGEzazRZYjk5UlVaRHBKLUlFUGotVkl2UkRoeTBFLWxmeE81QlVpdlRiWUN6MjhIVHRRazBNbWs0OWduRHRsdlMxNlZ1OEJpSmdYSU14Mkl4TGs?oc=5",
+      "publishedUtc": "2026-12-16T13:50:02Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US retail sales unchanged in November as expected - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
+      "publishedUtc": "2026-12-16T13:49:43Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US retail sales unchanged in November as expected - The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeHRBZ3QxcjIzam1IYTIyd3FhTXdOZlhTRXZTLURNOHdpdUczYTlNZno0WDJxX3JCRTg2dEtJRFV5M3owTEE3ZXBwbXF5SUVJZk5aZUcyVjhlZnhpMUN5Vy1mOG9sVUY4M1UyZEY0STVjajFFYmNKZGoxOXZKMk9Fd0s1RjVfbDJrWkdFRGEtZlFwUWU4SGlEaGNtRlJsM3FTSW94Y2Ftb2ZMNTVDc21PTnpUWGx4N05FVUFJNVNPUTZiV3dxXzVWdDV5eUYwR2lDWFdaZGxFTHBaSFo0dUxTMVlhdw?oc=5",
+      "publishedUtc": "2026-12-16T13:48:57Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US Retail Sales Flat as Gas-Price Drop Masks Broad Resilience - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
+      "publishedUtc": "2026-12-16T13:45:34Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US retail sales unchanged in November as expected - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWFRN20zdmktS2wzYlQwOHpkQXItSEs5WUJTX2VyWmRpS0o3OFhyaGVYNUkzYWJvbXpiTXN2MVJibTBQRFYxMW53b0xDV1dBLXc4RDFYWDg1azQzLWpRQWZJZ0RoS2pteEY4X1Y1YlYtZFBVeHlVYW9xSm5jZnNIMnFROGlXM3NNLWUydUxFREZJWFIzWHkzTUdETXE5d0kxTzdtQW5kR18wTW1pMlBHZWt3dWFBQWp3U2NN?oc=5",
+      "publishedUtc": "2026-12-16T13:36:22Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "U.S. Retail Sales Virtually Unchanged In November - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkRtTTdUa2k0UkxIclU1alRlZ0xDMnVlRjBNaVdKLUl1SmRORFFFVmstdVBkQnBtcWdRWHhEeDBOM2tBakloV0VDRklXaURqNXl4UVNvVkRJc2EtdTdVZnRKMlhnZl8xd09ZTGdza3dKcFFZZzhHUTJiOU1nYXBKeGhn?oc=5",
+      "publishedUtc": "2026-12-16T13:33:00Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US retail sales unchanged in November - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPenNsZ3JfUXV6UnB1OUdaM3JLUFNFS0FmSkFVRFpzenc4b1h2SGNoVWRsbXFUSUhFZlQ2MlF0RXQyd0pNT0RIeFUyRmRUYTNSNTJpUWpWak5DRUM5cm9YMU9hU3NCUmRoZzhuZ0MzRVppSFJSUXpaUjFnaHZ4dW85NTBaOTVxbjFjMHc?oc=5",
+      "publishedUtc": "2026-12-16T13:31:00Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US Retail Sales Flat In November, But Core Spending Held Up - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTVITkkyY3lkclQ4RHY4OXAtTlR1T1RzbFBMQlZZNy1RcUNiZjlWNFhMTWpaYy1va19sNTRnYy13OHNnTkg2THRaN3dscUVncmtQQnlHbHh0VEFJTzczODB2bzJRRko1Mmt0azVTdkhMZEJxelJxdndEUFhSZXpEdEIza1I4bHNacE9NZVhVeDA?oc=5",
+      "publishedUtc": "2026-12-16T12:48:10Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
+      "publishedUtc": "2026-12-16T11:21:38Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
     },
     {
-      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1VMzJneGt4dnhVVXdIbzVoZTJTU3hTNzVwLW5jRkFOWXJZRm9pTVJkekxOSVQzcTFvUkNWN0dhODduMmUzVENZRHdOODRtTDBwcVpzd1A3N0o0ZG1Zc2w0ZFNJbU1BeV94NnFuSGUxNHFyUlcycXZxM3oxVFRkT3pPRVUxaDNnNlBjS1E3ZXNnRmRmeGhRQzRHRkJUYS1hTE5qZw?oc=5",
-      "publishedUtc": "2026-12-16T01:20:00Z",
+      "title": "Barrick evacuates all remaining people from Reko Diq mine after militant attack, memo says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUG1rTEpDejFRUGdUM3FSclhZODY4X3RCTmdqbkhjbnd1MXB5S1Vld3Z4QmgyXzZrVXJqNkFIbDBNOFhzT1FaNjJoNTNTYklaMDNyUWdVNWJqZ0xWcHZTeERaOWNONmYzOGF2aUtOYTcwREFMS3N1MERCREVWQVhXOWF6T2pvX1hkcGpVZ1lXY3BKcm44aEFERVQ1OTV6UzRGRTJYS3ZYQUI2ZFNfWEJIM0VBNEVvSmdHR1BlemwtSmhpc0RqVXBWUk0zajkzYWM?oc=5",
+      "publishedUtc": "2026-12-16T10:07:33Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "publishedUtc": "2026-12-16T10:07:00Z",
+      "source": "Google News aggregation",
+      "category": "business",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Wall Street Futures Gain 1% as AI Stocks Rebound Ahead of US Retail Sales Data: Dow Jones, S&P, Nasdaq - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEIyTmxwQWQxZnZRNFJXMXhRY0d2QjZveEVFRjI4bXB2X2tGTWdIM3lySDhkdmtSclRYZ3B5d0E5REU2MUdCazBGV2JLajJBMHc1V1BIT0Z3cGxXSmdzNjR2V2N5WmZIaGtKX2lZdEYxNVRuZ0FRb3JDQ1p0SnNYNw?oc=5",
+      "publishedUtc": "2026-12-16T10:00:05Z",
+      "source": "Google News aggregation",
+      "category": "consumer",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "US Treasury Yields Steady as Market Prices 80% Odds of January Fed Rate Hike - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwdzR4Skw0SWQ3amxiOGJ3aHVpVzVfa1UzUDNtWEt2UkYwcjdYSHltMzJtWkJwdEt1MWdyYXg1VzhnZHhWMWJVU2tDc0RTOEZUakh6Ng?oc=5",
+      "publishedUtc": "2026-12-16T08:14:10Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "Exclusive: Trump\u2019s tariff changes delayed overseas ballots, disenfranchised voters - Democracy Docket",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaU9IdHk3Q0JONlllZ0xRVS1OS2gyVGEyY2FVSGs2b1dTZ0tPMlBmYU96OGJycGVCQ0pxeUl3QUdLbHJqUUlBcl9HaTNyMFNPdE5kVkdSNXZ6UFJUcTFvelRLQjZtcmVNOERkWjFvMUgtazRCZkljSHVObE5ZTl96bjVrYzFoMmZGSmp2TkZPUTc3N2t0bm4tX3d3eVBaMWxvTW52UXFTUnZWWVBNbm5OYVJzUGNmNVNNTV8zZEo3NkJfdw?oc=5",
-      "publishedUtc": "2026-12-15T22:13:44Z",
+      "title": "Why Modern Wars Last So Long - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWDFnTEJ5WkFEU0dtU2ZTeTdfMDNZNGhHbWRVSHNpY01BeW50WUVLWEstcldVc1ZvcXkxSUFPOS1KX0FLN0JvTDZnVW9Fc0ZuQWVOVHk4QlZkUGo2VWt1ajB4Z3dyMzJCR0lpNGZjZ1hRbkZJMjVDSFRheFQ3Tnc?oc=5",
+      "publishedUtc": "2026-12-16T05:40:00Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
     },
     {
-      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
-      "publishedUtc": "2026-12-15T22:12:18Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability - NPR",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNmh6ZG1UdHdWQm04WXRNakYwcGhaV3VIaXhxRTY0MnAxelByOW1HMXg0eWFiN25nMUtmckNWYnV3Wm1EbnRBRGFaNi1jOTVaa05nSXBMOUVTT1g2TDk5WUdMRnhQMmNlZGVFVjkxeWpUZDY2b0JZb3VhUzhGNzdqWjhpd19DVkVZaEhsSnVaUzNiSmxGeWhtTEkteURGRXRtZmROZXJpMVh6VFhWSGVzYTRCUHltbVNWUXVNSTZodVBKbXd0eWRLVkswU1Y4U3FVelB2aUN3?oc=5",
-      "publishedUtc": "2026-12-15T22:06:56Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
-      "publishedUtc": "2026-12-15T21:02:08Z",
+      "title": "Rep. Powell welcomes outgoing DCED Secretary Siger back to Pittsburgh - Pennsylvania House Democratic Caucus",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82X1d1Q05qRzhqTVZrLTZ1WEZ4VGJMRExXWmNscEJ2SkN5QVhsb0RpTUYzekpVMlZMMWZlSGJneFNfWkp0U3dxbEVDSzN3WDBfZWExODdaRGxyM1dwa3JlVWpiMTRJYlF1TUgzTm1faXg?oc=5",
+      "publishedUtc": "2026-12-15T21:35:00Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -3555,33 +3656,6 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "US Retail Sales Look Steady, But Gas Is A Wild Card - Finimize",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3ljR3RzdkUzVkFuQnA2alZ1OEVMU3BoaVhmbDBzQnQxbGRMTkFTSU1wNkNoazY0NlFhRWp2cjRkbEVFc2laS2ZtRjQ0M2JjaHlablFlZG9zT3VYX0tpRThTVzVUbVNGcmhsR053VnE4Y0hYbUNFbjJMdVdzQk95YlcyNmhWZw?oc=5",
-      "publishedUtc": "2026-12-15T20:46:27Z",
-      "source": "Google News aggregation",
-      "category": "consumer",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "The Breadth of Core Inflation and the Pace of Disinflation - Atlanta Federal Reserve Bank",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdDBSVGhyeWFhZ1RXTFYwZkJoWHRvUlZCbFN4ZUxwRi1yV1BpR3pOdUZQNGxKU1QyYUhqaEs2bmNZVlY1NVBzamdWSXdPcWRHNUMzd3lmRERONXg1Tkp6UzJRc0gzM2FMUHNYOTh5bjU5dGJDQzd1a2dlSFV1SU9GTE9IYmNveHpybDJMMEN3NEpBdXlXdjRHUDk2MHJoOHExaXRzQjd0Yi1NR3FjdFdpYU81dHY1d3JmRTdsQU9TRG1wYm9tcERWWVFvYVoyQ05DUkpkRlhYMHJYY2ZG?oc=5",
-      "publishedUtc": "2026-12-15T20:03:46Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Fed\u2019s Williams says tariffs hit U.S. inflation rate - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE1hSFVXc19DcHFvU3BqUmNxN0V0eFNWS0lFVHJyOTNmTU9YcUFUVTR1RFBWQk1jbGQ4SjlINVU3LUZScUpDZHhYcE1RUUp2cUJMV0NmaWRhVmpyejFrbjhKYXQ1U2FQUUJycVphLUc2RXJWa1RfcDVBOHNtR2Z4eEh6SENhVmdoX3htSjQyUXBUSXRDN1h5Mnl4aUZ2a2RjRkE?oc=5",
-      "publishedUtc": "2026-12-15T19:21:57Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
       "title": "Diamond District jewelers rerouted gold to avoid soaring tariffs, prosecutors say - Crain's New York Business",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMl9IYkhLZlJjYWpFQkhWdWJXRjlxQXNNOFUwQUdrRFZwSGVGTU8wemN2WXJlWTVBaW50cUFvTXFfNThKVjRQY2x3MzVXZWp2b1BZT2phZ1VVNi1rSkhtNWx3SWxmTF9yMVFRbkhHaTE0Y0k5QkNGUHluaXlmZmxuUjZzZHY4X0l0WExMX25TV1k0ZUYtQy1jT21VTndfQWttYXdYODY2OUhaUQ?oc=5",
       "publishedUtc": "2026-12-15T18:02:00Z",
@@ -3589,6 +3663,15 @@
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
+    },
+    {
+      "title": "The Zebulon Mixtape: 10 Years of Zeb Powell snowboarding in one video - Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2k4bURJWDlqeGd5TWJodjl4cGt5MVE0WGhWM3lZUk9oY2dYRXloczkzVEY3WGRqTmlKVVU1dUN1NHQxSTJZOVc4YThzMzZzeThnTUpIMnMwZGxycXd2MnBpLXRhREhiR09WaUdlanZwaTdTd3JwaTVzUXRoRzI0Tw?oc=5",
+      "publishedUtc": "2026-12-15T16:13:03Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
     },
     {
       "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
@@ -3612,6 +3695,15 @@
       "memoryWindowDays": 90
     },
     {
+      "title": "Middle East\u2019s second-largest Arab economy rolls out $13 million in aid to six nations amid accusations of fuelling a civil war in a gold-rich African country - Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR2diMDczWTFFTXo0LVlvcFpLbFpjcmlHMF9KTThuS1p4aVZUVTBOTXJrUVpFRmZZRjhNMkltZ3BqMFlpZkEwQ0tGRFBQTDFiSG9hdmt6aThJOFE2MmxYYjFwTHBkWm9SSjJ5LXQ2bmNLdVljQUdvYTRjbzJhQlJDNVhNRnUxMEczTnZlR09GMnNpbElfM2wwOTBHNWlQQTgwd0R0aElIZ1MxWnhWRU1RS054RTlrZXlsckxZVGlzVnQ5bThGVmdNX3RyOWhuVDl1SmhlZA?oc=5",
+      "publishedUtc": "2026-12-15T11:27:24Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
       "title": "Ohio Supreme Court reverses appeals court ruling in case of Sydney Powell, convicted of killing mother in Akron - WKYC",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMkJmdi1yZEw3aEhPWWY3blZqcFRfZmt4SmhMNmNpT08tZ0tVN1JISzBobnkxS3l6UUJNYm1abFdNY2JsR2ZwNUdCX2hodGhHS2pmNWdxRG5fczlvSFNFQjR1cEdCdW80YVI2eFprc3pTZUtMWmQxVXE2aUhlOUZQRGJiVERLUENubEhiX1dYQ1NJZEp5a1hOVVllbjFBNkFRUThCejR6eTJlcUhzS1F1Q3d5bGt4emt2M3EzemttU1gxQnI4bVBkRjlLQkRiS1FSOHNXSzB6VHlNakRWMndhZXBnVnJHY1pVOWoycW5GVjNDRy1aY0FZeUFSd2didDVZ?oc=5",
       "publishedUtc": "2026-12-15T01:04:00Z",
@@ -3631,7 +3723,7 @@
     },
     {
       "title": "Gold futures fall to $3,665 as FOMC rate hike headwinds persist. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVTNhOU12V3pSajhWbHRYQkFPdDlUcElubnhpZ0dPTjNMNkFEU0Rvd245RmtTRkh4R0ttc0xIWExiclZjaGZzY0tQSi00b3MyR3hPeU1Ha0hTWnpBdzVaRFRrZVF6RmhuYmV3eDhYT0FjR3Jlc0R0eWVIb0RsUG5oNURDd3QwZk03UWVyMzNEemNLZTVQeTcwUmxpWFZqT2NkdjZ0a2JGNWN0blJRekxTZlBCR0wxVFBPaG82T3ZHaHVvTEY4RjU0cGphRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazNzMG83RjBTcVNpZ3ptbzNQQnJ2dVg5Z2QxeUs0OU1LX000UWc4UjRlVk8xN2VWWlpvRkZwMVNiemExMVRNam5PNVNZZkxkNEtYUzE4WjRQc0Z3X2MySFJTbUdMa0VaZU9sTjJZdGk3RnlINGthQW9WZlRXZkxyUG1RaVNsdld6V04zV09jbkRLXzgtVW8xUExsdjNxTHRIVWI3eldGWUpRRnJZM29uMg?oc=5",
       "publishedUtc": "2026-12-14T23:46:24Z",
       "source": "Google News aggregation",
       "category": "rates",
@@ -3678,8 +3770,8 @@
       "memoryWindowDays": 7
     },
     {
-      "title": "Judy Powell Whitten Obituary Dec 14, 2026 - McDougald Funeral & Cremation Services - McDougald Funeral & Cremation Services",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JR0UtQ3R2TW5waVRPcHE5VWhiQXBvU2hSMmFubHpIOWdESjNkdDBpT0NCeGJCb0VIdlh1RW9nUjlrcDFpaWNXaWhpZnVCeHZRRTR0bXlFZlZXNGFkT1JsQm1RZTFtdHYtSkVFOQ?oc=5",
+      "title": "Bulls comeback falls short vs. Heat, Norman Powell scores season-high 34 points - NBA.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmFkcjUyQzltWC0wX1hKODBKazVseGpCdHl6bTBqeV81bUxpaEZ5SWVBZGRTZmhxUkJETUU0VVVlSldBWTNsRzZFTFJfZ19NUFN2Xzl0U1BhRW1RX3JwbWpxdTc0MHhKd2JoVE9sUEJSWWxPVFUzTGNfOVVxRktEWmdFcVJkX0FfeHRPS0FDajM0WUpqYl9QUGZNekhyamFtNmc?oc=5",
       "publishedUtc": "2026-12-14T08:00:00Z",
       "source": "Google News aggregation",
       "category": "rates",
@@ -3741,18 +3833,36 @@
       "memoryWindowDays": 7
     },
     {
-      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-      "publishedUtc": "2026-12-13T14:01:59Z",
+      "title": "4-year-old Zorianna Powell has been found - KABB",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbEpzVUpWOVMxcXlzVkdZRGpVTGdwS2NZV3JMcEJFdHNESHFkN1h4X1Q4ZHlVaDdxcS1rX0JneXhBWnhoeVQybGxzVkY0RFRpblJRVnNuaFZPc3V4Mmx0b2Z0d0hydVlxb3RZOWcybkdCdlNwNE1XT3VmbmluNDVOWjlseTFXaG9RRXpLVnpDUGxkZGxCYkc4b19zejRIejNNVG0yZm5BdEtsc1hiOTRSY0ZxWF9VZ2JiSGNzQ1BudmYtTW1GV05udGZkYzZBYmZCVUZIYWQwUklzWFg3emF5eHNYdU01QThmdWp4TnNuYU44anVub19nM1ZDUDBBN1dBb0E?oc=5",
+      "publishedUtc": "2026-12-13T12:51:40Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "4-year-old Zorianna Powell has been found - KABB",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbEpzVUpWOVMxcXlzVkdZRGpVTGdwS2NZV3JMcEJFdHNESHFkN1h4X1Q4ZHlVaDdxcS1rX0JneXhBWnhoeVQybGxzVkY0RFRpblJRVnNuaFZPc3V4Mmx0b2Z0d0hydVlxb3RZOWcybkdCdlNwNE1XT3VmbmluNDVOWjlseTFXaG9RRXpLVnpDUGxkZGxCYkc4b19zejRIejNNVG0yZm5BdEtsc1hiOTRSY0ZxWF9VZ2JiSGNzQ1BudmYtTW1GV05udGZkYzZBYmZCVUZIYWQwUklzWFg3emF5eHNYdU01QThmdWp4TnNuYU44anVub19nM1ZDUDBBN1dBb0E?oc=5",
-      "publishedUtc": "2026-12-13T12:51:40Z",
+      "title": "Ethel Marie Powell Obituary Dec 13, 2026 - Meridith Funeral Home, P.C.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FWXlVNGtKc2lhM2J3c0ZKZXpjRXJiSlFySnZ5Q0pramMtTGlmMHFiWm1rVlVJRzJVQzZJbDNYOUJIcE41TnUxUnBIY1RZNXIxR05WZHRRR0ZrX0dUMjA3Nm1Xd05VTzBpekNF?oc=5",
+      "publishedUtc": "2026-12-13T08:00:00Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Elon Musk Issues Serious \u2018Debt Crisis\u2019 Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
+      "publishedUtc": "2026-12-11T21:38:00Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "NBA Executives Get Brutally Honest About Norman Powell's Trade Value - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzhvMFlLdk5jcFZKbHpNc1pTaFE3RjFKY1VpdnhzS0ZnT2VEaXd6TVJJVjBtVWpiRXdScGNKNGFSbzJ4d1RhNndVcE54TTJuazFVMGRMenBKSmxvRFVpMWRrYldaZDUyRkhtYV9xT0h1RmYzbjdnZGlmYkxEY2ljNkQxN2tlMjJRYnpSNENMR0hTUzdN?oc=5",
+      "publishedUtc": "2026-12-11T21:35:09Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -3767,15 +3877,6 @@
       "primarySource": true,
       "officialText": "Since the Global Financial Crisis, staff across the Federal Reserve System have systematically explored the funding risks, financial leverage, borrowing patterns, and asset valuations that may amplify shocks to the financial system. Essential to this resilience are strong balance sheets among households and businesses and high capital levels across the banking system. Notably, the FSR features a discussion of near-term risks. Correspondingly, the near-term risks part of the report discussed the potential strains on the financial system that could result from material weakening in the business sector and related declines in corporate asset prices. In addition, this part of the FSR discussed cyber-related risks, including those deepened by advanced models and agentic systems. Other topics could include discussions on nonbank financial institutions, the role of central bank liquidity provisions in times of stress, the persistent shift in the level of interest rates, second-round effects when leveraged intermediaries deleverage, and a proposed set of indicators to best reflect stress spreading across markets in real time. That would make the report more robust and sensitive to changing conditions and new lines of thinking.6 Scenario Approach to Financial Stability Analysis Now I will turn to another way the Fed is augmenting our financial stability analysis: broadening and deepening our careful study of different risks by using scenario analysis. This analysis pointed to several ways that the current system could amplify an initial price decline: investors selling assets to deleverage; fund managers selling to meet redemptions; and dealers facing limitations in their balance sheet capacity. It also pointed to sources of resilience, notably the generally solid balance sheets of households and banks.",
       "officialTextSource": "Federal Reserve page text",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold Slid As A Soft CPI Failed To Calm Fed Fears - Finimize",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTlGRVJCNEFjUzFxTENHREpjeWZscUFRRFQ0T3l1RjVucUd0Vm9SeDlCbFZjZDlVaG5DLUgxUWJWOXlpNVQwSUJjOTFvekU2YXR0QUJyLXgyc0lyU3dIVGZzMF9aUElBLWFSYU9wRTJPdFNRQ0ZVZ2YtdlpoS3ZsdEQ2SQ?oc=5",
-      "publishedUtc": "2026-12-11T15:05:19Z",
-      "source": "Google News aggregation",
-      "category": "other",
       "impact": "high",
       "memoryWindowDays": 90
     },
@@ -3825,20 +3926,20 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Sudan's war for wealth: Gold, oil, chromium and the political economy of perpetual conflict - www.lvivherald.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXdINWZYQ0FqWUxPZnM5bE4wNm9oRUQ3UnVjanA4NHQ2Z1dfWF80eXpmSGhsNTItWGhNZEVrSVdOSURFVmpyRWVNTm1iQWJXYkxOSmZEYU91bmNPR0FhYURSMFYxYWVMcTYtQ0FUbkhELTVEMlNtUUNSMS1NbVFITkdTWVBJRDhlTTdSUzVEcWZiYXlSb21OZ1czdUU0RTIxNWhiN0ZWUDNfM2ViNmd4U3BFTjk3bGJLOFBocQ?oc=5",
-      "publishedUtc": "2026-12-10T22:25:55Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
       "title": "Consumer price index eases, providing first inflation relief in five months - Scotsman Guide",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkY2ekFPNFJxTUZXem9ybzJSbUNsTW5acjRGdHF1eWR6ZzIyWkhlVm5BS3N3bEFlR3E5Sm9JaFpyUzJmTFpkNndOTVpUeWtqMFdhakxDM2NpNDVrbnpoRkhUTlNxY0VsZGVPdnlpUVo5RDFlMXhRREc5VGwwVG9Gd0R0Q2wyRmtROXplVDV6akZ3ZGRSQjRxbldzU1Yxcks0M2swV08wOTFkVWVHMndv?oc=5",
       "publishedUtc": "2026-12-10T21:04:13Z",
       "source": "Google News aggregation",
       "category": "inflation",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Mets News: Mets sign Griffin Lockwood-Powell to minor league deal - Amazin' Avenue",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcXdkai1ONTFWLVpCQVlCSTZQNTl2RS1SSnFqY0ZBdG84NFFtYnJVam5ycUYyakpZcVpFWEtDTmFHZkk2ek4tV2Q5d0pEaWFQSUpzblhBVEFUTHBDUE5MeHNaU0pQTHFiUjVFclNCbFZ6T0xsZWpXaWV3T0ZJSHRUOVdxVWxTS0JibElXMTZYcXNvNlNfbEtoelNBYk5jNWJ0QTBBOVNiTS0xZzhESUtkeEQ2WFhXR29hZjIwNDV3a1pXUEh1dGtiNTJPcmN5ZkhoRnRIU2k3RTVKSlFSWEZNelZjbWUwTmNC?oc=5",
+      "publishedUtc": "2026-12-10T20:40:15Z",
+      "source": "Google News aggregation",
+      "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
@@ -3870,126 +3971,18 @@
       "memoryWindowDays": 7
     },
     {
-      "title": "Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec \u2018Green Eyes\u2019; Glen Powell Producing - Deadline",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX1ZFdFhzdkFRYUkzOUJlTldpU1l2MHpRR3k5RXhNTE5TajVWd0g4NkhrNVlHUWJDaHJ0TEN5ekxteHFWTHVsbzJ3VWxOYkZnNkV2QldjUE1oVkw0NTlCWFVWdldTdkRBTWhEd3hwMXp3NjZoNUcwYVBsbXY1WW03cTRaXzF2VkNMalplcg?oc=5",
-      "publishedUtc": "2026-12-10T19:00:00Z",
+      "title": "Federal Reserve expected to raise interest rates - NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmFnb05GNG8xMl92MTN6amUwdjVqRTVkaFZhOGViMDBvMlBzemdONkpESGQwYkZYSTlVWlRDYkxDcDFXTUcyaHU1cnl4eFlYWG1jel9Ra0tyNlpIRl9DQUhTUW93WENWZVJkdmFOcEhYc1lzdERhOTBXUVFNSnA3dU5VODlKN0owam5JZmk0azNrNFluYjNsTw?oc=5",
+      "publishedUtc": "2026-12-09T09:41:04Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
     },
     {
-      "title": "US Dollar Sharply Higher Against Canada's Loonie as Federal Reserve Signals More Rate Hikes - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2s4MnlhamFVNUg1SDVwRzhNNmtIZ2FEOEkydjk0ckNtLUhYZ1V1TVdSb1ZLWFhBb0pIeXRsazR4YjJuNUpIdlg0dS05ZUZ3UWY2WmN1c2E2VU9RODM4eE9MSUJXY2FVZTd5b3BVM19MRkZQOU02Nm9TTERLM25EVkdUdjBrZXF2WTVOVk0zLV9WOWZLZXlmZmMxcGZVQ0xGbFJUNVln?oc=5",
-      "publishedUtc": "2026-12-10T18:32:10Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "US CPI today sticky inflation and a hawkish Fed hit Stocks, Gold and Bitcoin - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2lqb0FycDcxYWJLR1RiU09WQjlybTNMMlIwMUxyeFptUjZtX0tpTDVKbWJ4Rm1wcUljQndLVTgyeVRCWkRtOXo0NEFFSnhBYmVZbGlNRl9yOS1rdVhKTmVJTjhhWmEtTFdTcTZyR19YbFJuZzFkTEF5NWVJLV9LdG42d3NNOFh0TXVXQ1NsZENYaWh5U1IyM1cwbXpYWjdPRGNaYlYzS0xZdUVSbnZQd2R3ekNqZ21McGVXMnBFcw?oc=5",
-      "publishedUtc": "2026-12-10T17:06:39Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "US Dollar Index tests 21-month high as CPI bolsters Fed outlook - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzZJY0VqNk1mY296UjBYUGVSbXlQVWpyRDJuXzh6RjZ6V0xBcmZVdVQ5bEdWSk83QWNRZ0xxOVBLcmM4RGk0elJCa25pUmgwekFRZ2xUazcydnRXY3NULURfUW00TmJWNFE4MEU5NkRSZ0hBZl8xSTlYeDBLTTVxcFZVOHptN3hQd1Y2c0hjWTRkTjdKdmRieEZhRjRCbDVGR3J0cVZXc0Mxdw?oc=5",
-      "publishedUtc": "2026-12-10T17:03:27Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Consumer Price Index: Inflation at 3.7% in November - Advisor Perspectives",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWpCVVRtM0oxeDZTZ1p4cmZZTnVtaW14b3BmaDh0YVkwb0l1WnpUYUxES1U3QXVfaVN5V29ENHVrLXpUU3dIN1JsaVJpNHRuZFRTOEtUNkJRYzFSZlJXVXU1SW94d1V3THFFVWd3ZFlRWE5OeEZXdF9uM04zaGRidk53UUVsbklfcnl6dFhVaFc0Mzl1U3ROT3o0QnJpXzVLNkVCZVJyQ0ZqX0NXdnhv?oc=5",
-      "publishedUtc": "2026-12-10T15:42:22Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Here Are the Key Takeaways From US CPI Report for November - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlZIT1RFWW5VVHExR19lcHJlOTZYOUxKaHB2VkdUXzF4dUR0bG5rM0ljblRQOVpKOTcxRG9vMnB3dGhHdzc5NFBUY20tXy16NUxaOFBJN3g4NXRlY1J2LVBnblBudlhOSDVuVmcyczg1eHZHQ1JSZ2lLVHJENGlvUUY2Z2tWN1NlWGxQYmhySVlTOFltcUdrLUVxZDFvLVE3VnZwdGpHUnk5WjBlVC1pTlNNWHJhX0k5Q21FTTdidzE?oc=5",
-      "publishedUtc": "2026-12-10T14:35:57Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold remains under pressure as US CPI data backs Fed\u2019s hawkish stance - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWh4eTJKb3l0c0Jzem1VT2N0SDN6NDRybUNCQkZ2NzBJTk1TUGZGNDl0M0ZxcmZWOGQ1aGlyekJVMjNYQnd1em9jVG5DZWpOZ1dmN0sxLVd1WjNuYVVabzJpU1dyTGtjQ0RoUi00b0ViUHNuN3NSeE9PMFhKS2lleFI3ck05UWRfcTBzUXRFVlF3ZW9oRENPaktJeHJ5VlFENU1NWXpVM0pUZw?oc=5",
-      "publishedUtc": "2026-12-10T14:14:53Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVVpMamlhVE5XZ0MtU0pxZTJySmI0T3VPSGUzaFcyYkgwdXVueVlONDNTVjRQRWxmMkU3d1J4U2lvc2R1U0ZoUEpLQk8xd05lYlJOVnBJNjhEMzhMb0dMNVIwd2dOTzRjbnJva1lBTDRMS3hRUmZwaUVoUmRLREFsWmdKZGRlcFMtbFgyeF9GMFBUcVRVOWxFa2g0NEd0MmU1MTIweURXUEdOUDBhRW1KVU9PcUJnaGR2VFFNZkxwb2Q5VzUteXNwRDNhV2o?oc=5",
-      "publishedUtc": "2026-12-10T14:11:42Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Breaking: US CPI inflation holds steady at 3.7% in November as anticipated - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTRUeXBJdnRyMEtwTEN0YnFra1ZCanVYMXF1N19iSUlKWlYxQUktY2d1X012dDllVnRoSmdINURjSlo2N1JSbnU1R210ZTBXNWE3WFBweU5sMnBmdVZ4YWoxRUNLZUlyMkx1WnV1WUd4REEwT25UOGpTWWtWb2RhakNoaHNqcExUQ3BmQ3VHaU10NGNOMlBha0xmNU1vMjFhamNTZ0daMmJHbHR0?oc=5",
-      "publishedUtc": "2026-12-10T13:55:46Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold: Analyst says \"gold eyes US CPI report for fresh directional impetus\" - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGxQSU5WSUJ1MzRST3JqY3pHMUw2UkdCWFFfSXYzNTFkcFptdXByV1lWTE5aZzdlSm9naVZncHNxUC1UMUtRZUZZTkJkWTJuZy0wT2ZlZlRXNEMtNHM3b0ZENWhaclhsbHZkQXdUN3F0WVpzV3NsNHVoQkRseW5YOV9kT1J3MXpvMW5MeTlfSmxvdDBGQW5ZaUFBLTIzQTFZcDJWMTRXdGYxQjJ2NmI3RTk3RVgwZUlpLWc?oc=5",
-      "publishedUtc": "2026-12-10T12:58:47Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold price forecast: Gold swings after Fed hike as US CPI could decide whether it clears $3,870 or slides - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSEVLYjh0LVRwOEtoem93X3ljVHFYYVFwMkF4RVVXdGlNNTVBTWRmT1o4QlNEaUJkZjRLZWk5Q0FlZTZnTWh3Mk9BaHJjV3NuMnc4aTNiVFo2MXdNaVA1dDFHRU1aNzNKYlc0VzdjX0JDOVQzMDA1VTdfMzB2OGdpMVVlQUFIUnNSUF9tZ2ZaMHBZUmxvbUE0ejNTWTRkUGNfMTJKN1RQb3VNMkI0Tm1IVEdxV2tnX1FleHQtbGZIb2ljdUdoOVROdnpQWnpyclZ0LXhQUVpOazBzLTR6UDBKU2ZUUkFnTWY2anNsRmJySnRFYUNzeW54dGRMaEdEMGVUbDFRTXJIZko1MWh3dW5N0gGUAkFVX3lxTE9mUkJoR0Rta0QxTHlGdldiT002RFpldVgxUGJCcnltRnBfWEpZYVlSZTBoWkNQM2RhSHpSa0hGSVZKVEpzSEFmZVdFcGw4Ynk3RktlSV9TN28zQ3ZvQngzd3pwNzVhQWZXTEZ4RjVUZXhGRVIzU2hfUmUxUmVMb3I2dm1TUjhPU0V0eXRNaGRrZzUtV0h0WHU0Z3ZoZy1iamhaSTlObnZ5YTJVelJzMjBoSEFwSzFQR1NMY1VHeWRGcTdiUks3N09tMzJzWVFsNy1SMll6clVqM1NhRVl3MHppbUFCd0g5Wlh4Z3M4QVNHdXdHZ3VXX1ViU29RY3F2MmZnVjE5cEVXSDZ4TFRveXVjUDRjRg?oc=5",
-      "publishedUtc": "2026-12-10T12:24:05Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR?oc=5",
-      "publishedUtc": "2026-12-10T12:23:20Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "US Dollar approaches strong resistance as markets await US CPI inflation data - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0JOU0FJd0lKNUVvWE5ZVTdrckZYRE9XaXF4TjNzVHpvT2lvZTVMTXZIUXVXUkdOVDN2Ylg4ZG84RTExOENoMXdjWUZJYUpJc0FaelBpUzhwZDhsUzNVZXdNMHRZUHN6emt6X1djc181RFVFOVBuUDBNTm1WQzh2bk1YMlNva2tjQ2ZEcDVLbVQ0eXJXUW05WFZWQjc0WUdWM21ZODRDbHJsenpEX0RGVVJuM0pwN3hac3E5RVV3QW9IZw?oc=5",
-      "publishedUtc": "2026-12-10T10:34:21Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "December 10, 2026 -- Notice of Open Board Meeting - Federal Reserve (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LYTE5TE54RmNFRWhCaXhvV0M3ZUYtWXhjNGg1a0EySmRoQWJtYzU1VGVkZ2dmMFRVWlUtVm5vS0x2MFplS1M5S1RSRFRzQUxQNU5UR2FYNFVib2tkZFlkY3lvRjgxdW55ZXB4SXpYemYyRER6UEJaTWl4Q2xQdw?oc=5",
-      "publishedUtc": "2026-12-10T08:00:00Z",
+      "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
+      "publishedUtc": "2026-12-09T08:00:00Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -4201,27 +4194,11 @@
       "category": "inflation",
       "impact": "high",
       "memoryWindowDays": 90
-    },
-    {
-      "title": "Monthly Bulletin for Consumer Price Index and Inflation in Syria - July 2026 [EN/AR] - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzJkWGZ3NFFKekY5YXRwX294QXZpSXNIdEZxQzl6cnpCZkZ3ZGVRN3F2OW9QdFdONkxGSGZEcWNWMUZ0SHFoS0tOVzh6TlNjRmFIYVRfUVhmVDYzTTZXbzdKOTdCSmJGZ0ttTThfbVk1d24ySmVMQ2xWbmVrZW1LTEpTYVY4VFlKek9BeHB5NFVCVmtrVmJlUHJ0RDkwN1lWWnNVWlBLSXFxWFVOdS1ndml2SktnRDlKbGhQbkZKZw?oc=5",
-      "publishedUtc": "2026-11-09T08:00:00Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Monthly Bulletin for Consumer Price Index and Inflation in Syria - June 2026 [EN/AR] - ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnkxX3lMdHh1c2I3eklQZnZDUjZpdXNSMWhjd0dCdXBOc2ZUVEducXJVb2NpZTItZHc4RFQ2NzMyUUVJd2xCd0tvU0FXZXBJTGtNNnRfZUc0d1VZLXZITndNTVJIcHd3QlMxVWh4VjNtTmNVeW9FMjdfeEplUVRvY1VzSzVCazliMUkteFRaYjR0ajFXRWNwWjFaWkNxTEplbGd2SkMtaXIxdVBpWkhFa0lVS2J1T2ZRSkFWb2RRMA?oc=5",
-      "publishedUtc": "2026-11-09T08:00:00Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "high",
-      "memoryWindowDays": 90
     }
   ],
-  "errors": [],
+  "errors": [
+    "OANDA: HTTPError: HTTP Error 504: Gateway Timeout"
+  ],
   "sourceNotes": [
     "US economic calendar: FXStreet public web calendar feed (best-effort; not the paid official API).",
     "Fed/BLS headlines: official public RSS feeds.",
@@ -4231,16 +4208,16 @@
   ],
   "headlineContinuity": {
     "freshCount": 36,
-    "retainedRecentCount": 18,
+    "retainedRecentCount": 27,
     "finalCount": 36,
     "maxRetainedAgeHours": 72
   },
   "officialSourceStatus": {
     "officialHeadlines": {
       "status": "live",
-      "fetched": 5,
-      "reserved": 5,
-      "totalAfterMerge": 35,
+      "fetched": 6,
+      "reserved": 6,
+      "totalAfterMerge": 36,
       "feedErrors": [
         "U.S. Bureau of Labor Statistics: HTTPError"
       ]
@@ -4253,8 +4230,8 @@
     },
     "fedText": {
       "status": "live",
-      "attempted": 5,
-      "enriched": 5
+      "attempted": 6,
+      "enriched": 6
     },
     "fedMinutes": {
       "status": "not-needed",
@@ -4268,2277 +4245,14 @@
     "ordinaryLookbackDays": 7,
     "cpiAndRatesLookbackDays": 90,
     "longMemoryDecayRequired": true,
-    "updatedAt": "2026-12-16T03:14:29Z"
+    "updatedAt": "2026-12-16T14:34:21Z"
   },
   "technical": {
-    "status": "live",
-    "source": "OANDA v20 practice",
-    "observedAt": "2026-12-16T03:14:26.531981047Z",
-    "symbol": "XAUUSD",
+    "status": "not-configured",
+    "source": null,
+    "observedAt": null,
     "executionTimeframe": "4H",
-    "currentPrice": 3691.13,
-    "atr14": 31.901,
-    "structure4h": {
-      "state": "bullish",
-      "swingHighs": [
-        {
-          "index": 267,
-          "time": "2026-12-03T10:00:00.000000000Z",
-          "price": 3778.105
-        },
-        {
-          "index": 276,
-          "time": "2026-12-06T22:00:00.000000000Z",
-          "price": 3823.34
-        },
-        {
-          "index": 282,
-          "time": "2026-12-07T22:00:00.000000000Z",
-          "price": 3795.415
-        },
-        {
-          "index": 286,
-          "time": "2026-12-08T14:00:00.000000000Z",
-          "price": 3801.34
-        },
-        {
-          "index": 293,
-          "time": "2026-12-09T18:00:00.000000000Z",
-          "price": 3854.375
-        },
-        {
-          "index": 297,
-          "time": "2026-12-10T10:00:00.000000000Z",
-          "price": 3831.87
-        },
-        {
-          "index": 303,
-          "time": "2026-12-11T10:00:00.000000000Z",
-          "price": 3740.2
-        },
-        {
-          "index": 306,
-          "time": "2026-12-13T22:00:00.000000000Z",
-          "price": 3747.66
-        }
-      ],
-      "swingLows": [
-        {
-          "index": 259,
-          "time": "2026-12-02T02:00:00.000000000Z",
-          "price": 3570.99
-        },
-        {
-          "index": 272,
-          "time": "2026-12-04T06:00:00.000000000Z",
-          "price": 3630.72
-        },
-        {
-          "index": 280,
-          "time": "2026-12-07T14:00:00.000000000Z",
-          "price": 3747.495
-        },
-        {
-          "index": 289,
-          "time": "2026-12-09T02:00:00.000000000Z",
-          "price": 3736.67
-        },
-        {
-          "index": 293,
-          "time": "2026-12-09T18:00:00.000000000Z",
-          "price": 3717.665
-        },
-        {
-          "index": 301,
-          "time": "2026-12-11T02:00:00.000000000Z",
-          "price": 3641.615
-        },
-        {
-          "index": 312,
-          "time": "2026-12-14T22:00:00.000000000Z",
-          "price": 3652.435
-        },
-        {
-          "index": 316,
-          "time": "2026-12-15T14:00:00.000000000Z",
-          "price": 3672.19
-        }
-      ]
-    },
-    "structure1d": {
-      "state": "bullish",
-      "swingHighs": [
-        {
-          "index": 76,
-          "time": "2026-09-17T21:00:00.000000000Z",
-          "price": 4399.67
-        },
-        {
-          "index": 86,
-          "time": "2026-10-01T21:00:00.000000000Z",
-          "price": 4227.53
-        },
-        {
-          "index": 92,
-          "time": "2026-10-11T21:00:00.000000000Z",
-          "price": 4217.395
-        },
-        {
-          "index": 96,
-          "time": "2026-10-15T21:00:00.000000000Z",
-          "price": 4199.08
-        },
-        {
-          "index": 104,
-          "time": "2026-10-27T21:00:00.000000000Z",
-          "price": 4082.825
-        },
-        {
-          "index": 112,
-          "time": "2026-11-08T22:00:00.000000000Z",
-          "price": 4148.71
-        },
-        {
-          "index": 127,
-          "time": "2026-11-29T22:00:00.000000000Z",
-          "price": 3704.49
-        },
-        {
-          "index": 134,
-          "time": "2026-12-08T22:00:00.000000000Z",
-          "price": 3854.375
-        }
-      ],
-      "swingLows": [
-        {
-          "index": 89,
-          "time": "2026-10-06T21:00:00.000000000Z",
-          "price": 4066.535
-        },
-        {
-          "index": 94,
-          "time": "2026-10-13T21:00:00.000000000Z",
-          "price": 4073.545
-        },
-        {
-          "index": 101,
-          "time": "2026-10-22T21:00:00.000000000Z",
-          "price": 3975.65
-        },
-        {
-          "index": 106,
-          "time": "2026-10-29T21:00:00.000000000Z",
-          "price": 3870.32
-        },
-        {
-          "index": 121,
-          "time": "2026-11-19T22:00:00.000000000Z",
-          "price": 3502.99
-        },
-        {
-          "index": 124,
-          "time": "2026-11-24T22:00:00.000000000Z",
-          "price": 3426.805
-        },
-        {
-          "index": 129,
-          "time": "2026-12-01T22:00:00.000000000Z",
-          "price": 3570.99
-        },
-        {
-          "index": 136,
-          "time": "2026-12-10T22:00:00.000000000Z",
-          "price": 3641.615
-        }
-      ]
-    },
-    "orderBlocks": [
-      {
-        "side": "bearish",
-        "createdAt": "2026-12-10T18:00:00.000000000Z",
-        "blockCandleAt": "2026-12-10T10:00:00.000000000Z",
-        "zoneLow": 3761.325,
-        "zoneHigh": 3831.87,
-        "zoneMid": 3796.597,
-        "status": "untouched",
-        "quality": 88,
-        "bosLevel": 3717.665,
-        "displacementATR": 0.76,
-        "fairValueGap": true,
-        "liquiditySweep": true,
-        "premiumDiscountAligned": true,
-        "distanceATR": 2.33,
-        "planning": {
-          "limitReference": 3796.597,
-          "invalidationReference": 3836.974,
-          "targets": [
-            {
-              "price": 3672.19,
-              "rMultiple": 3.08
-            },
-            {
-              "price": 3652.435,
-              "rMultiple": 3.57
-            }
-          ],
-          "bestRMultiple": 3.57,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bearish",
-        "createdAt": "2026-11-10T14:00:00.000000000Z",
-        "blockCandleAt": "2026-11-09T18:00:00.000000000Z",
-        "zoneLow": 4102.145,
-        "zoneHigh": 4148.71,
-        "zoneMid": 4125.427,
-        "status": "untouched",
-        "quality": 82,
-        "bosLevel": 4029.83,
-        "displacementATR": 0.88,
-        "fairValueGap": true,
-        "liquiditySweep": true,
-        "premiumDiscountAligned": true,
-        "distanceATR": 13.01,
-        "planning": {
-          "limitReference": 4125.427,
-          "invalidationReference": 4153.814,
-          "targets": [
-            {
-              "price": 3672.19,
-              "rMultiple": 15.97
-            },
-            {
-              "price": 3652.435,
-              "rMultiple": 16.66
-            }
-          ],
-          "bestRMultiple": 16.66,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bearish",
-        "createdAt": "2026-10-19T13:00:00.000000000Z",
-        "blockCandleAt": "2026-10-19T01:00:00.000000000Z",
-        "zoneLow": 4173.65,
-        "zoneHigh": 4184.88,
-        "zoneMid": 4179.265,
-        "status": "untouched",
-        "quality": 81,
-        "bosLevel": 4154.82,
-        "displacementATR": 0.78,
-        "fairValueGap": true,
-        "liquiditySweep": true,
-        "premiumDiscountAligned": true,
-        "distanceATR": 15.25,
-        "planning": {
-          "limitReference": 4179.265,
-          "invalidationReference": 4189.984,
-          "targets": [
-            {
-              "price": 3672.19,
-              "rMultiple": 47.31
-            },
-            {
-              "price": 3652.435,
-              "rMultiple": 49.15
-            }
-          ],
-          "bestRMultiple": 49.15,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bullish",
-        "createdAt": "2026-11-25T18:00:00.000000000Z",
-        "blockCandleAt": "2026-11-25T10:00:00.000000000Z",
-        "zoneLow": 3467.435,
-        "zoneHigh": 3530.27,
-        "zoneMid": 3498.852,
-        "status": "untouched",
-        "quality": 78,
-        "bosLevel": 3575.29,
-        "displacementATR": 1.52,
-        "fairValueGap": false,
-        "liquiditySweep": true,
-        "premiumDiscountAligned": true,
-        "distanceATR": 4.92,
-        "planning": {
-          "limitReference": 3498.852,
-          "invalidationReference": 3462.331,
-          "targets": [
-            {
-              "price": 3689.865,
-              "rMultiple": 5.23
-            },
-            {
-              "price": 3704.49,
-              "rMultiple": 5.63
-            }
-          ],
-          "bestRMultiple": 5.63,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bearish",
-        "createdAt": "2026-11-11T14:00:00.000000000Z",
-        "blockCandleAt": "2026-11-11T02:00:00.000000000Z",
-        "zoneLow": 4044.85,
-        "zoneHigh": 4066.08,
-        "zoneMid": 4055.465,
-        "status": "untouched",
-        "quality": 76,
-        "bosLevel": 4013.635,
-        "displacementATR": 1.35,
-        "fairValueGap": true,
-        "liquiditySweep": false,
-        "premiumDiscountAligned": true,
-        "distanceATR": 11.21,
-        "planning": {
-          "limitReference": 4055.465,
-          "invalidationReference": 4071.184,
-          "targets": [
-            {
-              "price": 3672.19,
-              "rMultiple": 24.38
-            },
-            {
-              "price": 3652.435,
-              "rMultiple": 25.64
-            }
-          ],
-          "bestRMultiple": 25.64,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bullish",
-        "createdAt": "2026-11-27T02:00:00.000000000Z",
-        "blockCandleAt": "2026-11-26T18:00:00.000000000Z",
-        "zoneLow": 3565.57,
-        "zoneHigh": 3567.5,
-        "zoneMid": 3566.535,
-        "status": "untouched",
-        "quality": 75,
-        "bosLevel": 3607.245,
-        "displacementATR": 1.07,
-        "fairValueGap": true,
-        "liquiditySweep": false,
-        "premiumDiscountAligned": true,
-        "distanceATR": 3.75,
-        "planning": {
-          "limitReference": 3566.535,
-          "invalidationReference": 3560.466,
-          "targets": [
-            {
-              "price": 3689.865,
-              "rMultiple": 20.32
-            },
-            {
-              "price": 3704.49,
-              "rMultiple": 22.73
-            }
-          ],
-          "bestRMultiple": 22.73,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bullish",
-        "createdAt": "2026-12-04T18:00:00.000000000Z",
-        "blockCandleAt": "2026-12-04T06:00:00.000000000Z",
-        "zoneLow": 3630.72,
-        "zoneHigh": 3645.23,
-        "zoneMid": 3637.975,
-        "status": "mitigated",
-        "quality": 68,
-        "bosLevel": 3778.105,
-        "displacementATR": 0.66,
-        "fairValueGap": true,
-        "liquiditySweep": false,
-        "premiumDiscountAligned": true,
-        "distanceATR": 1.31,
-        "planning": {
-          "limitReference": 3637.975,
-          "invalidationReference": 3625.616,
-          "targets": [
-            {
-              "price": 3689.865,
-              "rMultiple": 4.2
-            },
-            {
-              "price": 3704.49,
-              "rMultiple": 5.38
-            }
-          ],
-          "bestRMultiple": 5.38,
-          "passesRewardRiskGate": true
-        }
-      },
-      {
-        "side": "bearish",
-        "createdAt": "2026-11-18T02:00:00.000000000Z",
-        "blockCandleAt": "2026-11-17T14:00:00.000000000Z",
-        "zoneLow": 3851.44,
-        "zoneHigh": 3891.075,
-        "zoneMid": 3871.257,
-        "status": "mitigated",
-        "quality": 56,
-        "bosLevel": 3836.96,
-        "displacementATR": 0.63,
-        "fairValueGap": true,
-        "liquiditySweep": false,
-        "premiumDiscountAligned": false,
-        "distanceATR": 5.15,
-        "planning": {
-          "limitReference": 3871.257,
-          "invalidationReference": 3896.179,
-          "targets": [
-            {
-              "price": 3672.19,
-              "rMultiple": 7.99
-            },
-            {
-              "price": 3652.435,
-              "rMultiple": 8.78
-            }
-          ],
-          "bestRMultiple": 8.78,
-          "passesRewardRiskGate": false
-        }
-      }
-    ],
-    "preferredBullishOrderBlock": {
-      "side": "bullish",
-      "createdAt": "2026-11-25T18:00:00.000000000Z",
-      "blockCandleAt": "2026-11-25T10:00:00.000000000Z",
-      "zoneLow": 3467.435,
-      "zoneHigh": 3530.27,
-      "zoneMid": 3498.852,
-      "status": "untouched",
-      "quality": 78,
-      "bosLevel": 3575.29,
-      "displacementATR": 1.52,
-      "fairValueGap": false,
-      "liquiditySweep": true,
-      "premiumDiscountAligned": true,
-      "distanceATR": 4.92,
-      "planning": {
-        "limitReference": 3498.852,
-        "invalidationReference": 3462.331,
-        "targets": [
-          {
-            "price": 3689.865,
-            "rMultiple": 5.23
-          },
-          {
-            "price": 3704.49,
-            "rMultiple": 5.63
-          }
-        ],
-        "bestRMultiple": 5.63,
-        "passesRewardRiskGate": true
-      }
-    },
-    "preferredBearishOrderBlock": {
-      "side": "bearish",
-      "createdAt": "2026-12-10T18:00:00.000000000Z",
-      "blockCandleAt": "2026-12-10T10:00:00.000000000Z",
-      "zoneLow": 3761.325,
-      "zoneHigh": 3831.87,
-      "zoneMid": 3796.597,
-      "status": "untouched",
-      "quality": 88,
-      "bosLevel": 3717.665,
-      "displacementATR": 0.76,
-      "fairValueGap": true,
-      "liquiditySweep": true,
-      "premiumDiscountAligned": true,
-      "distanceATR": 2.33,
-      "planning": {
-        "limitReference": 3796.597,
-        "invalidationReference": 3836.974,
-        "targets": [
-          {
-            "price": 3672.19,
-            "rMultiple": 3.08
-          },
-          {
-            "price": 3652.435,
-            "rMultiple": 3.57
-          }
-        ],
-        "bestRMultiple": 3.57,
-        "passesRewardRiskGate": true
-      }
-    },
-    "candles4h": [
-      {
-        "time": "2026-11-12T18:00:00.000000000Z",
-        "open": 3874.19,
-        "high": 3887.625,
-        "low": 3872.205,
-        "close": 3877.59,
-        "volume": 68703
-      },
-      {
-        "time": "2026-11-12T22:00:00.000000000Z",
-        "open": 3879.28,
-        "high": 3916.76,
-        "low": 3875.23,
-        "close": 3908.015,
-        "volume": 84453
-      },
-      {
-        "time": "2026-11-13T02:00:00.000000000Z",
-        "open": 3907.945,
-        "high": 3923.09,
-        "low": 3891.84,
-        "close": 3904.485,
-        "volume": 102182
-      },
-      {
-        "time": "2026-11-13T06:00:00.000000000Z",
-        "open": 3904.37,
-        "high": 3905.975,
-        "low": 3888.47,
-        "close": 3901.57,
-        "volume": 99421
-      },
-      {
-        "time": "2026-11-13T10:00:00.000000000Z",
-        "open": 3901.52,
-        "high": 3905.97,
-        "low": 3872.73,
-        "close": 3881.115,
-        "volume": 111930
-      },
-      {
-        "time": "2026-11-13T14:00:00.000000000Z",
-        "open": 3881.22,
-        "high": 3899.865,
-        "low": 3867.67,
-        "close": 3885.51,
-        "volume": 183727
-      },
-      {
-        "time": "2026-11-13T18:00:00.000000000Z",
-        "open": 3885.46,
-        "high": 3888.01,
-        "low": 3869.53,
-        "close": 3884.685,
-        "volume": 72524
-      },
-      {
-        "time": "2026-11-15T22:00:00.000000000Z",
-        "open": 3885.63,
-        "high": 3901.37,
-        "low": 3859.975,
-        "close": 3869.445,
-        "volume": 145520
-      },
-      {
-        "time": "2026-11-16T02:00:00.000000000Z",
-        "open": 3869.425,
-        "high": 3887.765,
-        "low": 3832.46,
-        "close": 3837.215,
-        "volume": 135127
-      },
-      {
-        "time": "2026-11-16T06:00:00.000000000Z",
-        "open": 3837.15,
-        "high": 3865.405,
-        "low": 3833.855,
-        "close": 3857.745,
-        "volume": 123250
-      },
-      {
-        "time": "2026-11-16T10:00:00.000000000Z",
-        "open": 3857.705,
-        "high": 3876.835,
-        "low": 3856.96,
-        "close": 3865.78,
-        "volume": 97325
-      },
-      {
-        "time": "2026-11-16T14:00:00.000000000Z",
-        "open": 3865.795,
-        "high": 3888.955,
-        "low": 3854.815,
-        "close": 3856.415,
-        "volume": 176485
-      },
-      {
-        "time": "2026-11-16T18:00:00.000000000Z",
-        "open": 3856.42,
-        "high": 3866.595,
-        "low": 3841.21,
-        "close": 3856.52,
-        "volume": 101385
-      },
-      {
-        "time": "2026-11-16T22:00:00.000000000Z",
-        "open": 3853.795,
-        "high": 3872.665,
-        "low": 3843.685,
-        "close": 3866.4,
-        "volume": 105319
-      },
-      {
-        "time": "2026-11-17T02:00:00.000000000Z",
-        "open": 3866.405,
-        "high": 3886.895,
-        "low": 3861.69,
-        "close": 3881.34,
-        "volume": 98861
-      },
-      {
-        "time": "2026-11-17T06:00:00.000000000Z",
-        "open": 3881.305,
-        "high": 3881.88,
-        "low": 3859.865,
-        "close": 3865.7,
-        "volume": 79903
-      },
-      {
-        "time": "2026-11-17T10:00:00.000000000Z",
-        "open": 3865.65,
-        "high": 3871.03,
-        "low": 3836.96,
-        "close": 3851.36,
-        "volume": 98128
-      },
-      {
-        "time": "2026-11-17T14:00:00.000000000Z",
-        "open": 3851.44,
-        "high": 3891.075,
-        "low": 3851.04,
-        "close": 3863.23,
-        "volume": 203309
-      },
-      {
-        "time": "2026-11-17T18:00:00.000000000Z",
-        "open": 3863.21,
-        "high": 3863.9,
-        "low": 3841.935,
-        "close": 3849.21,
-        "volume": 104905
-      },
-      {
-        "time": "2026-11-17T22:00:00.000000000Z",
-        "open": 3854.69,
-        "high": 3857.61,
-        "low": 3805.57,
-        "close": 3809.855,
-        "volume": 128587
-      },
-      {
-        "time": "2026-11-18T02:00:00.000000000Z",
-        "open": 3809.82,
-        "high": 3810.325,
-        "low": 3780.31,
-        "close": 3789.17,
-        "volume": 158693
-      },
-      {
-        "time": "2026-11-18T06:00:00.000000000Z",
-        "open": 3789.205,
-        "high": 3789.705,
-        "low": 3757.435,
-        "close": 3778.84,
-        "volume": 128615
-      },
-      {
-        "time": "2026-11-18T10:00:00.000000000Z",
-        "open": 3778.865,
-        "high": 3790.59,
-        "low": 3742.975,
-        "close": 3782.38,
-        "volume": 133616
-      },
-      {
-        "time": "2026-11-18T14:00:00.000000000Z",
-        "open": 3782.37,
-        "high": 3787.57,
-        "low": 3728.605,
-        "close": 3735.835,
-        "volume": 216620
-      },
-      {
-        "time": "2026-11-18T18:00:00.000000000Z",
-        "open": 3735.825,
-        "high": 3743.315,
-        "low": 3720.02,
-        "close": 3725.18,
-        "volume": 132557
-      },
-      {
-        "time": "2026-11-18T22:00:00.000000000Z",
-        "open": 3731.205,
-        "high": 3758.725,
-        "low": 3729.665,
-        "close": 3754.93,
-        "volume": 113102
-      },
-      {
-        "time": "2026-11-19T02:00:00.000000000Z",
-        "open": 3754.835,
-        "high": 3755.025,
-        "low": 3693.535,
-        "close": 3740.47,
-        "volume": 189951
-      },
-      {
-        "time": "2026-11-19T06:00:00.000000000Z",
-        "open": 3740.53,
-        "high": 3742.66,
-        "low": 3725.27,
-        "close": 3726.08,
-        "volume": 109051
-      },
-      {
-        "time": "2026-11-19T10:00:00.000000000Z",
-        "open": 3726.075,
-        "high": 3737.845,
-        "low": 3710.64,
-        "close": 3714.335,
-        "volume": 113417
-      },
-      {
-        "time": "2026-11-19T14:00:00.000000000Z",
-        "open": 3714.365,
-        "high": 3717.675,
-        "low": 3667.58,
-        "close": 3680.1,
-        "volume": 261316
-      },
-      {
-        "time": "2026-11-19T18:00:00.000000000Z",
-        "open": 3680.105,
-        "high": 3687.335,
-        "low": 3619.915,
-        "close": 3624.615,
-        "volume": 200988
-      },
-      {
-        "time": "2026-11-19T22:00:00.000000000Z",
-        "open": 3632.5,
-        "high": 3636.925,
-        "low": 3557.03,
-        "close": 3559.98,
-        "volume": 239225
-      },
-      {
-        "time": "2026-11-20T02:00:00.000000000Z",
-        "open": 3559.89,
-        "high": 3561.41,
-        "low": 3514.56,
-        "close": 3544.85,
-        "volume": 332448
-      },
-      {
-        "time": "2026-11-20T06:00:00.000000000Z",
-        "open": 3544.915,
-        "high": 3590.505,
-        "low": 3541.325,
-        "close": 3568.22,
-        "volume": 240931
-      },
-      {
-        "time": "2026-11-20T10:00:00.000000000Z",
-        "open": 3568.145,
-        "high": 3595.29,
-        "low": 3552.905,
-        "close": 3572.075,
-        "volume": 176919
-      },
-      {
-        "time": "2026-11-20T14:00:00.000000000Z",
-        "open": 3571.94,
-        "high": 3586.145,
-        "low": 3520.495,
-        "close": 3530.735,
-        "volume": 365989
-      },
-      {
-        "time": "2026-11-20T18:00:00.000000000Z",
-        "open": 3530.71,
-        "high": 3544.405,
-        "low": 3502.99,
-        "close": 3538.305,
-        "volume": 302974
-      },
-      {
-        "time": "2026-11-22T22:00:00.000000000Z",
-        "open": 3576.215,
-        "high": 3631.01,
-        "low": 3558.625,
-        "close": 3600.575,
-        "volume": 215204
-      },
-      {
-        "time": "2026-11-23T02:00:00.000000000Z",
-        "open": 3600.565,
-        "high": 3626.61,
-        "low": 3575.335,
-        "close": 3616.965,
-        "volume": 146123
-      },
-      {
-        "time": "2026-11-23T06:00:00.000000000Z",
-        "open": 3616.9,
-        "high": 3637.07,
-        "low": 3600.51,
-        "close": 3614.525,
-        "volume": 128981
-      },
-      {
-        "time": "2026-11-23T10:00:00.000000000Z",
-        "open": 3614.6,
-        "high": 3660.015,
-        "low": 3611.48,
-        "close": 3654.435,
-        "volume": 139027
-      },
-      {
-        "time": "2026-11-23T14:00:00.000000000Z",
-        "open": 3654.385,
-        "high": 3689.865,
-        "low": 3646.075,
-        "close": 3653.345,
-        "volume": 325971
-      },
-      {
-        "time": "2026-11-23T18:00:00.000000000Z",
-        "open": 3653.395,
-        "high": 3659.66,
-        "low": 3629.885,
-        "close": 3634.795,
-        "volume": 135602
-      },
-      {
-        "time": "2026-11-23T22:00:00.000000000Z",
-        "open": 3637.87,
-        "high": 3678.485,
-        "low": 3619.765,
-        "close": 3656.51,
-        "volume": 160699
-      },
-      {
-        "time": "2026-11-24T02:00:00.000000000Z",
-        "open": 3656.49,
-        "high": 3660.88,
-        "low": 3624.395,
-        "close": 3633.29,
-        "volume": 164489
-      },
-      {
-        "time": "2026-11-24T06:00:00.000000000Z",
-        "open": 3633.28,
-        "high": 3633.965,
-        "low": 3607.51,
-        "close": 3622.47,
-        "volume": 163016
-      },
-      {
-        "time": "2026-11-24T10:00:00.000000000Z",
-        "open": 3622.46,
-        "high": 3646.8,
-        "low": 3614.68,
-        "close": 3615.145,
-        "volume": 175772
-      },
-      {
-        "time": "2026-11-24T14:00:00.000000000Z",
-        "open": 3615.08,
-        "high": 3632.125,
-        "low": 3558.915,
-        "close": 3566.91,
-        "volume": 369340
-      },
-      {
-        "time": "2026-11-24T18:00:00.000000000Z",
-        "open": 3566.895,
-        "high": 3568.94,
-        "low": 3546.635,
-        "close": 3556.365,
-        "volume": 147691
-      },
-      {
-        "time": "2026-11-24T22:00:00.000000000Z",
-        "open": 3559.65,
-        "high": 3569.085,
-        "low": 3533.815,
-        "close": 3546.575,
-        "volume": 155018
-      },
-      {
-        "time": "2026-11-25T02:00:00.000000000Z",
-        "open": 3546.57,
-        "high": 3575.29,
-        "low": 3522.61,
-        "close": 3523.355,
-        "volume": 168805
-      },
-      {
-        "time": "2026-11-25T06:00:00.000000000Z",
-        "open": 3523.39,
-        "high": 3540.5,
-        "low": 3512.58,
-        "close": 3530.255,
-        "volume": 218798
-      },
-      {
-        "time": "2026-11-25T10:00:00.000000000Z",
-        "open": 3530.27,
-        "high": 3537.635,
-        "low": 3467.435,
-        "close": 3476.785,
-        "volume": 265075
-      },
-      {
-        "time": "2026-11-25T14:00:00.000000000Z",
-        "open": 3476.8,
-        "high": 3527.7,
-        "low": 3426.805,
-        "close": 3514.79,
-        "volume": 508636
-      },
-      {
-        "time": "2026-11-25T18:00:00.000000000Z",
-        "open": 3514.785,
-        "high": 3589.965,
-        "low": 3512.835,
-        "close": 3589.435,
-        "volume": 329899
-      },
-      {
-        "time": "2026-11-25T22:00:00.000000000Z",
-        "open": 3583.5,
-        "high": 3584.55,
-        "low": 3551.34,
-        "close": 3570.165,
-        "volume": 156039
-      },
-      {
-        "time": "2026-11-26T02:00:00.000000000Z",
-        "open": 3570.15,
-        "high": 3607.245,
-        "low": 3567.625,
-        "close": 3580.405,
-        "volume": 178724
-      },
-      {
-        "time": "2026-11-26T06:00:00.000000000Z",
-        "open": 3580.355,
-        "high": 3583.875,
-        "low": 3561.46,
-        "close": 3575.105,
-        "volume": 149617
-      },
-      {
-        "time": "2026-11-26T10:00:00.000000000Z",
-        "open": 3575.095,
-        "high": 3575.5,
-        "low": 3552.135,
-        "close": 3571.86,
-        "volume": 113813
-      },
-      {
-        "time": "2026-11-26T14:00:00.000000000Z",
-        "open": 3571.79,
-        "high": 3586.61,
-        "low": 3565.255,
-        "close": 3567.495,
-        "volume": 93644
-      },
-      {
-        "time": "2026-11-26T18:00:00.000000000Z",
-        "open": 3567.5,
-        "high": 3570.145,
-        "low": 3565.57,
-        "close": 3566.3,
-        "volume": 5173
-      },
-      {
-        "time": "2026-11-26T22:00:00.000000000Z",
-        "open": 3566.205,
-        "high": 3594.39,
-        "low": 3557.685,
-        "close": 3594.245,
-        "volume": 88988
-      },
-      {
-        "time": "2026-11-27T02:00:00.000000000Z",
-        "open": 3594.295,
-        "high": 3666.68,
-        "low": 3591.45,
-        "close": 3642.115,
-        "volume": 167863
-      },
-      {
-        "time": "2026-11-27T06:00:00.000000000Z",
-        "open": 3642.125,
-        "high": 3685.39,
-        "low": 3639.235,
-        "close": 3674.02,
-        "volume": 133290
-      },
-      {
-        "time": "2026-11-27T10:00:00.000000000Z",
-        "open": 3674.01,
-        "high": 3680.495,
-        "low": 3641.36,
-        "close": 3644.235,
-        "volume": 128638
-      },
-      {
-        "time": "2026-11-27T14:00:00.000000000Z",
-        "open": 3644.24,
-        "high": 3649.48,
-        "low": 3616.145,
-        "close": 3648.165,
-        "volume": 244033
-      },
-      {
-        "time": "2026-11-27T18:00:00.000000000Z",
-        "open": 3648.155,
-        "high": 3655.925,
-        "low": 3637.91,
-        "close": 3652.325,
-        "volume": 20045
-      },
-      {
-        "time": "2026-11-29T22:00:00.000000000Z",
-        "open": 3656.44,
-        "high": 3704.49,
-        "low": 3655.7,
-        "close": 3672.695,
-        "volume": 162253
-      },
-      {
-        "time": "2026-11-30T02:00:00.000000000Z",
-        "open": 3672.745,
-        "high": 3677.81,
-        "low": 3646.5,
-        "close": 3662.905,
-        "volume": 159219
-      },
-      {
-        "time": "2026-11-30T06:00:00.000000000Z",
-        "open": 3662.9,
-        "high": 3674.405,
-        "low": 3647.13,
-        "close": 3651.785,
-        "volume": 145075
-      },
-      {
-        "time": "2026-11-30T10:00:00.000000000Z",
-        "open": 3651.83,
-        "high": 3665.845,
-        "low": 3623.055,
-        "close": 3627.045,
-        "volume": 134284
-      },
-      {
-        "time": "2026-11-30T14:00:00.000000000Z",
-        "open": 3626.975,
-        "high": 3661.165,
-        "low": 3608.63,
-        "close": 3642.675,
-        "volume": 215858
-      },
-      {
-        "time": "2026-11-30T18:00:00.000000000Z",
-        "open": 3642.68,
-        "high": 3643.28,
-        "low": 3623.585,
-        "close": 3626.75,
-        "volume": 80822
-      },
-      {
-        "time": "2026-11-30T22:00:00.000000000Z",
-        "open": 3628.685,
-        "high": 3636.07,
-        "low": 3589.645,
-        "close": 3590.845,
-        "volume": 125119
-      },
-      {
-        "time": "2026-12-01T02:00:00.000000000Z",
-        "open": 3590.82,
-        "high": 3643.09,
-        "low": 3587.385,
-        "close": 3633.095,
-        "volume": 179163
-      },
-      {
-        "time": "2026-12-01T06:00:00.000000000Z",
-        "open": 3633.185,
-        "high": 3658.665,
-        "low": 3623.765,
-        "close": 3645.9,
-        "volume": 118521
-      },
-      {
-        "time": "2026-12-01T10:00:00.000000000Z",
-        "open": 3645.85,
-        "high": 3677.56,
-        "low": 3642.895,
-        "close": 3643.925,
-        "volume": 123409
-      },
-      {
-        "time": "2026-12-01T14:00:00.000000000Z",
-        "open": 3643.95,
-        "high": 3654.07,
-        "low": 3597.14,
-        "close": 3597.285,
-        "volume": 216412
-      },
-      {
-        "time": "2026-12-01T18:00:00.000000000Z",
-        "open": 3597.3,
-        "high": 3620.18,
-        "low": 3595.955,
-        "close": 3606.145,
-        "volume": 95391
-      },
-      {
-        "time": "2026-12-01T22:00:00.000000000Z",
-        "open": 3605.17,
-        "high": 3610.235,
-        "low": 3576.025,
-        "close": 3582.955,
-        "volume": 119179
-      },
-      {
-        "time": "2026-12-02T02:00:00.000000000Z",
-        "open": 3582.885,
-        "high": 3620.08,
-        "low": 3570.99,
-        "close": 3603.305,
-        "volume": 138299
-      },
-      {
-        "time": "2026-12-02T06:00:00.000000000Z",
-        "open": 3603.125,
-        "high": 3628.815,
-        "low": 3596.18,
-        "close": 3623.505,
-        "volume": 107564
-      },
-      {
-        "time": "2026-12-02T10:00:00.000000000Z",
-        "open": 3623.51,
-        "high": 3679.935,
-        "low": 3622.39,
-        "close": 3660.15,
-        "volume": 135676
-      },
-      {
-        "time": "2026-12-02T14:00:00.000000000Z",
-        "open": 3660.145,
-        "high": 3665.52,
-        "low": 3636.46,
-        "close": 3654.665,
-        "volume": 192581
-      },
-      {
-        "time": "2026-12-02T18:00:00.000000000Z",
-        "open": 3654.655,
-        "high": 3669.75,
-        "low": 3650.56,
-        "close": 3660.96,
-        "volume": 54317
-      },
-      {
-        "time": "2026-12-02T22:00:00.000000000Z",
-        "open": 3659.525,
-        "high": 3667.145,
-        "low": 3637.815,
-        "close": 3662.805,
-        "volume": 97029
-      },
-      {
-        "time": "2026-12-03T02:00:00.000000000Z",
-        "open": 3662.54,
-        "high": 3678.985,
-        "low": 3645.88,
-        "close": 3649.94,
-        "volume": 146704
-      },
-      {
-        "time": "2026-12-03T06:00:00.000000000Z",
-        "open": 3649.905,
-        "high": 3701.13,
-        "low": 3645.37,
-        "close": 3699.02,
-        "volume": 168060
-      },
-      {
-        "time": "2026-12-03T10:00:00.000000000Z",
-        "open": 3699.015,
-        "high": 3778.105,
-        "low": 3697.805,
-        "close": 3749.755,
-        "volume": 272904
-      },
-      {
-        "time": "2026-12-03T14:00:00.000000000Z",
-        "open": 3749.735,
-        "high": 3772.08,
-        "low": 3735.3,
-        "close": 3751.38,
-        "volume": 284259
-      },
-      {
-        "time": "2026-12-03T18:00:00.000000000Z",
-        "open": 3751.42,
-        "high": 3766.31,
-        "low": 3729.895,
-        "close": 3733.425,
-        "volume": 131611
-      },
-      {
-        "time": "2026-12-03T22:00:00.000000000Z",
-        "open": 3732.195,
-        "high": 3754.54,
-        "low": 3726.48,
-        "close": 3733.935,
-        "volume": 93092
-      },
-      {
-        "time": "2026-12-04T02:00:00.000000000Z",
-        "open": 3733.88,
-        "high": 3735.025,
-        "low": 3644.08,
-        "close": 3645.255,
-        "volume": 177105
-      },
-      {
-        "time": "2026-12-04T06:00:00.000000000Z",
-        "open": 3645.23,
-        "high": 3653.495,
-        "low": 3630.72,
-        "close": 3640.79,
-        "volume": 139785
-      },
-      {
-        "time": "2026-12-04T10:00:00.000000000Z",
-        "open": 3640.815,
-        "high": 3715.245,
-        "low": 3631.12,
-        "close": 3708.265,
-        "volume": 161609
-      },
-      {
-        "time": "2026-12-04T14:00:00.000000000Z",
-        "open": 3708.21,
-        "high": 3773.32,
-        "low": 3706.355,
-        "close": 3763.435,
-        "volume": 295123
-      },
-      {
-        "time": "2026-12-04T18:00:00.000000000Z",
-        "open": 3763.51,
-        "high": 3796.83,
-        "low": 3755.165,
-        "close": 3794.59,
-        "volume": 158707
-      },
-      {
-        "time": "2026-12-06T22:00:00.000000000Z",
-        "open": 3785.665,
-        "high": 3823.34,
-        "low": 3754.555,
-        "close": 3766.87,
-        "volume": 219729
-      },
-      {
-        "time": "2026-12-07T02:00:00.000000000Z",
-        "open": 3766.92,
-        "high": 3781.205,
-        "low": 3753.15,
-        "close": 3754.795,
-        "volume": 187632
-      },
-      {
-        "time": "2026-12-07T06:00:00.000000000Z",
-        "open": 3754.845,
-        "high": 3797.825,
-        "low": 3753.365,
-        "close": 3776.675,
-        "volume": 104110
-      },
-      {
-        "time": "2026-12-07T10:00:00.000000000Z",
-        "open": 3776.685,
-        "high": 3784.9,
-        "low": 3750.72,
-        "close": 3757.71,
-        "volume": 110223
-      },
-      {
-        "time": "2026-12-07T14:00:00.000000000Z",
-        "open": 3757.65,
-        "high": 3789.085,
-        "low": 3747.495,
-        "close": 3750.75,
-        "volume": 156757
-      },
-      {
-        "time": "2026-12-07T18:00:00.000000000Z",
-        "open": 3750.705,
-        "high": 3783.205,
-        "low": 3750.285,
-        "close": 3781.075,
-        "volume": 82331
-      },
-      {
-        "time": "2026-12-07T22:00:00.000000000Z",
-        "open": 3785.44,
-        "high": 3795.415,
-        "low": 3761.55,
-        "close": 3785.01,
-        "volume": 97099
-      },
-      {
-        "time": "2026-12-08T02:00:00.000000000Z",
-        "open": 3785.06,
-        "high": 3793.365,
-        "low": 3766.635,
-        "close": 3777.945,
-        "volume": 140341
-      },
-      {
-        "time": "2026-12-08T06:00:00.000000000Z",
-        "open": 3777.995,
-        "high": 3790.92,
-        "low": 3772.09,
-        "close": 3778.955,
-        "volume": 85092
-      },
-      {
-        "time": "2026-12-08T10:00:00.000000000Z",
-        "open": 3778.935,
-        "high": 3787.57,
-        "low": 3757.245,
-        "close": 3769.53,
-        "volume": 64609
-      },
-      {
-        "time": "2026-12-08T14:00:00.000000000Z",
-        "open": 3769.475,
-        "high": 3801.34,
-        "low": 3766.59,
-        "close": 3768.57,
-        "volume": 98683
-      },
-      {
-        "time": "2026-12-08T18:00:00.000000000Z",
-        "open": 3768.62,
-        "high": 3777.83,
-        "low": 3754.93,
-        "close": 3758.9,
-        "volume": 29674
-      },
-      {
-        "time": "2026-12-08T22:00:00.000000000Z",
-        "open": 3757.095,
-        "high": 3772.47,
-        "low": 3738.81,
-        "close": 3745.955,
-        "volume": 92300
-      },
-      {
-        "time": "2026-12-09T02:00:00.000000000Z",
-        "open": 3745.825,
-        "high": 3784.575,
-        "low": 3736.67,
-        "close": 3755.825,
-        "volume": 130838
-      },
-      {
-        "time": "2026-12-09T06:00:00.000000000Z",
-        "open": 3755.795,
-        "high": 3784.19,
-        "low": 3750.005,
-        "close": 3783.37,
-        "volume": 74014
-      },
-      {
-        "time": "2026-12-09T10:00:00.000000000Z",
-        "open": 3783.43,
-        "high": 3788.6,
-        "low": 3769.415,
-        "close": 3779.56,
-        "volume": 41312
-      },
-      {
-        "time": "2026-12-09T14:00:00.000000000Z",
-        "open": 3779.46,
-        "high": 3816.855,
-        "low": 3778.095,
-        "close": 3780.995,
-        "volume": 81581
-      },
-      {
-        "time": "2026-12-09T18:00:00.000000000Z",
-        "open": 3780.945,
-        "high": 3854.375,
-        "low": 3717.665,
-        "close": 3833.465,
-        "volume": 256108
-      },
-      {
-        "time": "2026-12-09T22:00:00.000000000Z",
-        "open": 3823.81,
-        "high": 3843.08,
-        "low": 3754.225,
-        "close": 3761.3,
-        "volume": 179163
-      },
-      {
-        "time": "2026-12-10T02:00:00.000000000Z",
-        "open": 3761.225,
-        "high": 3803.03,
-        "low": 3757.935,
-        "close": 3780.78,
-        "volume": 177181
-      },
-      {
-        "time": "2026-12-10T06:00:00.000000000Z",
-        "open": 3780.71,
-        "high": 3786.24,
-        "low": 3756.22,
-        "close": 3761.42,
-        "volume": 127265
-      },
-      {
-        "time": "2026-12-10T10:00:00.000000000Z",
-        "open": 3761.325,
-        "high": 3831.87,
-        "low": 3760.36,
-        "close": 3783.55,
-        "volume": 144571
-      },
-      {
-        "time": "2026-12-10T14:00:00.000000000Z",
-        "open": 3783.53,
-        "high": 3795.79,
-        "low": 3714.815,
-        "close": 3722.61,
-        "volume": 269531
-      },
-      {
-        "time": "2026-12-10T18:00:00.000000000Z",
-        "open": 3722.735,
-        "high": 3729.13,
-        "low": 3681.645,
-        "close": 3683.255,
-        "volume": 104901
-      },
-      {
-        "time": "2026-12-10T22:00:00.000000000Z",
-        "open": 3689.035,
-        "high": 3690.385,
-        "low": 3654.585,
-        "close": 3663.695,
-        "volume": 110476
-      },
-      {
-        "time": "2026-12-11T02:00:00.000000000Z",
-        "open": 3663.58,
-        "high": 3667.065,
-        "low": 3641.615,
-        "close": 3653.645,
-        "volume": 108973
-      },
-      {
-        "time": "2026-12-11T06:00:00.000000000Z",
-        "open": 3653.665,
-        "high": 3733.495,
-        "low": 3647.495,
-        "close": 3729.87,
-        "volume": 102948
-      },
-      {
-        "time": "2026-12-11T10:00:00.000000000Z",
-        "open": 3729.575,
-        "high": 3740.2,
-        "low": 3707.49,
-        "close": 3720.035,
-        "volume": 68272
-      },
-      {
-        "time": "2026-12-11T14:00:00.000000000Z",
-        "open": 3720.15,
-        "high": 3733.005,
-        "low": 3683.18,
-        "close": 3719.705,
-        "volume": 127781
-      },
-      {
-        "time": "2026-12-11T18:00:00.000000000Z",
-        "open": 3719.745,
-        "high": 3732.635,
-        "low": 3715.91,
-        "close": 3732.055,
-        "volume": 50153
-      },
-      {
-        "time": "2026-12-13T22:00:00.000000000Z",
-        "open": 3728.875,
-        "high": 3747.66,
-        "low": 3710.175,
-        "close": 3712.015,
-        "volume": 92880
-      },
-      {
-        "time": "2026-12-14T02:00:00.000000000Z",
-        "open": 3712.02,
-        "high": 3722.96,
-        "low": 3700.13,
-        "close": 3708.85,
-        "volume": 106108
-      },
-      {
-        "time": "2026-12-14T06:00:00.000000000Z",
-        "open": 3708.84,
-        "high": 3716.28,
-        "low": 3688.055,
-        "close": 3690.41,
-        "volume": 87076
-      },
-      {
-        "time": "2026-12-14T10:00:00.000000000Z",
-        "open": 3690.465,
-        "high": 3718.195,
-        "low": 3675.465,
-        "close": 3708.095,
-        "volume": 80776
-      },
-      {
-        "time": "2026-12-14T14:00:00.000000000Z",
-        "open": 3708.09,
-        "high": 3709.665,
-        "low": 3654.43,
-        "close": 3663.315,
-        "volume": 103916
-      },
-      {
-        "time": "2026-12-14T18:00:00.000000000Z",
-        "open": 3663.27,
-        "high": 3672.265,
-        "low": 3658.1,
-        "close": 3665.98,
-        "volume": 53057
-      },
-      {
-        "time": "2026-12-14T22:00:00.000000000Z",
-        "open": 3662.475,
-        "high": 3684.815,
-        "low": 3652.435,
-        "close": 3670.85,
-        "volume": 86506
-      },
-      {
-        "time": "2026-12-15T02:00:00.000000000Z",
-        "open": 3670.86,
-        "high": 3708.36,
-        "low": 3670.49,
-        "close": 3696.52,
-        "volume": 87302
-      },
-      {
-        "time": "2026-12-15T06:00:00.000000000Z",
-        "open": 3696.51,
-        "high": 3711.715,
-        "low": 3690.915,
-        "close": 3703.915,
-        "volume": 41346
-      },
-      {
-        "time": "2026-12-15T10:00:00.000000000Z",
-        "open": 3704.01,
-        "high": 3712.915,
-        "low": 3673.565,
-        "close": 3674.99,
-        "volume": 48947
-      },
-      {
-        "time": "2026-12-15T14:00:00.000000000Z",
-        "open": 3675.075,
-        "high": 3719.985,
-        "low": 3672.19,
-        "close": 3719.745,
-        "volume": 87468
-      },
-      {
-        "time": "2026-12-15T18:00:00.000000000Z",
-        "open": 3719.68,
-        "high": 3726.695,
-        "low": 3702.59,
-        "close": 3703.68,
-        "volume": 51175
-      },
-      {
-        "time": "2026-12-15T22:00:00.000000000Z",
-        "open": 3702.02,
-        "high": 3704.21,
-        "low": 3677.285,
-        "close": 3687.095,
-        "volume": 76821
-      }
-    ],
-    "candles1d": [
-      {
-        "time": "2026-08-25T21:00:00.000000000Z",
-        "open": 4661.445,
-        "high": 4673.765,
-        "low": 4583.065,
-        "close": 4594.675,
-        "volume": 731876
-      },
-      {
-        "time": "2026-08-26T21:00:00.000000000Z",
-        "open": 4603.39,
-        "high": 4643.21,
-        "low": 4564.27,
-        "close": 4601.885,
-        "volume": 777175
-      },
-      {
-        "time": "2026-08-27T21:00:00.000000000Z",
-        "open": 4601.95,
-        "high": 4631.98,
-        "low": 4445.455,
-        "close": 4454.99,
-        "volume": 1099248
-      },
-      {
-        "time": "2026-08-30T21:00:00.000000000Z",
-        "open": 4445.72,
-        "high": 4472.165,
-        "low": 4396.525,
-        "close": 4449.24,
-        "volume": 804936
-      },
-      {
-        "time": "2026-08-31T21:00:00.000000000Z",
-        "open": 4454.255,
-        "high": 4461.7,
-        "low": 4322.745,
-        "close": 4328.405,
-        "volume": 939741
-      },
-      {
-        "time": "2026-09-01T21:00:00.000000000Z",
-        "open": 4331.385,
-        "high": 4397.75,
-        "low": 4282.625,
-        "close": 4388.22,
-        "volume": 893414
-      },
-      {
-        "time": "2026-09-02T21:00:00.000000000Z",
-        "open": 4391.29,
-        "high": 4510.93,
-        "low": 4381.25,
-        "close": 4472.965,
-        "volume": 860831
-      },
-      {
-        "time": "2026-09-03T21:00:00.000000000Z",
-        "open": 4476.075,
-        "high": 4490.895,
-        "low": 4365.57,
-        "close": 4429.825,
-        "volume": 765045
-      },
-      {
-        "time": "2026-09-06T21:00:00.000000000Z",
-        "open": 4422.495,
-        "high": 4435.255,
-        "low": 4381.24,
-        "close": 4406.065,
-        "volume": 379034
-      },
-      {
-        "time": "2026-09-07T21:00:00.000000000Z",
-        "open": 4412.87,
-        "high": 4442.98,
-        "low": 4345.06,
-        "close": 4355.705,
-        "volume": 736114
-      },
-      {
-        "time": "2026-09-08T21:00:00.000000000Z",
-        "open": 4357.66,
-        "high": 4434.175,
-        "low": 4341.255,
-        "close": 4402.115,
-        "volume": 701623
-      },
-      {
-        "time": "2026-09-09T21:00:00.000000000Z",
-        "open": 4405.28,
-        "high": 4435.045,
-        "low": 4313.85,
-        "close": 4317.025,
-        "volume": 916531
-      },
-      {
-        "time": "2026-09-10T21:00:00.000000000Z",
-        "open": 4322.94,
-        "high": 4402.63,
-        "low": 4292.11,
-        "close": 4349.42,
-        "volume": 960888
-      },
-      {
-        "time": "2026-09-13T21:00:00.000000000Z",
-        "open": 4338.68,
-        "high": 4355.405,
-        "low": 4253.635,
-        "close": 4299.52,
-        "volume": 901446
-      },
-      {
-        "time": "2026-09-14T21:00:00.000000000Z",
-        "open": 4299.31,
-        "high": 4317.63,
-        "low": 4261.375,
-        "close": 4293.885,
-        "volume": 691767
-      },
-      {
-        "time": "2026-09-15T21:00:00.000000000Z",
-        "open": 4295.39,
-        "high": 4367.415,
-        "low": 4235.165,
-        "close": 4263.855,
-        "volume": 962696
-      },
-      {
-        "time": "2026-09-16T21:00:00.000000000Z",
-        "open": 4260.09,
-        "high": 4381.065,
-        "low": 4257.6,
-        "close": 4341.84,
-        "volume": 787084
-      },
-      {
-        "time": "2026-09-17T21:00:00.000000000Z",
-        "open": 4343.19,
-        "high": 4399.67,
-        "low": 4334.295,
-        "close": 4378.385,
-        "volume": 698288
-      },
-      {
-        "time": "2026-09-20T21:00:00.000000000Z",
-        "open": 4379.935,
-        "high": 4383.385,
-        "low": 4322.81,
-        "close": 4343.545,
-        "volume": 615723
-      },
-      {
-        "time": "2026-09-21T21:00:00.000000000Z",
-        "open": 4348.155,
-        "high": 4376.005,
-        "low": 4291.495,
-        "close": 4358.745,
-        "volume": 840151
-      },
-      {
-        "time": "2026-09-22T21:00:00.000000000Z",
-        "open": 4363.61,
-        "high": 4369.56,
-        "low": 4274.745,
-        "close": 4287.41,
-        "volume": 616155
-      },
-      {
-        "time": "2026-09-23T21:00:00.000000000Z",
-        "open": 4293.19,
-        "high": 4303.395,
-        "low": 4244.27,
-        "close": 4273.8,
-        "volume": 779591
-      },
-      {
-        "time": "2026-09-24T21:00:00.000000000Z",
-        "open": 4274.82,
-        "high": 4315.795,
-        "low": 4254.58,
-        "close": 4284.97,
-        "volume": 741303
-      },
-      {
-        "time": "2026-09-27T21:00:00.000000000Z",
-        "open": 4272.435,
-        "high": 4275.325,
-        "low": 4110.87,
-        "close": 4114.985,
-        "volume": 868938
-      },
-      {
-        "time": "2026-09-28T21:00:00.000000000Z",
-        "open": 4121.355,
-        "high": 4185.39,
-        "low": 4113.485,
-        "close": 4181.985,
-        "volume": 660983
-      },
-      {
-        "time": "2026-09-29T21:00:00.000000000Z",
-        "open": 4183.63,
-        "high": 4219.415,
-        "low": 4147.415,
-        "close": 4157.135,
-        "volume": 650987
-      },
-      {
-        "time": "2026-09-30T21:00:00.000000000Z",
-        "open": 4159.92,
-        "high": 4193.09,
-        "low": 4139.265,
-        "close": 4177.385,
-        "volume": 729223
-      },
-      {
-        "time": "2026-10-01T21:00:00.000000000Z",
-        "open": 4175.965,
-        "high": 4227.53,
-        "low": 4125.275,
-        "close": 4140.52,
-        "volume": 853866
-      },
-      {
-        "time": "2026-10-04T21:00:00.000000000Z",
-        "open": 4141.605,
-        "high": 4170.44,
-        "low": 4123.355,
-        "close": 4140.525,
-        "volume": 562145
-      },
-      {
-        "time": "2026-10-05T21:00:00.000000000Z",
-        "open": 4143.54,
-        "high": 4184.385,
-        "low": 4103.515,
-        "close": 4163.855,
-        "volume": 518796
-      },
-      {
-        "time": "2026-10-06T21:00:00.000000000Z",
-        "open": 4166.64,
-        "high": 4170.0,
-        "low": 4066.535,
-        "close": 4111.33,
-        "volume": 545733
-      },
-      {
-        "time": "2026-10-07T21:00:00.000000000Z",
-        "open": 4112.77,
-        "high": 4146.125,
-        "low": 4103.445,
-        "close": 4133.64,
-        "volume": 641760
-      },
-      {
-        "time": "2026-10-08T21:00:00.000000000Z",
-        "open": 4132.25,
-        "high": 4207.485,
-        "low": 4131.815,
-        "close": 4194.645,
-        "volume": 446393
-      },
-      {
-        "time": "2026-10-11T21:00:00.000000000Z",
-        "open": 4189.585,
-        "high": 4217.395,
-        "low": 4154.725,
-        "close": 4171.65,
-        "volume": 435921
-      },
-      {
-        "time": "2026-10-12T21:00:00.000000000Z",
-        "open": 4174.4,
-        "high": 4200.625,
-        "low": 4147.0,
-        "close": 4160.835,
-        "volume": 505315
-      },
-      {
-        "time": "2026-10-13T21:00:00.000000000Z",
-        "open": 4161.08,
-        "high": 4170.49,
-        "low": 4073.545,
-        "close": 4104.82,
-        "volume": 674721
-      },
-      {
-        "time": "2026-10-14T21:00:00.000000000Z",
-        "open": 4104.405,
-        "high": 4177.455,
-        "low": 4099.89,
-        "close": 4170.695,
-        "volume": 650105
-      },
-      {
-        "time": "2026-10-15T21:00:00.000000000Z",
-        "open": 4170.22,
-        "high": 4199.08,
-        "low": 4147.16,
-        "close": 4165.42,
-        "volume": 589812
-      },
-      {
-        "time": "2026-10-18T21:00:00.000000000Z",
-        "open": 4167.55,
-        "high": 4190.42,
-        "low": 4136.6,
-        "close": 4140.81,
-        "volume": 500473
-      },
-      {
-        "time": "2026-10-19T21:00:00.000000000Z",
-        "open": 4142.225,
-        "high": 4155.57,
-        "low": 4111.68,
-        "close": 4125.465,
-        "volume": 598232
-      },
-      {
-        "time": "2026-10-20T21:00:00.000000000Z",
-        "open": 4127.76,
-        "high": 4142.225,
-        "low": 4105.025,
-        "close": 4141.015,
-        "volume": 502178
-      },
-      {
-        "time": "2026-10-21T21:00:00.000000000Z",
-        "open": 4139.38,
-        "high": 4140.07,
-        "low": 4021.165,
-        "close": 4024.51,
-        "volume": 786612
-      },
-      {
-        "time": "2026-10-22T21:00:00.000000000Z",
-        "open": 4027.5,
-        "high": 4034.085,
-        "low": 3975.65,
-        "close": 3995.81,
-        "volume": 651436
-      },
-      {
-        "time": "2026-10-25T21:00:00.000000000Z",
-        "open": 3998.035,
-        "high": 4030.065,
-        "low": 3978.18,
-        "close": 4017.19,
-        "volume": 574952
-      },
-      {
-        "time": "2026-10-26T21:00:00.000000000Z",
-        "open": 4016.08,
-        "high": 4065.7,
-        "low": 3989.16,
-        "close": 4060.33,
-        "volume": 494399
-      },
-      {
-        "time": "2026-10-27T21:00:00.000000000Z",
-        "open": 4061.24,
-        "high": 4082.825,
-        "low": 4024.665,
-        "close": 4067.29,
-        "volume": 573117
-      },
-      {
-        "time": "2026-10-28T21:00:00.000000000Z",
-        "open": 4065.9,
-        "high": 4068.88,
-        "low": 4005.365,
-        "close": 4020.565,
-        "volume": 661626
-      },
-      {
-        "time": "2026-10-29T21:00:00.000000000Z",
-        "open": 4024.035,
-        "high": 4026.55,
-        "low": 3870.32,
-        "close": 3875.645,
-        "volume": 729392
-      },
-      {
-        "time": "2026-11-01T22:00:00.000000000Z",
-        "open": 3896.045,
-        "high": 3970.31,
-        "low": 3891.26,
-        "close": 3946.74,
-        "volume": 689895
-      },
-      {
-        "time": "2026-11-02T22:00:00.000000000Z",
-        "open": 3947.045,
-        "high": 3971.355,
-        "low": 3895.57,
-        "close": 3930.325,
-        "volume": 561810
-      },
-      {
-        "time": "2026-11-03T22:00:00.000000000Z",
-        "open": 3932.61,
-        "high": 4070.43,
-        "low": 3919.9,
-        "close": 4060.355,
-        "volume": 862658
-      },
-      {
-        "time": "2026-11-04T22:00:00.000000000Z",
-        "open": 4064.14,
-        "high": 4146.92,
-        "low": 4057.83,
-        "close": 4088.225,
-        "volume": 920325
-      },
-      {
-        "time": "2026-11-05T22:00:00.000000000Z",
-        "open": 4087.84,
-        "high": 4107.085,
-        "low": 4029.83,
-        "close": 4070.59,
-        "volume": 896148
-      },
-      {
-        "time": "2026-11-08T22:00:00.000000000Z",
-        "open": 4062.1,
-        "high": 4148.71,
-        "low": 4054.395,
-        "close": 4140.685,
-        "volume": 664220
-      },
-      {
-        "time": "2026-11-09T22:00:00.000000000Z",
-        "open": 4135.78,
-        "high": 4146.74,
-        "low": 4013.635,
-        "close": 4032.515,
-        "volume": 626005
-      },
-      {
-        "time": "2026-11-10T22:00:00.000000000Z",
-        "open": 4035.395,
-        "high": 4067.1,
-        "low": 3982.685,
-        "close": 3987.7,
-        "volume": 409281
-      },
-      {
-        "time": "2026-11-11T22:00:00.000000000Z",
-        "open": 3991.205,
-        "high": 4000.73,
-        "low": 3852.58,
-        "close": 3877.59,
-        "volume": 681324
-      },
-      {
-        "time": "2026-11-12T22:00:00.000000000Z",
-        "open": 3879.28,
-        "high": 3923.09,
-        "low": 3867.67,
-        "close": 3884.685,
-        "volume": 654237
-      },
-      {
-        "time": "2026-11-15T22:00:00.000000000Z",
-        "open": 3885.63,
-        "high": 3901.37,
-        "low": 3832.46,
-        "close": 3856.52,
-        "volume": 779092
-      },
-      {
-        "time": "2026-11-16T22:00:00.000000000Z",
-        "open": 3853.795,
-        "high": 3891.075,
-        "low": 3836.96,
-        "close": 3849.21,
-        "volume": 690425
-      },
-      {
-        "time": "2026-11-17T22:00:00.000000000Z",
-        "open": 3854.69,
-        "high": 3857.61,
-        "low": 3720.02,
-        "close": 3725.18,
-        "volume": 898688
-      },
-      {
-        "time": "2026-11-18T22:00:00.000000000Z",
-        "open": 3731.205,
-        "high": 3758.725,
-        "low": 3619.915,
-        "close": 3624.615,
-        "volume": 987825
-      },
-      {
-        "time": "2026-11-19T22:00:00.000000000Z",
-        "open": 3632.5,
-        "high": 3636.925,
-        "low": 3502.99,
-        "close": 3538.305,
-        "volume": 1658486
-      },
-      {
-        "time": "2026-11-22T22:00:00.000000000Z",
-        "open": 3576.215,
-        "high": 3689.865,
-        "low": 3558.625,
-        "close": 3634.795,
-        "volume": 1090908
-      },
-      {
-        "time": "2026-11-23T22:00:00.000000000Z",
-        "open": 3637.87,
-        "high": 3678.485,
-        "low": 3546.635,
-        "close": 3556.365,
-        "volume": 1181007
-      },
-      {
-        "time": "2026-11-24T22:00:00.000000000Z",
-        "open": 3559.65,
-        "high": 3589.965,
-        "low": 3426.805,
-        "close": 3589.435,
-        "volume": 1646231
-      },
-      {
-        "time": "2026-11-25T22:00:00.000000000Z",
-        "open": 3583.5,
-        "high": 3607.245,
-        "low": 3551.34,
-        "close": 3566.3,
-        "volume": 697010
-      },
-      {
-        "time": "2026-11-26T22:00:00.000000000Z",
-        "open": 3566.205,
-        "high": 3685.39,
-        "low": 3557.685,
-        "close": 3652.325,
-        "volume": 782857
-      },
-      {
-        "time": "2026-11-29T22:00:00.000000000Z",
-        "open": 3656.44,
-        "high": 3704.49,
-        "low": 3608.63,
-        "close": 3626.75,
-        "volume": 897511
-      },
-      {
-        "time": "2026-11-30T22:00:00.000000000Z",
-        "open": 3628.685,
-        "high": 3677.56,
-        "low": 3587.385,
-        "close": 3606.145,
-        "volume": 858015
-      },
-      {
-        "time": "2026-12-01T22:00:00.000000000Z",
-        "open": 3605.17,
-        "high": 3679.935,
-        "low": 3570.99,
-        "close": 3660.96,
-        "volume": 747616
-      },
-      {
-        "time": "2026-12-02T22:00:00.000000000Z",
-        "open": 3659.525,
-        "high": 3778.105,
-        "low": 3637.815,
-        "close": 3733.425,
-        "volume": 1100567
-      },
-      {
-        "time": "2026-12-03T22:00:00.000000000Z",
-        "open": 3732.195,
-        "high": 3796.83,
-        "low": 3630.72,
-        "close": 3794.59,
-        "volume": 1025421
-      },
-      {
-        "time": "2026-12-06T22:00:00.000000000Z",
-        "open": 3785.665,
-        "high": 3823.34,
-        "low": 3747.495,
-        "close": 3781.075,
-        "volume": 860782
-      },
-      {
-        "time": "2026-12-07T22:00:00.000000000Z",
-        "open": 3785.44,
-        "high": 3801.34,
-        "low": 3754.93,
-        "close": 3758.9,
-        "volume": 515498
-      },
-      {
-        "time": "2026-12-08T22:00:00.000000000Z",
-        "open": 3757.095,
-        "high": 3854.375,
-        "low": 3717.665,
-        "close": 3833.465,
-        "volume": 676153
-      },
-      {
-        "time": "2026-12-09T22:00:00.000000000Z",
-        "open": 3823.81,
-        "high": 3843.08,
-        "low": 3681.645,
-        "close": 3683.255,
-        "volume": 1002612
-      },
-      {
-        "time": "2026-12-10T22:00:00.000000000Z",
-        "open": 3689.035,
-        "high": 3740.2,
-        "low": 3641.615,
-        "close": 3732.055,
-        "volume": 568603
-      },
-      {
-        "time": "2026-12-13T22:00:00.000000000Z",
-        "open": 3728.875,
-        "high": 3747.66,
-        "low": 3654.43,
-        "close": 3665.98,
-        "volume": 523813
-      },
-      {
-        "time": "2026-12-14T22:00:00.000000000Z",
-        "open": 3662.475,
-        "high": 3726.695,
-        "low": 3652.435,
-        "close": 3703.68,
-        "volume": 402744
-      }
-    ],
-    "method": "BOS + displacement + last opposing candle; FVG/liquidity/premium-discount confluence; invalidation by 4H close beyond distal edge",
+    "reason": "A free programmatic 4H candle feed is required for automatic order-block analysis.",
     "calibration": {
       "completed": 33,
       "wins": 14,
@@ -6559,54 +4273,52 @@
     "paidServicesEnabled": false
   },
   "signals": {
-    "status": "live",
-    "generatedAt": "2026-12-16T03:14:32.530247Z",
+    "status": "limited",
+    "generatedAt": "2026-12-16T14:34:28.961915Z",
     "buyLimit": {
       "side": "buy",
       "status": "no-signal",
       "action": "NO BUY LIMIT SIGNAL",
-      "generatedAt": "2026-12-16T03:14:32.530247Z",
-      "marketObservedAt": "2026-12-16T03:14:26.531981047Z",
-      "validUntil": "2026-12-16T03:29:32.530247Z",
-      "currentPrice": 3691.13,
-      "entryZoneLow": 3467.435,
-      "entryZoneHigh": 3530.27,
-      "limitPrice": 3498.852,
-      "stopLossReference": 3462.331,
+      "generatedAt": "2026-12-16T14:34:28.961915Z",
+      "marketObservedAt": null,
+      "validUntil": "2026-12-16T14:49:28.961915Z",
+      "currentPrice": null,
+      "entryZoneLow": null,
+      "entryZoneHigh": null,
+      "limitPrice": null,
+      "stopLossReference": null,
       "tp1Reference": null,
       "tp2Reference": null,
       "rrTp1": null,
       "rrTp2": null,
-      "orderBlockQuality": 78,
-      "confluenceCount": 2,
+      "orderBlockQuality": null,
+      "confluenceCount": 0,
       "confidenceScore": 0,
-      "macroScore": 2.11,
-      "macroAgreementPct": 11,
+      "macroScore": -20.47,
+      "macroAgreementPct": 74,
       "layers": {
-        "fresh": 7.29,
-        "weekly": 0.32,
-        "regime": -8.53,
+        "fresh": -15.65,
+        "weekly": 0.58,
+        "regime": -8.43,
         "market": 3.03,
-        "bullishCount": 2,
-        "bearishCount": 1,
+        "bullishCount": 1,
+        "bearishCount": 2,
         "marketInputs": 3
       },
       "nextEvent": {
-        "name": "Retail Sales (MoM)",
-        "dateUtc": "2026-12-16T13:30:00Z",
-        "minutesAway": 615
+        "name": "S&P Global Composite PMI",
+        "dateUtc": "2026-12-16T14:45:00Z",
+        "minutesAway": 11
       },
-      "reasons": [
-        "Macro score +2.1 with 2 bullish layers",
-        "4H structure bullish; daily structure bullish",
-        "Bullish order block quality 78/100"
-      ],
+      "reasons": [],
       "blockers": [
-        "Macro gold score is not bullish enough (+2.1).",
-        "A meaningful macro layer still conflicts with the bullish case.",
-        "Macro agreement is too low (11%).",
-        "Buy zone is 6.0 ATR below current price; too far away for an up-to-date pending signal.",
-        "No nearby 4H structural target offers a realistic 1.8R\u20136R reward/risk window."
+        "OANDA 4H technical feed is not live.",
+        "OANDA market snapshot is 9999 minutes old.",
+        "4H structure is unavailable, not bullish.",
+        "Macro gold score is not bullish enough (-20.5).",
+        "Fewer than two independent macro layers are bullish.",
+        "S&P Global Composite PMI is due in 10 minutes.",
+        "No preferred bullish 4H order block is available."
       ],
       "rulesVersion": "buy-limit-v2",
       "notice": "Planning signal only. It does not guarantee a safe or profitable trade; refresh immediately before using a pending order."
@@ -6615,50 +4327,44 @@
       "side": "sell",
       "status": "no-signal",
       "action": "NO SELL LIMIT SIGNAL",
-      "generatedAt": "2026-12-16T03:14:32.530247Z",
-      "marketObservedAt": "2026-12-16T03:14:26.531981047Z",
-      "validUntil": "2026-12-16T03:29:32.530247Z",
-      "currentPrice": 3691.13,
-      "entryZoneLow": 3761.325,
-      "entryZoneHigh": 3831.87,
-      "limitPrice": 3796.597,
-      "stopLossReference": 3836.974,
-      "tp1Reference": 3717.665,
-      "tp2Reference": 3672.19,
-      "rrTp1": 1.95,
-      "rrTp2": 3.08,
-      "orderBlockQuality": 88,
-      "confluenceCount": 3,
+      "generatedAt": "2026-12-16T14:34:28.961915Z",
+      "marketObservedAt": null,
+      "validUntil": "2026-12-16T14:49:28.961915Z",
+      "currentPrice": null,
+      "entryZoneLow": null,
+      "entryZoneHigh": null,
+      "limitPrice": null,
+      "stopLossReference": null,
+      "tp1Reference": null,
+      "tp2Reference": null,
+      "rrTp1": null,
+      "rrTp2": null,
+      "orderBlockQuality": null,
+      "confluenceCount": 0,
       "confidenceScore": 0,
-      "macroScore": 2.11,
-      "macroAgreementPct": 11,
+      "macroScore": -20.47,
+      "macroAgreementPct": 74,
       "layers": {
-        "fresh": 7.29,
-        "weekly": 0.32,
-        "regime": -8.53,
+        "fresh": -15.65,
+        "weekly": 0.58,
+        "regime": -8.43,
         "market": 3.03,
-        "bullishCount": 2,
-        "bearishCount": 1,
+        "bullishCount": 1,
+        "bearishCount": 2,
         "marketInputs": 3
       },
       "nextEvent": {
-        "name": "Retail Sales (MoM)",
-        "dateUtc": "2026-12-16T13:30:00Z",
-        "minutesAway": 615
+        "name": "S&P Global Composite PMI",
+        "dateUtc": "2026-12-16T14:45:00Z",
+        "minutesAway": 11
       },
-      "reasons": [
-        "Macro score +2.1 with 1 bearish layers",
-        "4H structure bullish; daily structure bullish",
-        "Bearish order block quality 88/100"
-      ],
+      "reasons": [],
       "blockers": [
-        "4H structure is bullish, not bearish.",
-        "Daily structure is bullish.",
-        "Macro gold score is not bearish enough (+2.1).",
-        "Fewer than two independent macro layers are bearish.",
-        "A meaningful macro layer still conflicts with the bearish case.",
-        "Macro agreement is too low (11%).",
-        "Sell zone is 3.3 ATR above current price; too far away for an up-to-date pending signal."
+        "OANDA 4H technical feed is not live.",
+        "OANDA market snapshot is 9999 minutes old.",
+        "4H structure is unavailable, not bearish.",
+        "S&P Global Composite PMI is due in 10 minutes.",
+        "No preferred bearish 4H order block is available."
       ],
       "rulesVersion": "sell-limit-v1",
       "notice": "Planning signal only. It does not guarantee a safe or profitable trade; refresh immediately before using a pending order."
