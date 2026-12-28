@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T23:38:56Z",
+  "generatedAt": "2026-12-28T03:19:36Z",
   "calendarStatus": "live",
   "counts": {
-    "events": 153,
+    "events": 154,
     "headlines": 80,
     "marketFeeds": 3
   },
@@ -2753,6 +2753,24 @@
       "impactPolicy": "high-or-medium-only"
     },
     {
+      "id": "6c64cbb4-5d70-4064-a298-5880763fe0b5",
+      "dateUtc": "2026-12-30T19:00:00Z",
+      "periodDateUtc": null,
+      "name": "FOMC Minutes",
+      "actual": null,
+      "revised": null,
+      "consensus": null,
+      "previous": null,
+      "unit": null,
+      "volatility": "HIGH",
+      "isSpeech": false,
+      "isTentative": false,
+      "category": "rates",
+      "source": "FXStreet public calendar",
+      "memoryWindowDays": 90,
+      "impactPolicy": "high-or-medium-only"
+    },
+    {
       "id": "0a3b2a6a-1eb0-45e7-b9eb-60b697859588",
       "dateUtc": "2026-12-31T13:30:00Z",
       "periodDateUtc": "2026-12-25T00:00:00Z",
@@ -2776,31 +2794,31 @@
       "label": "Gold / XAUUSD",
       "symbol": "XAU_USD",
       "name": "Gold / XAUUSD",
-      "price": 3624.29,
+      "price": 3592.695,
       "previous": null,
       "changePct": null,
       "deltaBps": null,
-      "date": "2026-12-27",
-      "time": "23:38:57",
+      "date": "2026-12-28",
+      "time": "03:19:31",
       "kind": "gold",
       "source": "OANDA v20 practice",
       "live": true,
-      "observedAt": "2026-12-27T23:38:57.117267583Z"
+      "observedAt": "2026-12-28T03:19:31.197141135Z"
     },
     "dxy": {
       "label": "Synthetic US Dollar Index",
       "symbol": "DXY-synthetic",
       "name": "Synthetic DXY from six FX pairs",
-      "price": 106.1455,
+      "price": 106.2547,
       "previous": null,
       "changePct": null,
       "deltaBps": null,
-      "date": "2026-12-27",
-      "time": "23:38:57",
+      "date": "2026-12-28",
+      "time": "03:19:31",
       "kind": "index",
       "source": "OANDA v20 practice \u00b7 DXY formula",
       "live": true,
-      "observedAt": "2026-12-27T23:38:57.117267583Z"
+      "observedAt": "2026-12-28T03:19:31.197141135Z"
     },
     "us2y": {
       "label": "US 2Y Treasury yield",
@@ -2844,9 +2862,90 @@
   },
   "headlines": [
     {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+      "publishedUtc": "2026-12-28T02:28:00Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts - Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTmhhUVBLU0tOdUc5VXJfZlJoOWk4dEZGQTdFRW0zZmNwUjUwWE1Oa1NJU0ZYZkhRb2JGT0VqMnUxaXc4NFM0X3lUb0ZlOVpodE9wQjB2MVBtSzZYMzlZYTQtUkJET2xSTWRndnJWWS1tVDVacnF2d1dEQlJwaW1kNnQyVGloVV9LWmViLUNGUXRCQkJBTl91VU80aUVwanJwNkRUVDY4NVRwOF9Tc0ZXSVNoOHlqM2RWMjdJYkNR?oc=5",
+      "publishedUtc": "2026-12-28T02:13:33Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Europe Hasn\u2019t Made This Many Weapons Since the Cold War. It\u2019s Still Not Enough. - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJxLUhUOUUwc0RJVWVUajB6VkYwM2hQdS1heDBGYnEzYm5VUl9YTGIzR05mTllWcTVYaHBaaWVUcG53Y3RnRG9pY0J6Szd1eFF2M3dmbFNFbUhlZTRvT0hDcGtJVTJseVVQVG5iV1o3MWxZWDRpcWhJUGZ4TTZIZ1lHdGJPeGtBV2RVQjNFeVVsVi03MFhVNWpIZzJySVBDMHBEblpCalJEZE1RR2lFYnhEUmoxb2RT?oc=5",
+      "publishedUtc": "2026-12-28T02:00:00Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+      "publishedUtc": "2026-12-28T01:28:50Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Trump, wary of upsetting China, will \u2018allow\u2019 AI chip export curbs - AFR",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0VZdkZkbEdGSlNoeV9fOUI5N0lZb1pVT3hIME9Vc0RnRnMzb0M4amFlcG5yaWVsOXREbmdRZER2bnJOTTNDejZCaXlkZDhCTzJjQ0VOYWpSMnFHR2lyMXFUTWpNejU1ZUlPTmxFbmtranhvMjh0Y0ZYUVY1YldVSUJMTDdBdU1xVzlJY2VGVjhVT1BkczE4X0ZYVFdHcmZvWExLZTZYT0hJdWF5eXJyYjYtUnZ5YjZiTUFIOA?oc=5",
+      "publishedUtc": "2026-12-28T00:38:00Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "medium",
+      "memoryWindowDays": 7
+    },
+    {
+      "title": "Trump calls Federal Reserve the US\u2019 \u2018biggest and most dangerous enemy\u2019 - Anadolu Ajans\u0131",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXBtUDQ4b3EwZkxNN2oxTDRoZ2tOUDZyYVc5NDlIclNUYlpxd0g5cWxaM0F6a2xtV3NxSkRIa3VPeDJlWndQQ2RTbmZLVFpNdWxHdlVnci13WVp4NUJZSzVYOEhKdTV5eF9ib2RNXy1fQjB1TUViRmJDUDBCTU93bkxLRUgwTUxHWlUtejBVN3Z2Vmp5Nk0xMWNOX3hXRHFkZlF5SHJ3RUxxdw?oc=5",
+      "publishedUtc": "2026-12-28T00:31:54Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Gold weakens as US inflation keeps rate hikes in play - Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFMZi15a1VPdnJtQmFTbVI2eWJ1NmJMOUJJeHNmSVRkcTVNaEVvOEMwbHVYV3M4QmRoaWQxSlhvU01tUHl2c0NvSVZ4dlctbEFySjVtb0NPMEJTdGZSMUV1OHNlQXBzMGFJRm1CTUpHWHdXZS1jZVZsUk1mLU52ZDJKcFF0dWpGM1ppR3VjY2VmYVk5TXgwYnRTVTV6NWVORU1UWl9mUG02UQ?oc=5",
+      "publishedUtc": "2026-12-28T00:04:00Z",
+      "source": "Google News aggregation",
+      "category": "inflation",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Trump Calls Federal Reserve America\u2019s \u2018Most Dangerous Enemy\u2019 - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGlDQkFwZllQblVIMHJIUU80dllhSE9fTGxKVndYaG4tNDFvOTY2S2M0X3p0ZWxKRWFpSlFWUDBudnVNZmxvM3VJb3NrMkxOOHJhSTdzczNEcDItMGJxNVViaVVJbG1CbTR5cGVYRlA3ZllIdU01dFdIMWl3ZnRQOUFmNnVJcE1DUi0zZW56a1didDNWZElJ?oc=5",
+      "publishedUtc": "2026-12-28T00:01:00Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
+      "publishedUtc": "2026-12-27T22:25:21Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
+    },
+    {
       "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-      "publishedUtc": "2026-12-27T21:35:52Z",
+      "publishedUtc": "2026-12-27T22:18:39Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "medium",
@@ -2858,6 +2957,16 @@
       "publishedUtc": "2026-12-27T18:32:00Z",
       "source": "Google News aggregation",
       "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90,
+      "retainedFromPreviousSnapshot": true
+    },
+    {
+      "title": "AI Capital Spending Hits Record Share of U.S. GDP as Deutsche Bank Maps Out a Cooling Scenario: 2027 Growth Could Fall to 1% and the Fed Could Pivot to Rate Cuts - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRlhadFE1VEVpX2prZENpQkNZOGNDY2pjSUx6SW5iQWRtU19aaF91SGc0WTFjYWNpS09LXzI4aVgwalo0S3kzczR0YmdwSGYtRDU5Q1JaSHRRTHhUQmo0UFBhay0zejEyXzE2WmVDR1BPNlZQRFE?oc=5",
+      "publishedUtc": "2026-12-27T18:05:00Z",
+      "source": "Google News aggregation",
+      "category": "growth",
       "impact": "high",
       "memoryWindowDays": 90
     },
@@ -2898,89 +3007,13 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Research warns oil and gold industries may face crash risk - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzNLVFZQUjAzNEtjTE1vaVNUdFpDWC02TTdWWkhSZHZ5Vl9OR3l4b3hfcXZLVnQtT1JJWVhaSmZJNzFmdU5UMS1EM2xsaWdBbmNlM0tTdlByZ3dHVjNkVlRqeXoySlU0QmZoU1lSdy14ODNNeThOY1RSSUF1S0ZtTnBqMjNwUlNkSVRieXRWMA?oc=5",
-      "publishedUtc": "2026-12-27T13:41:53Z",
+      "title": "US GDP Growth Rate QoQ (A191RL1Q225SBEA.I) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyY0UyS2VUeUt5U2xwU1VkOTFpMkdXZjFtRjNRTXRXdkk1UXI5WVBpdlc4VzUyRk9LaXc3c00zX1AtZ0NuVjNWcXRLUjVPaURHZndWc1pDOHRCN1dHQkYyUTJuZXZYN1hHNkE?oc=5",
+      "publishedUtc": "2026-12-27T14:16:57Z",
       "source": "Google News aggregation",
-      "category": "other",
+      "category": "growth",
       "impact": "medium",
       "memoryWindowDays": 7
-    },
-    {
-      "title": "AI attack on central bank, UBS in Miami, US inflation drop: What could shake global markets in 2027 | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWl9adDJWSkl0MllEaXFZU2lfX2JfM2RXcDV4RXlDZXRhQjd4OE5ZYWo0Q2RmRWs2VXRoVmxNX1dVdi1nMHpHY2JfYVBNTE55ZmdyaVlHS2xnd3VDNkxVZlNDT00wcS1LejNtOE5VcHkwLTYwRjNlQWhlMThjaE40LTRRRURlNk1jTWtqRGhWT0NyanBlSHhLdDdrNUZLLWdXMXkzanFKdVhEa3gxalp5aXlfeWZSaEtCUXQ4Mnlld1lsUC1lTVFjc2xyUFN2NFl2RVJyRnhwQ3NRUHVkVUp1d1BDd1h5d0QxYTAtNEVXWFQwUHpianA3MnRZNNIBgAJBVV95cUxNdzByV3l5SnJIaDNjcFBjdUNVN0NzX0Z4MGVab3RfNW14OEMyMjBqdUVRN1lIMnVGZ0NOTzVYQlFMVkU3NHZ6TjhUUGkxZUtFNWtqUWltNWt5N2stV1Q1R2pqczBtTGlYa2IwOV9LbVNrVE5EeDluQmptOXdnWTJ2eTB0ZXBUMXloOUpKaElmQ1I3VEhvRVhIdWNJVHYxa21wREdfSmpyWkNqRnNHUzUxYndtOV9ZSldBZ0VJbndmSWtEdFdxM3MzYlJrVTZhRjRwOTFNRk9MekJQX2ZrX0V3ZEg5YXg2eXRJb0JkZU1BZk5nT2wtN2tHMHRReW02aXlZ?oc=5",
-      "publishedUtc": "2026-12-27T11:54:43Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "Federal judge deems Trump\u2019s ICC sanctions violate free speech - Digital Watch Observatory",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11SmJmS2tpNkl2VEtiSVZMNzJQa0xfSHpMTjRkbV9yYzBpLUp5N1hENVRJS2F2UWdqMFhnS1E2eVp5RzAzRVgyaEVLYTFqWEpsUjBVZEZhYnhSUjBSX0tZUGFieUtybnJuTTE4UzJUNXlCNlAyMTNTT1RB?oc=5",
-      "publishedUtc": "2026-12-27T11:53:48Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7,
-      "retainedFromPreviousSnapshot": true
-    },
-    {
-      "title": "New Cold War Flashpoint? Cuba Defies Trump As Putin And Xi Rally Behind Havana - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjg4SFVBbnV2NVVpVENvTWIyOUJkZzJBWHBuYTB3UE14SVlmenRYVGdJaVJjaFlydDRGWEgxbEZNaGY0SERoUzhSeXdfLWJjTFdBNy1ZaVZsR29BcWdMV3ZJWTF6UDZMb0c2NTZKUUh2TGtCSU1yNnM4Sm5YY1N3MHctcl80VjVsTGhmQmtvX0ltZk9OZXduUmRGQmlUcHpnMVg1dzllSXRoS0hZSUNac3dScE95VnRiWEptWndwWjVpOUhHQk0wNdIBzgFBVV95cUxQNVpQb3MxYkRwc3k0a1g3OEw4X2FLeFpZZXBRamVmbnFzc1BtY3IxUFBpNEhwRGdkbGxZZW56TTlOZ0JaYXdfUGYxQ0s5NGh5MWJBa0ZPUjJvVm1ubV9sSnR2T3RwWHpaNzE4VmpvSDhkWWEyenI2Y25zbldQSGVoZS0xSGRHNWVSNVlpakNXZ0ZNYVJoLUxqM3FEQkxUNUo2NkVjV0FOdE9NaGNWQk9LVUowQW9zUk12NXo0UjdVUF9nV2hKVTlQZEs1ZXQxUQ?oc=5",
-      "publishedUtc": "2026-12-27T10:08:03Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "U.S. inflation up 3.8% in November, GDP 3.4% - Livingston Parish News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1Q4aERqeWdxTVVTSVg0ZFBHSnFJNmQ1VV9yR21yUnRxbC1wbXM4VUdLT1g4SXptbnlVUVlqNGdiUENodUp0MkJRQ09HVHRETHFmNGNENDItVmFIM3lLUmU0dkhrakR0SUdIdlBNTlNUcDIyNnhtcEpWaHhnUUdmaHQ3amlpUFhoelF1RFBHSV9POTQ?oc=5",
-      "publishedUtc": "2026-12-27T10:00:00Z",
-      "source": "Google News aggregation",
-      "category": "inflation",
-      "impact": "medium",
-      "memoryWindowDays": 7
-    },
-    {
-      "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-      "publishedUtc": "2026-12-27T08:58:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90,
-      "retainedFromPreviousSnapshot": true
-    },
-    {
-      "title": "USD Jumps to 21-Month Highs After CPI - www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzBpV0tic3FnOWtZb3g5cktDTW13VEJQNjJvY2tJdkVWM1JDcTlfMW9kdjAzb1RkWl9nZnZPSDZwdUo1NnJoYUpUVjdYaE1QcUFoRHlHRzJkQnhPdUNYeFdMSFpMOTNtOUQwS1NBTnQ2MlhKOXJWWjRCaFFSSGNCNUd0RGRTamhFZFdwMFZn?oc=5",
-      "publishedUtc": "2026-12-27T08:50:34Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "high",
-      "memoryWindowDays": 90,
-      "retainedFromPreviousSnapshot": true
-    },
-    {
-      "title": "Federal Reserve takes its fight against inflation into 2027 - H\u00fcrriyet Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
-      "publishedUtc": "2026-12-27T07:39:53Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "EXPLAINED | Trump Is Threatening to Attack Cuba. So Why Have American Exports to Cuba Doubled? - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNEI1TjhvVl8xU1dSbFI0eEJXX3FLa1JGMVVYOGNaR2JfOG5wS1NtZ1BpNWRxUXhjMHJ6elBXWjRYeFlWN1haSmlYUFBobGNTMkJJZVBrNDBKNFJUNHVPbFVmT1Y2OWE0bG80OElYMWV3OHpUZmtPcXdHSEo5ZzJ0NWRneGE1WDQxcElFZUNoakpabDNwNlpNN0RSMzlMcEI1YWZWMzBYQ09NSUJmSnJuQ2JiUms4VW83M1B1aDJRczZJUWFFd2c?oc=5",
-      "publishedUtc": "2026-12-27T07:38:41Z",
-      "source": "Google News aggregation",
-      "category": "other",
-      "impact": "medium",
-      "memoryWindowDays": 7,
-      "retainedFromPreviousSnapshot": true
     },
     {
       "title": "Reba Powell Obituary (2026) - Middletown, OH - Dayton Daily News - Legacy | Obituary",
@@ -2989,8 +3022,16 @@
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
-      "memoryWindowDays": 90,
-      "retainedFromPreviousSnapshot": true
+      "memoryWindowDays": 90
+    },
+    {
+      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+      "publishedUtc": "2026-12-27T01:46:38Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
     },
     {
       "title": "New doomsday machine: Why AI fear echoes the Cold War - chinadailyhk",
@@ -3000,6 +3041,15 @@
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
+    },
+    {
+      "title": "USD Jumps to 21-Month Highs After CPI - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzBpV0tic3FnOWtZb3g5cktDTW13VEJQNjJvY2tJdkVWM1JDcTlfMW9kdjAzb1RkWl9nZnZPSDZwdUo1NnJoYUpUVjdYaE1QcUFoRHlHRzJkQnhPdUNYeFdMSFpMOTNtOUQwS1NBTnQ2MlhKOXJWWjRCaFFSSGNCNUd0RGRTamhFZFdwMFZn?oc=5",
+      "publishedUtc": "2026-12-27T00:15:33Z",
+      "source": "Google News aggregation",
+      "category": "other",
+      "impact": "high",
+      "memoryWindowDays": 90
     },
     {
       "title": "Ryland Tuck Davis Obituary Dec 26, 2026 - Powell Funeral Home",
@@ -3146,15 +3196,6 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Bulls' Norman Powell: Quiet scoring night in blowout victory - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHhuNFY4X0hBSXUyTVJDQUhKQkZyOWJiYmxHb185UWgtb1luQ2JTUEJnSEkxRUdReWEteVZCMUp4N29SQlk5Vm5JRUxwNExQYk0xMkZvUjA2N1gzS3l4Q2VHZWNJc2RybGItWTk2TUo4V3g0a2w3QzRjX2tRV1JrYUtmQVdvd0h2NlBwd3J2Y01Nd0cyVGhMLWVRbl9LeURoVjZaYzYzQ0FJeWlrWVE?oc=5",
-      "publishedUtc": "2026-12-24T17:01:26Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
       "title": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap - Consumer Finance Monitor",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc2ZKeC1TeTdlOWRQa2RjbkVwYXo0b0VDU3JJZTE1VDhnYTBDMFRZcVNBZjZEZkRQa2JsSUQxSmNjLWFYa0F5MENmYWRlXzlFUm43NVkxVG1YWHhyWUhSY085WjMzS3BacTVkMjZqQlY0bUhibVZsM0ZiM1p4TFVOS0phU1lrN1BNOVo2UHU0OWlDYXhJSmFUY3lmdi1uY3dqRFp5ZFo4N2h6VnhCMkZlekFsN0dlZkdYOURnRm00am53NGM5SncybmREVlRzNTNYR3BNc2JSNXdxT0JfcVdON3d1U2N4VFMtMk1lX2R0QmplcG8?oc=5",
       "publishedUtc": "2026-12-24T16:01:35Z",
@@ -3173,8 +3214,8 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Cala Faith Powell Obituary Dec 24, 2026 - Swain Funeral Home",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVdjdzUxM19vMUxqS1czVUJ0dGptaU1uNnMzSjVORUhXdmVJQmFDWlFFNThXSDhSWjNHYXZ3LXRnTGlMMFU1SzlFVTRhZGVPajg5TGVKUjRfaXhZQzlmTHRHZUdCUQ?oc=5",
+      "title": "Ellen Marie Ferrell Elliott Obituary Dec 24, 2026 - Powell Funeral Home",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tcGFBQ1l5UVA5VlBfa0dTSkpYNmRuNjZwRWVseXBoT05tdkhlY3VNZDV0TXNQb1BQNnRCT3NiWUhpWnpVd0JWcUpDQ29PTFFiMDBkZUliTU1kSkdjaDNIVTMtVklOZDFhNS1wT3phZzg?oc=5",
       "publishedUtc": "2026-12-24T08:00:00Z",
       "source": "Google News aggregation",
       "category": "rates",
@@ -3182,8 +3223,8 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Ellen Marie Ferrell Elliott Obituary Dec 24, 2026 - Powell Funeral Home",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tcGFBQ1l5UVA5VlBfa0dTSkpYNmRuNjZwRWVseXBoT05tdkhlY3VNZDV0TXNQb1BQNnRCT3NiWUhpWnpVd0JWcUpDQ29PTFFiMDBkZUliTU1kSkdjaDNIVTMtVklOZDFhNS1wT3phZzg?oc=5",
+      "title": "Cala Faith Powell Obituary Dec 24, 2026 - Swain Funeral Home",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWVdjdzUxM19vMUxqS1czVUJ0dGptaU1uNnMzSjVORUhXdmVJQmFDWlFFNThXSDhSWjNHYXZ3LXRnTGlMMFU1SzlFVTRhZGVPajg5TGVKUjRfaXhZQzlmTHRHZUdCUQ?oc=5",
       "publishedUtc": "2026-12-24T08:00:00Z",
       "source": "Google News aggregation",
       "category": "rates",
@@ -3218,9 +3259,9 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn - Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-      "publishedUtc": "2026-12-23T17:38:15Z",
+      "title": "Gold subdued as US inflation data fuels Fed rate hike bets - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
+      "publishedUtc": "2026-12-24T02:09:37Z",
       "source": "Google News aggregation",
       "category": "other",
       "impact": "high",
@@ -3234,15 +3275,6 @@
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
-    },
-    {
-      "title": "U.S. GDP Growth in Q3 Unrevised in Third Estimate - Haver Analytics",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXdDODN2Wmo4QmpUY19URzB1dlBEZHJtQ0NFbTAxNU5NYkY2OTg4LUhPMGRuYjItVWRYcm9ZR3dxQ2hBZVJOTlNzNXk1Q2k5ZzZOY3gwWDBhVTZRRkRLRWFJVGtPNlYtaVI3a3o2WWpoRXZpNlhWYVJ1NmwtZzVlVmJOeEtvdw?oc=5",
-      "publishedUtc": "2026-12-23T15:28:34Z",
-      "source": "Google News aggregation",
-      "category": "growth",
-      "impact": "medium",
-      "memoryWindowDays": 7
     },
     {
       "title": "Third-Quarter U.S. GDP Grew in Third Estimate - WSJ",
@@ -3270,15 +3302,6 @@
       "category": "other",
       "impact": "medium",
       "memoryWindowDays": 7
-    },
-    {
-      "title": "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRaSU1yWDRyVHZpdW45OExWZmRrWmoxdy16cWw2NUd2VWVrS0JLa3dLTENqRG50YV9WX1YtM2pnMVpWQ2pJR3QyYUxBdXpMY1FyMlFlcUJhZ3N2Q00tMkpOYWR4ZE0xdnVMQkVzamxua1JYbUdqVUpoa1Uwd1BtYzI5QlRVeFczN2pxMnBtV2lLRUxQR2FDdGFZWl9xLVlWa0k0cGZkYWV4YkY1?oc=5",
-      "publishedUtc": "2026-12-23T11:08:08Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
     },
     {
       "title": "Diane Powell Conner Obituary Dec 23, 2026 - Powell Funeral Home",
@@ -3329,15 +3352,6 @@
       "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
       "publishedUtc": "2026-12-22T21:01:41Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
-      "title": "Heat Notes: Thompson, Wiggins, Powell, Giannis - Hoops Rumors",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORFF4aGZ0a081Z1hmZE5paWJBREdxekcydzJSTEtsOHc5SmJrMzl2UHVzS2hfaDBUdnpqWGk5OTZoWWFoenpqSTRUa05TZ1FfajBQSW5GX2RkVGlDZFZfQVhsb25zQlg1NEhra3lCRnJUZW5TeFJJZ3VhYkI5V1FHYzYtcXlVVlBUODJJ?oc=5",
-      "publishedUtc": "2026-12-22T17:00:48Z",
       "source": "Google News aggregation",
       "category": "rates",
       "impact": "high",
@@ -3524,15 +3538,6 @@
       "memoryWindowDays": 90
     },
     {
-      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-      "publishedUtc": "2026-12-09T08:00:00Z",
-      "source": "Google News aggregation",
-      "category": "rates",
-      "impact": "high",
-      "memoryWindowDays": 90
-    },
-    {
       "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
       "publishedUtc": "2026-12-09T08:00:00Z",
@@ -3567,6 +3572,15 @@
       "category": "rates",
       "impact": "high",
       "memoryWindowDays": 90
+    },
+    {
+      "title": "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
+      "publishedUtc": "2026-12-09T08:00:00Z",
+      "source": "Google News aggregation",
+      "category": "rates",
+      "impact": "high",
+      "memoryWindowDays": 90
     }
   ],
   "errors": [],
@@ -3579,7 +3593,7 @@
   ],
   "headlineContinuity": {
     "freshCount": 36,
-    "retainedRecentCount": 18,
+    "retainedRecentCount": 22,
     "finalCount": 36,
     "maxRetainedAgeHours": 72
   },
@@ -3616,98 +3630,98 @@
     "ordinaryLookbackDays": 7,
     "cpiAndRatesLookbackDays": 90,
     "longMemoryDecayRequired": true,
-    "updatedAt": "2026-12-27T23:39:00Z"
+    "updatedAt": "2026-12-28T03:19:40Z"
   },
   "technical": {
     "status": "live",
     "source": "OANDA v20 practice",
-    "observedAt": "2026-12-27T23:38:57.117267583Z",
+    "observedAt": "2026-12-28T03:19:31.197141135Z",
     "symbol": "XAUUSD",
     "executionTimeframe": "4H",
-    "currentPrice": 3624.29,
-    "atr14": 24.786,
+    "currentPrice": 3592.695,
+    "atr14": 24.662,
     "structure4h": {
       "state": "bullish",
       "swingHighs": [
         {
-          "index": 262,
+          "index": 261,
           "time": "2026-12-11T10:00:00.000000000Z",
           "price": 3740.2
         },
         {
-          "index": 265,
+          "index": 264,
           "time": "2026-12-13T22:00:00.000000000Z",
           "price": 3747.66
         },
         {
-          "index": 276,
+          "index": 275,
           "time": "2026-12-15T18:00:00.000000000Z",
           "price": 3726.695
         },
         {
-          "index": 288,
+          "index": 287,
           "time": "2026-12-17T18:00:00.000000000Z",
           "price": 3719.3
         },
         {
-          "index": 295,
+          "index": 294,
           "time": "2026-12-20T22:00:00.000000000Z",
           "price": 3690.31
         },
         {
-          "index": 305,
+          "index": 304,
           "time": "2026-12-22T14:00:00.000000000Z",
           "price": 3621.895
         },
         {
-          "index": 309,
+          "index": 308,
           "time": "2026-12-23T06:00:00.000000000Z",
           "price": 3613.645
         },
         {
-          "index": 315,
+          "index": 314,
           "time": "2026-12-24T06:00:00.000000000Z",
           "price": 3662.565
         }
       ],
       "swingLows": [
         {
-          "index": 260,
+          "index": 259,
           "time": "2026-12-11T02:00:00.000000000Z",
           "price": 3641.615
         },
         {
-          "index": 271,
+          "index": 270,
           "time": "2026-12-14T22:00:00.000000000Z",
           "price": 3652.435
         },
         {
-          "index": 275,
+          "index": 274,
           "time": "2026-12-15T14:00:00.000000000Z",
           "price": 3672.19
         },
         {
-          "index": 281,
+          "index": 280,
           "time": "2026-12-16T14:00:00.000000000Z",
           "price": 3613.645
         },
         {
-          "index": 287,
+          "index": 286,
           "time": "2026-12-17T14:00:00.000000000Z",
           "price": 3661.09
         },
         {
-          "index": 293,
+          "index": 292,
           "time": "2026-12-18T14:00:00.000000000Z",
           "price": 3627.755
         },
         {
-          "index": 304,
+          "index": 303,
           "time": "2026-12-22T10:00:00.000000000Z",
           "price": 3567.93
         },
         {
-          "index": 311,
+          "index": 310,
           "time": "2026-12-23T14:00:00.000000000Z",
           "price": 3567.98
         }
@@ -3815,21 +3829,21 @@
         "fairValueGap": true,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 5.01,
+        "distanceATR": 5.83,
         "planning": {
           "limitReference": 3796.597,
-          "invalidationReference": 3835.836,
+          "invalidationReference": 3835.816,
           "targets": [
             {
-              "price": 3630.72,
-              "rMultiple": 4.23
+              "price": 3616.145,
+              "rMultiple": 4.6
             },
             {
-              "price": 3627.755,
-              "rMultiple": 4.3
+              "price": 3613.645,
+              "rMultiple": 4.66
             }
           ],
-          "bestRMultiple": 4.3,
+          "bestRMultiple": 4.66,
           "passesRewardRiskGate": true
         }
       },
@@ -3847,21 +3861,21 @@
         "fairValueGap": true,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 18.76,
+        "distanceATR": 19.65,
         "planning": {
           "limitReference": 4125.427,
-          "invalidationReference": 4152.676,
+          "invalidationReference": 4152.656,
           "targets": [
             {
-              "price": 3630.72,
-              "rMultiple": 18.16
+              "price": 3616.145,
+              "rMultiple": 18.7
             },
             {
-              "price": 3627.755,
-              "rMultiple": 18.26
+              "price": 3613.645,
+              "rMultiple": 18.8
             }
           ],
-          "bestRMultiple": 18.26,
+          "bestRMultiple": 18.8,
           "passesRewardRiskGate": true
         }
       },
@@ -3879,21 +3893,21 @@
         "fairValueGap": true,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 21.65,
+        "distanceATR": 22.55,
         "planning": {
           "limitReference": 4179.265,
-          "invalidationReference": 4188.846,
+          "invalidationReference": 4188.826,
           "targets": [
             {
-              "price": 3630.72,
-              "rMultiple": 57.25
+              "price": 3616.145,
+              "rMultiple": 58.9
             },
             {
-              "price": 3627.755,
-              "rMultiple": 57.56
+              "price": 3613.645,
+              "rMultiple": 59.16
             }
           ],
-          "bestRMultiple": 57.56,
+          "bestRMultiple": 59.16,
           "passesRewardRiskGate": true
         }
       },
@@ -3911,21 +3925,21 @@
         "fairValueGap": false,
         "liquiditySweep": true,
         "premiumDiscountAligned": true,
-        "distanceATR": 4.31,
+        "distanceATR": 3.54,
         "planning": {
           "limitReference": 3498.852,
-          "invalidationReference": 3463.469,
+          "invalidationReference": 3463.489,
           "targets": [
+            {
+              "price": 3621.895,
+              "rMultiple": 3.48
+            },
             {
               "price": 3662.565,
               "rMultiple": 4.63
-            },
-            {
-              "price": 3677.56,
-              "rMultiple": 5.05
             }
           ],
-          "bestRMultiple": 5.05,
+          "bestRMultiple": 4.63,
           "passesRewardRiskGate": true
         }
       },
@@ -3943,21 +3957,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 16.45,
+        "distanceATR": 17.32,
         "planning": {
           "limitReference": 4055.465,
-          "invalidationReference": 4070.046,
+          "invalidationReference": 4070.026,
           "targets": [
             {
-              "price": 3630.72,
-              "rMultiple": 29.13
+              "price": 3616.145,
+              "rMultiple": 30.17
             },
             {
-              "price": 3627.755,
-              "rMultiple": 29.33
+              "price": 3613.645,
+              "rMultiple": 30.34
             }
           ],
-          "bestRMultiple": 29.33,
+          "bestRMultiple": 30.34,
           "passesRewardRiskGate": true
         }
       },
@@ -3975,21 +3989,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 2.81,
+        "distanceATR": 2.03,
         "planning": {
           "limitReference": 3566.535,
-          "invalidationReference": 3561.604,
+          "invalidationReference": 3561.624,
           "targets": [
             {
-              "price": 3662.565,
-              "rMultiple": 19.48
+              "price": 3621.895,
+              "rMultiple": 11.27
             },
             {
-              "price": 3677.56,
-              "rMultiple": 22.52
+              "price": 3662.565,
+              "rMultiple": 19.55
             }
           ],
-          "bestRMultiple": 22.52,
+          "bestRMultiple": 19.55,
           "passesRewardRiskGate": true
         }
       },
@@ -4000,28 +4014,28 @@
         "zoneLow": 3606.64,
         "zoneHigh": 3622.035,
         "zoneMid": 3614.337,
-        "status": "untouched",
+        "status": "in-zone",
         "quality": 71,
         "bosLevel": 3613.645,
         "displacementATR": 0.98,
         "fairValueGap": false,
         "liquiditySweep": false,
         "premiumDiscountAligned": true,
-        "distanceATR": 0.61,
+        "distanceATR": -0.18,
         "planning": {
           "limitReference": 3614.337,
-          "invalidationReference": 3602.674,
+          "invalidationReference": 3602.694,
           "targets": [
             {
-              "price": 3662.565,
-              "rMultiple": 4.13
+              "price": 3621.895,
+              "rMultiple": 0.65
             },
             {
-              "price": 3677.56,
-              "rMultiple": 5.42
+              "price": 3662.565,
+              "rMultiple": 4.14
             }
           ],
-          "bestRMultiple": 5.42,
+          "bestRMultiple": 4.14,
           "passesRewardRiskGate": true
         }
       },
@@ -4039,21 +4053,21 @@
         "fairValueGap": true,
         "liquiditySweep": false,
         "premiumDiscountAligned": false,
-        "distanceATR": 1.53,
+        "distanceATR": 2.33,
         "planning": {
           "limitReference": 3697.53,
-          "invalidationReference": 3723.951,
+          "invalidationReference": 3723.931,
           "targets": [
             {
-              "price": 3630.72,
-              "rMultiple": 2.53
+              "price": 3616.145,
+              "rMultiple": 3.08
             },
             {
-              "price": 3627.755,
-              "rMultiple": 2.64
+              "price": 3613.645,
+              "rMultiple": 3.18
             }
           ],
-          "bestRMultiple": 2.64,
+          "bestRMultiple": 3.18,
           "passesRewardRiskGate": false
         }
       }
@@ -4072,21 +4086,21 @@
       "fairValueGap": false,
       "liquiditySweep": true,
       "premiumDiscountAligned": true,
-      "distanceATR": 4.31,
+      "distanceATR": 3.54,
       "planning": {
         "limitReference": 3498.852,
-        "invalidationReference": 3463.469,
+        "invalidationReference": 3463.489,
         "targets": [
+          {
+            "price": 3621.895,
+            "rMultiple": 3.48
+          },
           {
             "price": 3662.565,
             "rMultiple": 4.63
-          },
-          {
-            "price": 3677.56,
-            "rMultiple": 5.05
           }
         ],
-        "bestRMultiple": 5.05,
+        "bestRMultiple": 4.63,
         "passesRewardRiskGate": true
       }
     },
@@ -4104,33 +4118,25 @@
       "fairValueGap": true,
       "liquiditySweep": true,
       "premiumDiscountAligned": true,
-      "distanceATR": 5.01,
+      "distanceATR": 5.83,
       "planning": {
         "limitReference": 3796.597,
-        "invalidationReference": 3835.836,
+        "invalidationReference": 3835.816,
         "targets": [
           {
-            "price": 3630.72,
-            "rMultiple": 4.23
+            "price": 3616.145,
+            "rMultiple": 4.6
           },
           {
-            "price": 3627.755,
-            "rMultiple": 4.3
+            "price": 3613.645,
+            "rMultiple": 4.66
           }
         ],
-        "bestRMultiple": 4.3,
+        "bestRMultiple": 4.66,
         "passesRewardRiskGate": true
       }
     },
     "candles4h": [
-      {
-        "time": "2026-11-23T14:00:00.000000000Z",
-        "open": 3654.385,
-        "high": 3689.865,
-        "low": 3646.075,
-        "close": 3653.345,
-        "volume": 325971
-      },
       {
         "time": "2026-11-23T18:00:00.000000000Z",
         "open": 3653.395,
@@ -5242,6 +5248,14 @@
         "low": 3630.03,
         "close": 3637.035,
         "volume": 6608
+      },
+      {
+        "time": "2026-12-27T22:00:00.000000000Z",
+        "open": 3636.175,
+        "high": 3643.405,
+        "low": 3607.44,
+        "close": 3617.64,
+        "volume": 84589
       }
     ],
     "candles1d": [
@@ -5908,51 +5922,53 @@
   },
   "signals": {
     "status": "live",
-    "generatedAt": "2026-12-27T23:39:02.366227Z",
+    "generatedAt": "2026-12-28T03:19:43.132826Z",
     "buyLimit": {
       "side": "buy",
       "status": "no-signal",
       "action": "NO BUY LIMIT SIGNAL",
-      "generatedAt": "2026-12-27T23:39:02.366227Z",
-      "marketObservedAt": "2026-12-27T23:38:57.117267583Z",
-      "validUntil": "2026-12-27T23:54:02.366227Z",
-      "currentPrice": 3624.29,
+      "generatedAt": "2026-12-28T03:19:43.132826Z",
+      "marketObservedAt": "2026-12-28T03:19:31.197141135Z",
+      "validUntil": "2026-12-28T03:34:43.132826Z",
+      "currentPrice": 3592.695,
       "entryZoneLow": 3467.435,
       "entryZoneHigh": 3530.27,
       "limitPrice": 3498.852,
-      "stopLossReference": 3463.469,
+      "stopLossReference": 3463.489,
       "tp1Reference": 3613.645,
       "tp2Reference": 3621.895,
-      "rrTp1": 3.24,
+      "rrTp1": 3.25,
       "rrTp2": 3.48,
       "orderBlockQuality": 77,
       "confluenceCount": 2,
       "confidenceScore": 0,
-      "macroScore": -16.59,
-      "macroAgreementPct": 92,
+      "macroScore": -7.52,
+      "macroAgreementPct": 33,
       "layers": {
-        "fresh": -2.06,
-        "weekly": 0.76,
-        "regime": -14.72,
+        "fresh": 7.23,
+        "weekly": 0.49,
+        "regime": -14.66,
         "market": -0.58,
-        "bullishCount": 0,
+        "bullishCount": 1,
         "bearishCount": 1,
         "marketInputs": 3
       },
       "nextEvent": {
         "name": "Housing Price Index (MoM)",
         "dateUtc": "2026-12-29T14:00:00Z",
-        "minutesAway": 2301
+        "minutesAway": 2080
       },
       "reasons": [
-        "Macro score -16.6 with 0 bullish layers",
+        "Macro score -7.5 with 1 bullish layers",
         "4H structure bullish; daily structure range",
         "Bullish order block quality 77/100"
       ],
       "blockers": [
-        "Macro gold score is not bullish enough (-16.6).",
+        "Macro gold score is not bullish enough (-7.5).",
         "Fewer than two independent macro layers are bullish.",
-        "Buy zone is 5.1 ATR below current price; too far away for an up-to-date pending signal."
+        "A meaningful macro layer still conflicts with the bullish case.",
+        "Macro agreement is too low (33%).",
+        "Buy zone is 3.8 ATR below current price; too far away for an up-to-date pending signal."
       ],
       "rulesVersion": "buy-limit-v2",
       "notice": "Planning signal only. It does not guarantee a safe or profitable trade; refresh immediately before using a pending order."
@@ -5961,46 +5977,49 @@
       "side": "sell",
       "status": "no-signal",
       "action": "NO SELL LIMIT SIGNAL",
-      "generatedAt": "2026-12-27T23:39:02.366227Z",
-      "marketObservedAt": "2026-12-27T23:38:57.117267583Z",
-      "validUntil": "2026-12-27T23:54:02.366227Z",
-      "currentPrice": 3624.29,
+      "generatedAt": "2026-12-28T03:19:43.132826Z",
+      "marketObservedAt": "2026-12-28T03:19:31.197141135Z",
+      "validUntil": "2026-12-28T03:34:43.132826Z",
+      "currentPrice": 3592.695,
       "entryZoneLow": 3761.325,
       "entryZoneHigh": 3831.87,
       "limitPrice": 3796.597,
-      "stopLossReference": 3835.836,
+      "stopLossReference": 3835.816,
       "tp1Reference": 3672.19,
       "tp2Reference": 3661.09,
       "rrTp1": 3.17,
-      "rrTp2": 3.45,
+      "rrTp2": 3.46,
       "orderBlockQuality": 84,
       "confluenceCount": 3,
       "confidenceScore": 0,
-      "macroScore": -16.59,
-      "macroAgreementPct": 92,
+      "macroScore": -7.52,
+      "macroAgreementPct": 33,
       "layers": {
-        "fresh": -2.06,
-        "weekly": 0.76,
-        "regime": -14.72,
+        "fresh": 7.23,
+        "weekly": 0.49,
+        "regime": -14.66,
         "market": -0.58,
-        "bullishCount": 0,
+        "bullishCount": 1,
         "bearishCount": 1,
         "marketInputs": 3
       },
       "nextEvent": {
         "name": "Housing Price Index (MoM)",
         "dateUtc": "2026-12-29T14:00:00Z",
-        "minutesAway": 2301
+        "minutesAway": 2080
       },
       "reasons": [
-        "Macro score -16.6 with 1 bearish layers",
+        "Macro score -7.5 with 1 bearish layers",
         "4H structure bullish; daily structure range",
         "Bearish order block quality 84/100"
       ],
       "blockers": [
         "4H structure is bullish, not bearish.",
+        "Macro gold score is not bearish enough (-7.5).",
         "Fewer than two independent macro layers are bearish.",
-        "Sell zone is 7.0 ATR above current price; too far away for an up-to-date pending signal."
+        "A meaningful macro layer still conflicts with the bearish case.",
+        "Macro agreement is too low (33%).",
+        "Sell zone is 8.3 ATR above current price; too far away for an up-to-date pending signal."
       ],
       "rulesVersion": "sell-limit-v1",
       "notice": "Planning signal only. It does not guarantee a safe or profitable trade; refresh immediately before using a pending order."
