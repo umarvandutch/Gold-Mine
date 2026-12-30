@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:27:46Z",
+  "updatedAt": "2026-12-30T22:21:03Z",
   "calibration": {
     "completed": 36,
     "wins": 15,
@@ -10,6 +10,44 @@
     "minimumSamplesForAdjustment": 30
   },
   "setups": [
+    {
+      "key": "bearish|2026-12-30T02:00:00.000000000Z|3551.155|3568.89",
+      "side": "bearish",
+      "createdAt": "2026-12-30T14:00:00.000000000Z",
+      "blockCandleAt": "2026-12-30T02:00:00.000000000Z",
+      "zoneLow": 3551.155,
+      "zoneHigh": 3568.89,
+      "quality": 64,
+      "confluence": {
+        "fairValueGap": false,
+        "liquiditySweep": false,
+        "premiumDiscountAligned": false
+      },
+      "planning": {
+        "limitReference": 3560.023,
+        "invalidationReference": 3572.942,
+        "targets": [
+          {
+            "price": 3514.56,
+            "rMultiple": 3.52
+          },
+          {
+            "price": 3502.99,
+            "rMultiple": 4.41
+          }
+        ],
+        "bestRMultiple": 4.41,
+        "passesRewardRiskGate": true
+      },
+      "source": "OANDA v20 practice",
+      "firstObservedAt": "2026-12-30T22:21:03Z",
+      "status": "tp1",
+      "triggerIndex": 0,
+      "triggeredAt": "2026-12-30T14:00:00.000000000Z",
+      "completedAt": null,
+      "bestR": 3.52,
+      "outcomeR": null
+    },
     {
       "key": "bearish|2026-12-29T02:00:00.000000000Z|3605.795|3616.975",
       "side": "bearish",
@@ -485,11 +523,11 @@
       },
       "source": "OANDA v20 practice",
       "firstObservedAt": "2026-11-20T16:24:35Z",
-      "status": "triggered",
+      "status": "tp1",
       "triggerIndex": 94,
       "triggeredAt": "2026-12-09T18:00:00.000000000Z",
       "completedAt": null,
-      "bestR": 0.0,
+      "bestR": 13.16,
       "outcomeR": null
     },
     {
